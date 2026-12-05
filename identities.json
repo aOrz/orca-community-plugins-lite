@@ -1,0 +1,4259 @@
+{
+  "0xskars.agent-monitor-mimamori": {
+    "repoId": 1482354591,
+    "ownerId": 234813250,
+    "repository": "0xskars/agent-monitor-mimamori",
+    "firstSeen": "2026-12-03T17:21:53.489Z"
+  },
+  "0xskars.todo-kanso": {
+    "repoId": 1481208379,
+    "ownerId": 234813250,
+    "repository": "0xskars/todo-kanso",
+    "firstSeen": "2026-12-02T19:51:57.808Z"
+  },
+  "111e111.droid-usage": {
+    "repoId": 1475166706,
+    "ownerId": 127002122,
+    "repository": "111e111/orca-droid-usage",
+    "firstSeen": "2026-11-28T04:18:08.370Z"
+  },
+  "1251912798.account-quota": {
+    "repoId": 1479284875,
+    "ownerId": 127011504,
+    "repository": "1251912798/account-quota",
+    "firstSeen": "2026-12-01T12:54:34.616Z"
+  },
+  "1am.agent-deck": {
+    "repoId": 1449267228,
+    "ownerId": 959323,
+    "repository": "1am/orca-agent-deck",
+    "firstSeen": "2026-11-09T03:27:05.381Z"
+  },
+  "2589195970.jumplens": {
+    "repoId": 1452384566,
+    "ownerId": 25520960,
+    "repository": "2589195970/JumpLens",
+    "firstSeen": "2026-11-11T10:02:52.458Z"
+  },
+  "2589195970.shiftlens": {
+    "repoId": 1452144698,
+    "ownerId": 25520960,
+    "repository": "2589195970/orca-shiftlens",
+    "firstSeen": "2026-11-10T03:39:00.491Z"
+  },
+  "437204933.agy-swarm-panel": {
+    "repoId": 1480795097,
+    "ownerId": 72692118,
+    "repository": "437204933/orca-agy-swarm-panel",
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
+  "4bdullatif.php-syntax": {
+    "repoId": 1455003537,
+    "ownerId": 152618437,
+    "repository": "4bdullatif/orca-php-syntax",
+    "firstSeen": "2026-11-12T08:19:19.885Z"
+  },
+  "aamonnaig4.activity-monitor": {
+    "repoId": 1447783832,
+    "ownerId": 67522529,
+    "repository": "aamonnaig4/orca-plugins",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "aamonnaig4.now-playing": {
+    "repoId": 1447783832,
+    "ownerId": 67522529,
+    "repository": "aamonnaig4/orca-plugins",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "aamonnaig4.oled-pair": {
+    "repoId": 1447783832,
+    "ownerId": 67522529,
+    "repository": "aamonnaig4/orca-plugins",
+    "firstSeen": "2026-11-06T03:39:42.123Z"
+  },
+  "aamonnaig4.putt-request": {
+    "repoId": 1447783832,
+    "ownerId": 67522529,
+    "repository": "aamonnaig4/orca-plugins",
+    "firstSeen": "2026-11-06T21:51:41.101Z"
+  },
+  "abdelrahmanaboegela.tilawa": {
+    "repoId": 1470313821,
+    "ownerId": 122409768,
+    "repository": "AbdelrahmanAboegela/orca-tilawa",
+    "firstSeen": "2026-11-24T15:17:26.118Z"
+  },
+  "ablause.bot-inbox": {
+    "repoId": 1473773585,
+    "ownerId": 46499306,
+    "repository": "ablause/orca-bot-inbox",
+    "firstSeen": "2026-11-27T00:36:53.221Z"
+  },
+  "ablause.github-pull-requests": {
+    "repoId": 1472186671,
+    "ownerId": 46499306,
+    "repository": "ablause/orca-github-pull-requests",
+    "firstSeen": "2026-11-25T19:43:15.568Z"
+  },
+  "acture.bot-context-sync": {
+    "repoId": 1477476915,
+    "ownerId": 11632382,
+    "repository": "Acture/bot-context-sync",
+    "firstSeen": "2026-11-30T07:22:43.783Z"
+  },
+  "acture.tailnet-pair": {
+    "repoId": 1477476687,
+    "ownerId": 11632382,
+    "repository": "Acture/orca-tailnet-pair",
+    "firstSeen": "2026-12-03T11:22:12.768Z"
+  },
+  "actus7.autocomplete": {
+    "repoId": 1451333060,
+    "ownerId": 24607590,
+    "repository": "actus7/orca-autocomplete",
+    "firstSeen": "2026-11-10T09:00:20.371Z"
+  },
+  "adamthewilliam.diff-breakdown": {
+    "repoId": 1463500343,
+    "ownerId": 24702294,
+    "repository": "adamthewilliam/orca-diff-breakdown",
+    "firstSeen": "2026-11-19T01:28:21.993Z"
+  },
+  "adamthewilliam.pr-tour": {
+    "repoId": 1465282199,
+    "ownerId": 24702294,
+    "repository": "adamthewilliam/orca-pr-tour",
+    "firstSeen": "2026-11-21T00:36:21.088Z"
+  },
+  "addisflava.llm-router": {
+    "repoId": 1451481681,
+    "ownerId": 13881665,
+    "repository": "addisflava/orca-llm-router",
+    "firstSeen": "2026-11-09T15:15:11.116Z"
+  },
+  "adiityaastr.mint-chibi-responses": {
+    "repoId": 1474119862,
+    "ownerId": 204443674,
+    "repository": "adiityaastr/mint-chibi-coding",
+    "firstSeen": "2026-11-27T10:42:40.140Z"
+  },
+  "aetna000.atmem-architect": {
+    "repoId": 1455936895,
+    "ownerId": 300051964,
+    "repository": "aetna000/atmem-ai-architect-orca",
+    "firstSeen": "2026-11-12T23:39:40.294Z"
+  },
+  "aiawake.vietnamese": {
+    "repoId": 1469923966,
+    "ownerId": 218812377,
+    "repository": "AIAwake/orca-vietnamese",
+    "firstSeen": "2026-11-24T09:43:30.392Z"
+  },
+  "ainlee.zh-hant-full-patch": {
+    "repoId": 1467246771,
+    "ownerId": 18187208,
+    "repository": "ainlee/Orca_zh-Hant",
+    "firstSeen": "2026-11-23T01:44:27.729Z"
+  },
+  "albuquerquesz.github-dark-theme": {
+    "repoId": 1448798233,
+    "ownerId": 165061558,
+    "repository": "albuquerquesz/orca-github-dark-theme",
+    "firstSeen": "2026-11-06T22:38:18.198Z"
+  },
+  "alexander-64.agent-pipeline": {
+    "repoId": 1455004184,
+    "ownerId": 20501510,
+    "repository": "Alexander-64/orca-pipeline",
+    "firstSeen": "2026-11-12T08:19:19.885Z"
+  },
+  "alexesprit.clock": {
+    "repoId": 1456934832,
+    "ownerId": 1119267,
+    "repository": "alexesprit/orca-clock",
+    "firstSeen": "2026-11-13T18:40:08.460Z"
+  },
+  "alexesprit.straude": {
+    "repoId": 1457136598,
+    "ownerId": 1119267,
+    "repository": "alexesprit/orca-straude",
+    "firstSeen": "2026-11-13T22:12:53.253Z"
+  },
+  "alexesprit.unfancy-file-icons": {
+    "repoId": 1447058810,
+    "ownerId": 1119267,
+    "repository": "alexesprit/orca-unfancy-file-icons",
+    "firstSeen": "2026-11-05T14:15:56.349Z"
+  },
+  "aliuda.bot-items-board": {
+    "repoId": 1473185739,
+    "ownerId": 40687041,
+    "repository": "aliuda/orca-bot-items-board",
+    "firstSeen": "2026-11-26T13:17:32.817Z"
+  },
+  "aliuda.lark-bot-bridge": {
+    "repoId": 1472658791,
+    "ownerId": 40687041,
+    "repository": "aliuda/orca-lark-bot",
+    "firstSeen": "2026-11-26T06:26:15.295Z"
+  },
+  "allgorithm.worktree-skills": {
+    "repoId": 1478610835,
+    "ownerId": 16024029,
+    "repository": "allgorithm/worktree-skills",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
+  "alterdianne.inspo": {
+    "repoId": 1452834147,
+    "ownerId": 106173789,
+    "repository": "alterdianne/orca-inspo",
+    "firstSeen": "2026-11-10T16:39:58.800Z"
+  },
+  "alterdianne.inspo-board": {
+    "repoId": 1455944887,
+    "ownerId": 106173789,
+    "repository": "alterdianne/orca-plugin",
+    "firstSeen": "2026-11-13T02:39:19.367Z"
+  },
+  "alvarovegaromero.jinja-palettes": {
+    "repoId": 1467442106,
+    "ownerId": 85191316,
+    "repository": "alvarovegaromero/orca-jinja-palettes",
+    "firstSeen": "2026-11-22T10:42:47.692Z"
+  },
+  "alvarovegaromero.jinja-syntax": {
+    "repoId": 1467418895,
+    "ownerId": 85191316,
+    "repository": "alvarovegaromero/orca-jinja-syntax",
+    "firstSeen": "2026-11-22T10:42:47.692Z"
+  },
+  "amethystliang.emoji-picker": {
+    "repoId": 1453148939,
+    "ownerId": 6427696,
+    "repository": "AmethystLiang/orca-plugin",
+    "firstSeen": "2026-11-10T20:39:32.180Z"
+  },
+  "aminechr54.agent-split": {
+    "repoId": 1449768754,
+    "ownerId": 139517320,
+    "repository": "AmineChr54/orca-agent-split",
+    "firstSeen": "2026-11-07T22:12:08.060Z"
+  },
+  "ancletoceo.ancleto-sdd": {
+    "repoId": 1477301641,
+    "ownerId": 73726076,
+    "repository": "AncletoCEO/orca-ancleto",
+    "firstSeen": "2026-11-30T03:44:21.287Z"
+  },
+  "and3r817.codegraph": {
+    "repoId": 1461559720,
+    "ownerId": 29005602,
+    "repository": "and3r817/orca-codegraph",
+    "firstSeen": "2026-11-17T16:41:32.158Z"
+  },
+  "and3r817.skills-update": {
+    "repoId": 1473779371,
+    "ownerId": 29005602,
+    "repository": "and3r817/orca-skills-update",
+    "firstSeen": "2026-11-27T00:36:53.221Z"
+  },
+  "andypeters.changes-and-pr-sidebar": {
+    "repoId": 1478578028,
+    "ownerId": 5821,
+    "repository": "andypeters/orca-changes-and-pr",
+    "firstSeen": "2026-12-01T17:22:31.987Z"
+  },
+  "angelcrown24.traffic-light": {
+    "repoId": 1460754580,
+    "ownerId": 22537210,
+    "repository": "angelcrown24/orca-traffic-light",
+    "firstSeen": "2026-11-17T01:16:37.666Z"
+  },
+  "angtdiaz.kittens-arcade": {
+    "repoId": 1465090022,
+    "ownerId": 60304947,
+    "repository": "angtdiaz/kittens-arcade",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "anhvangiang.agent-accounts": {
+    "repoId": 1453071198,
+    "ownerId": 27738449,
+    "repository": "AnhVanGiang/orca-agent-accounts",
+    "firstSeen": "2026-11-10T19:12:32.854Z"
+  },
+  "anndii.cliproxyapi-usage": {
+    "repoId": 1451123629,
+    "ownerId": 7313239,
+    "repository": "aNNdii/orca-cliproxyapi-usage",
+    "firstSeen": "2026-11-09T08:55:33.576Z"
+  },
+  "anonalabs.anona-compute": {
+    "repoId": 1454216419,
+    "ownerId": 279563360,
+    "repository": "anonalabs/anona-compute-orca",
+    "firstSeen": "2026-11-11T17:14:43.097Z"
+  },
+  "anthony-fp.agent-inbox": {
+    "repoId": 1447664604,
+    "ownerId": 30504,
+    "repository": "anthony-fp/orca-agent-inbox",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "antsht.phosphor-amber": {
+    "repoId": 1475890578,
+    "ownerId": 5156432,
+    "repository": "antsht/phosphor-amber-orca",
+    "firstSeen": "2026-11-28T18:43:01.497Z"
+  },
+  "antsht.phosphor-green": {
+    "repoId": 1472904996,
+    "ownerId": 5156432,
+    "repository": "antsht/phosphor-green-orca",
+    "firstSeen": "2026-11-26T09:18:51.967Z"
+  },
+  "aorz.bot-market": {
+    "repoId": 1482440721,
+    "ownerId": 6347990,
+    "repository": "aOrz/bot-market",
+    "firstSeen": "2026-12-04T13:17:52.589Z"
+  },
+  "aorz.prism-ricochet": {
+    "repoId": 1480471982,
+    "ownerId": 6347990,
+    "repository": "aOrz/orca-prism-ricochet",
+    "firstSeen": "2026-12-02T09:08:03.626Z"
+  },
+  "aorz.terminal-protocol": {
+    "repoId": 1480630286,
+    "ownerId": 6347990,
+    "repository": "aOrz/orca-terminal-protocol",
+    "firstSeen": "2026-12-02T11:23:14.643Z"
+  },
+  "aoyamashou.workflowy-sidebar": {
+    "repoId": 1464882736,
+    "ownerId": 88479502,
+    "repository": "aoyamashou/workflowy-in-orca",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "apple-ouyang.ai-tab-rename": {
+    "repoId": 1478677203,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-ai-tab-rename",
+    "firstSeen": "2026-12-01T02:30:40.856Z"
+  },
+  "apple-ouyang.live-usage": {
+    "repoId": 1478830540,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-live-usage",
+    "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
+  "apple-ouyang.office-preview": {
+    "repoId": 1478830115,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-office-preview",
+    "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
+  "aprilvkuo.bot-projects-board": {
+    "repoId": 1480629058,
+    "ownerId": 9441675,
+    "repository": "aprilvkuo/bot-projects-board",
+    "firstSeen": "2026-12-02T11:23:14.643Z"
+  },
+  "arnaudrinquin.pomodoro": {
+    "repoId": 1452447007,
+    "ownerId": 228886,
+    "repository": "ArnaudRinquin/orca-pomodoro",
+    "firstSeen": "2026-11-10T09:59:04.512Z"
+  },
+  "arookieofc.jetbrains-icons": {
+    "repoId": 1468603981,
+    "ownerId": 186315048,
+    "repository": "arookieofc/jetbrains-icons",
+    "firstSeen": "2026-11-23T10:43:26.872Z"
+  },
+  "arshvinw5.vesper-pp-theme": {
+    "repoId": 1459861554,
+    "ownerId": 96484421,
+    "repository": "arshvinw5/Vesper-Orca-theme",
+    "firstSeen": "2026-11-16T10:44:38.715Z"
+  },
+  "arthurlaucs.agent-ansi-palettes": {
+    "repoId": 1447876169,
+    "ownerId": 125106464,
+    "repository": "ArthurLauCS/agent-ansi-palettes",
+    "firstSeen": "2026-11-06T06:24:23.168Z"
+  },
+  "arvinho2020.bot-todo-md": {
+    "repoId": 1477986734,
+    "ownerId": 73999996,
+    "repository": "ArvinHo2020/bot-todo-md",
+    "firstSeen": "2026-11-30T15:18:36.796Z"
+  },
+  "asterysk.flightdeck": {
+    "repoId": 1469797885,
+    "ownerId": 18931813,
+    "repository": "asterysk/Orca-Flightdeck",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "atherrehan.vapi": {
+    "repoId": 1469824571,
+    "ownerId": 45193628,
+    "repository": "atherrehan/orca-vapi",
+    "firstSeen": "2026-11-25T10:17:47.584Z"
+  },
+  "augustovicente.pipeline": {
+    "repoId": 1458999950,
+    "ownerId": 41742354,
+    "repository": "augustovicente/orca-pipeline",
+    "firstSeen": "2026-11-15T16:39:37.191Z"
+  },
+  "awallsr.beads": {
+    "repoId": 1431507996,
+    "ownerId": 79927536,
+    "repository": "awallsr/orca-beads",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "aywengo.omlx": {
+    "repoId": 1460622659,
+    "ownerId": 800531,
+    "repository": "aywengo/orca-mlx-plugin",
+    "firstSeen": "2026-11-16T22:39:29.022Z"
+  },
+  "azenking.pstack": {
+    "repoId": 1481794442,
+    "ownerId": 289546651,
+    "repository": "AZenking/pstack",
+    "firstSeen": "2026-12-03T10:23:07.313Z"
+  },
+  "bahachammakhi.kube-panel": {
+    "repoId": 1452710759,
+    "ownerId": 44755179,
+    "repository": "bahachammakhi/kube-panel",
+    "firstSeen": "2026-11-10T13:39:20.220Z"
+  },
+  "balakumardev.agent-roster": {
+    "repoId": 1456336393,
+    "ownerId": 20134279,
+    "repository": "balakumardev/orca-agent-roster",
+    "firstSeen": "2026-11-13T08:18:41.991Z"
+  },
+  "balakumardev.folder-sessionizer": {
+    "repoId": 1455194672,
+    "ownerId": 20134279,
+    "repository": "balakumardev/orca-folder-sessionizer",
+    "firstSeen": "2026-11-12T12:52:10.932Z"
+  },
+  "balakumardev.worktree-kit-sync": {
+    "repoId": 1456188770,
+    "ownerId": 20134279,
+    "repository": "balakumardev/orca-worktree-kit-sync",
+    "firstSeen": "2026-11-13T06:22:59.600Z"
+  },
+  "baroned1707.claude-accounts": {
+    "repoId": 1408195948,
+    "ownerId": 61402493,
+    "repository": "baroned1707/orca-claude-accounts",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "bautistapessagno.calendar": {
+    "repoId": 1454195013,
+    "ownerId": 174156446,
+    "repository": "BautistaPessagno/orca-calendar",
+    "firstSeen": "2026-11-11T17:14:43.097Z"
+  },
+  "bautistapessagno.capture-studio": {
+    "repoId": 1470334340,
+    "ownerId": 174156446,
+    "repository": "BautistaPessagno/orca-capture",
+    "firstSeen": "2026-11-24T15:17:26.118Z"
+  },
+  "bautistapessagno.linear-issues": {
+    "repoId": 1454195158,
+    "ownerId": 174156446,
+    "repository": "BautistaPessagno/orca-linear",
+    "firstSeen": "2026-11-11T17:39:29.486Z"
+  },
+  "bautistapessagno.now-playing": {
+    "repoId": 1441966972,
+    "ownerId": 174156446,
+    "repository": "BautistaPessagno/orca-spotify",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "bawakul.go-quota": {
+    "repoId": 1466351480,
+    "ownerId": 215651188,
+    "repository": "bawakul/orca-go-quota",
+    "firstSeen": "2026-11-21T09:16:27.576Z"
+  },
+  "be0hhh.cpp-kit": {
+    "repoId": 1444720222,
+    "ownerId": 182023099,
+    "repository": "be0hhh/orca-cpp-kit",
+    "firstSeen": "2026-11-03T20:39:21.020Z"
+  },
+  "bf16-ai.bf16": {
+    "repoId": 1474584959,
+    "ownerId": 355688341,
+    "repository": "BF16-AI/bf16-orca-plugin",
+    "firstSeen": "2026-11-27T15:16:32.055Z"
+  },
+  "bhojanibilal24.activity-calendar": {
+    "repoId": 1443204535,
+    "ownerId": 274619991,
+    "repository": "bhojanibilal24/orca-activity-calendar",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "bigsy.milko": {
+    "repoId": 1449717078,
+    "ownerId": 354898,
+    "repository": "Bigsy/milko",
+    "firstSeen": "2026-11-08T11:11:49.282Z"
+  },
+  "bourras6ue.pi-token-usage": {
+    "repoId": 1474131045,
+    "ownerId": 110985817,
+    "repository": "Bourras6ue/orca-pi-token-usage",
+    "firstSeen": "2026-11-27T08:21:24.566Z"
+  },
+  "boxcompute.vm": {
+    "repoId": 1468246994,
+    "ownerId": 321363891,
+    "repository": "boxcompute/orca-plugin",
+    "firstSeen": "2026-11-23T04:20:46.997Z"
+  },
+  "brekit.kanban-for-bot": {
+    "repoId": 1483496319,
+    "ownerId": 155304101,
+    "repository": "Brekit/kanban-for-bot",
+    "firstSeen": "2026-12-04T13:17:52.589Z"
+  },
+  "brezzashen.account-keys": {
+    "repoId": 1452471179,
+    "ownerId": 239109312,
+    "repository": "brezzashen/BrezzaOrca",
+    "firstSeen": "2026-11-10T09:59:04.512Z"
+  },
+  "brian-rey-development.dbml": {
+    "repoId": 1470561888,
+    "ownerId": 200099600,
+    "repository": "brian-rey-development/orca-dbml",
+    "firstSeen": "2026-11-24T18:19:27.616Z"
+  },
+  "brodesigns.session-check": {
+    "repoId": 1462698702,
+    "ownerId": 44358188,
+    "repository": "brodesigns/orca-session-check",
+    "firstSeen": "2026-11-18T11:39:09.837Z"
+  },
+  "brodesigns.skill-usage": {
+    "repoId": 1451202841,
+    "ownerId": 44358188,
+    "repository": "brodesigns/orca-skill-usage",
+    "firstSeen": "2026-11-10T09:00:20.371Z"
+  },
+  "brodesigns.woodpecker-status": {
+    "repoId": 1450467772,
+    "ownerId": 44358188,
+    "repository": "brodesigns/orca-woodpecker-status",
+    "firstSeen": "2026-11-08T17:11:16.481Z"
+  },
+  "bwrong.codepulse": {
+    "repoId": 1313422592,
+    "ownerId": 20485299,
+    "repository": "BWrong/CodePulse",
+    "firstSeen": "2026-11-20T10:16:42.499Z"
+  },
+  "bzenky.yotei-theme": {
+    "repoId": 1467889412,
+    "ownerId": 40207162,
+    "repository": "bzenky/yotei-orca",
+    "firstSeen": "2026-11-22T19:13:47.671Z"
+  },
+  "callumjmac.talkback": {
+    "repoId": 1466937290,
+    "ownerId": 76535646,
+    "repository": "CallumJMac/orca-talkback-plugin",
+    "firstSeen": "2026-11-21T20:42:41.411Z"
+  },
+  "canhta.orcaffein": {
+    "repoId": 1466624327,
+    "ownerId": 56242791,
+    "repository": "canhta/orcaffein",
+    "firstSeen": "2026-11-21T14:42:48.872Z"
+  },
+  "caocuong2404.observability": {
+    "repoId": 1456315082,
+    "ownerId": 50004497,
+    "repository": "caocuong2404/orca-observability",
+    "firstSeen": "2026-11-13T08:18:41.991Z"
+  },
+  "carlosmanueldiaz.agent-relay": {
+    "repoId": 1459028211,
+    "ownerId": 46677574,
+    "repository": "CarlosManuelDiaz/agent-relay",
+    "firstSeen": "2026-11-15T17:11:23.159Z"
+  },
+  "carlosmanueldiaz.task-bridge": {
+    "repoId": 1458270078,
+    "ownerId": 46677574,
+    "repository": "CarlosManuelDiaz/task-bridge",
+    "firstSeen": "2026-11-14T23:39:15.027Z"
+  },
+  "cartodb.shortcut-for-orca": {
+    "repoId": 1451186004,
+    "ownerId": 1799254,
+    "repository": "CartoDB/orca-shortcut",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
+  "cattfan.enhance-prompt": {
+    "repoId": 1450002101,
+    "ownerId": 128306749,
+    "repository": "cattfan/orca-enhance-prompt",
+    "firstSeen": "2026-11-08T05:39:13.616Z"
+  },
+  "ccmax-ai.quota-monitor": {
+    "repoId": 1479505816,
+    "ownerId": 363561027,
+    "repository": "ccmax-ai/quota-monitor",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
+  "cd3vane.jetbrains-themes": {
+    "repoId": 1444412158,
+    "ownerId": 50383155,
+    "repository": "cd3vane/jetbrains-orca",
+    "firstSeen": "2026-11-03T15:13:45.643Z"
+  },
+  "cedarloom.cswap": {
+    "repoId": 1477892346,
+    "ownerId": 352180109,
+    "repository": "CedarLoom/orca-cswap",
+    "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
+  "cemalkilic.lima-recipes": {
+    "repoId": 1441988944,
+    "ownerId": 13753694,
+    "repository": "cemalkilic/lima-orca-vm-recipes",
+    "firstSeen": "2026-11-01T19:39:23.458Z"
+  },
+  "cfmleditor.cfml": {
+    "repoId": 1454682463,
+    "ownerId": 153613449,
+    "repository": "cfmleditor/orca-cfml",
+    "firstSeen": "2026-11-12T01:42:39.301Z"
+  },
+  "ch0rch.seodraft": {
+    "repoId": 1467053483,
+    "ownerId": 81523172,
+    "repository": "ch0rch/seodraft-orca",
+    "firstSeen": "2026-11-22T01:16:26.588Z"
+  },
+  "chabinhwang.hwp-viewer": {
+    "repoId": 1463145490,
+    "ownerId": 81852704,
+    "repository": "chabinhwang/orca-hwp-viewer",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "chandraliuswanto.subagent-graph": {
+    "repoId": 1450270269,
+    "ownerId": 54279573,
+    "repository": "ChandraLiuswanto/orca-subagent-graph",
+    "firstSeen": "2026-11-09T14:15:49.138Z"
+  },
+  "chantawatthanyaphattharin.pixel-base": {
+    "repoId": 1472122569,
+    "ownerId": 75719217,
+    "repository": "chantawatthanyaphattharin/pixel-base",
+    "firstSeen": "2026-11-29T23:55:18.769Z"
+  },
+  "chiduk.project-canvas": {
+    "repoId": 1480439235,
+    "ownerId": 6385430,
+    "repository": "chiduk/orca-canvas",
+    "firstSeen": "2026-12-02T08:47:59.057Z"
+  },
+  "chilango74.agent-preflight": {
+    "repoId": 1460821571,
+    "ownerId": 29829921,
+    "repository": "chilango74/orca-agent-preflight",
+    "firstSeen": "2026-11-17T03:16:59.323Z"
+  },
+  "chimeyrock999.gh-focus": {
+    "repoId": 1455209959,
+    "ownerId": 57527992,
+    "repository": "chimeyrock999/orca-github-plugins",
+    "firstSeen": "2026-11-13T12:39:27.489Z"
+  },
+  "chingqaq.shortcut-studio": {
+    "repoId": 1473945461,
+    "ownerId": 30471173,
+    "repository": "chingQAQ/shortcut-studio",
+    "firstSeen": "2026-11-27T04:19:16.330Z"
+  },
+  "choihjin.agent-haptics": {
+    "repoId": 1452414884,
+    "ownerId": 103234587,
+    "repository": "choihjin/orca-agent-haptics",
+    "firstSeen": "2026-11-10T09:00:20.371Z"
+  },
+  "choihjin.containers": {
+    "repoId": 1454683758,
+    "ownerId": 103234587,
+    "repository": "choihjin/orca-containers",
+    "firstSeen": "2026-11-12T06:23:40.305Z"
+  },
+  "choihjin.hwp-viewer": {
+    "repoId": 1465014253,
+    "ownerId": 103234587,
+    "repository": "choihjin/orca-hwp",
+    "firstSeen": "2026-11-24T03:42:43.498Z"
+  },
+  "choihjin.ps-workbench": {
+    "repoId": 1480492607,
+    "ownerId": 103234587,
+    "repository": "choihjin/orca-ps-workbench",
+    "firstSeen": "2026-12-03T01:55:51.307Z"
+  },
+  "chrisluo5311.claude-trajectory": {
+    "repoId": 1449981652,
+    "ownerId": 77089596,
+    "repository": "chrisluo5311/orca-claude-trajectory",
+    "firstSeen": "2026-11-11T15:13:52.209Z"
+  },
+  "chrisluo5311.snippets": {
+    "repoId": 1445200428,
+    "ownerId": 77089596,
+    "repository": "chrisluo5311/orca-snippet",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "christianlemer.nushell-syntax": {
+    "repoId": 1449361888,
+    "ownerId": 7995484,
+    "repository": "ChristianLemer/orca-nushell-syntax",
+    "firstSeen": "2026-11-08T22:39:34.070Z"
+  },
+  "christinaxvg.care-lens": {
+    "repoId": 1462015260,
+    "ownerId": 280850037,
+    "repository": "christinaxvg/care-lens",
+    "firstSeen": "2026-11-17T22:10:36.188Z"
+  },
+  "christinaxvg.design-direction": {
+    "repoId": 1455955403,
+    "ownerId": 280850037,
+    "repository": "christinaxvg/orca-plugin-workshop",
+    "firstSeen": "2026-11-13T03:16:28.833Z"
+  },
+  "cmdaltctr.openspec": {
+    "repoId": 1444201316,
+    "ownerId": 76873351,
+    "repository": "cmdaltctr/orca-plugin-openspec",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "cmdaltctr.release-status": {
+    "repoId": 1444201248,
+    "ownerId": 76873351,
+    "repository": "cmdaltctr/orca-plugin-prs-actions-releases-status",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "cnzgray.mattpocock-workflow": {
+    "repoId": 1457826992,
+    "ownerId": 5411281,
+    "repository": "cnzgray/orca-mattpocock-workflow",
+    "firstSeen": "2026-11-16T08:57:34.178Z"
+  },
+  "coffeepy.swampling": {
+    "repoId": 1450018509,
+    "ownerId": 20525302,
+    "repository": "coffeepy/swampling",
+    "firstSeen": "2026-11-11T16:15:40.513Z"
+  },
+  "computerhof.merge-review": {
+    "repoId": 1468933815,
+    "ownerId": 276100142,
+    "repository": "Computerhof/orca-merge-review",
+    "firstSeen": "2026-11-23T15:45:08.858Z"
+  },
+  "cplog.github-trending": {
+    "repoId": 1469572439,
+    "ownerId": 38715806,
+    "repository": "cplog/trending-for-orca",
+    "firstSeen": "2026-11-24T03:19:41.335Z"
+  },
+  "crilofer.streamdeck-bridge": {
+    "repoId": 1459981524,
+    "ownerId": 6973711,
+    "repository": "crilofer/orca-streamdeck",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "crow-rojas.spyhop": {
+    "repoId": 1481368944,
+    "ownerId": 53796435,
+    "repository": "crow-rojas/spyhop",
+    "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
+  "crsthn-slv.spaces": {
+    "repoId": 1469924567,
+    "ownerId": 129610227,
+    "repository": "crsthn-slv/orca-spaces",
+    "firstSeen": "2026-11-24T09:43:30.392Z"
+  },
+  "crunchysoul.mist-pet": {
+    "repoId": 1482395271,
+    "ownerId": 20638592,
+    "repository": "crunchysoul/mist-pet",
+    "firstSeen": "2026-12-03T16:48:20.136Z"
+  },
+  "cryptosecco.regia": {
+    "repoId": 1466873134,
+    "ownerId": 99609885,
+    "repository": "cryptosecco/orca-regia-plugin",
+    "firstSeen": "2026-11-21T19:43:00.805Z"
+  },
+  "csavur.simple-todo": {
+    "repoId": 1455967225,
+    "ownerId": 147931,
+    "repository": "csavur/simple-todo",
+    "firstSeen": "2026-11-13T00:35:20.128Z"
+  },
+  "csic21.finpulse": {
+    "repoId": 1481537197,
+    "ownerId": 99160430,
+    "repository": "csic21/finpulse",
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
+  "ctodarealpro.specsmd-fire": {
+    "repoId": 1455750079,
+    "ownerId": 6902605,
+    "repository": "ctodarealpro/orca-specsmd",
+    "firstSeen": "2026-11-12T23:12:09.515Z"
+  },
+  "cuni0716.monokai-pro-ce-theme": {
+    "repoId": 1453841336,
+    "ownerId": 9133999,
+    "repository": "cuni0716/monokai-pro-orca",
+    "firstSeen": "2026-11-11T14:15:10.402Z"
+  },
+  "cuni0716.monokai-pro-theme": {
+    "repoId": 1453841336,
+    "ownerId": 9133999,
+    "repository": "cuni0716/monokai-pro-orca",
+    "firstSeen": "2026-11-11T11:13:12.346Z"
+  },
+  "danielcech.jira-branch-link": {
+    "repoId": 1472968634,
+    "ownerId": 3081522,
+    "repository": "DanielCech/OrcaJiraPlugin",
+    "firstSeen": "2026-11-26T10:17:39.403Z"
+  },
+  "danisoronellas.dbt-syntax": {
+    "repoId": 1481963591,
+    "ownerId": 93079410,
+    "repository": "danisoronellas/orca-dbt-syntax-highlighting",
+    "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
+  "dastyx-t.antigravity-quotas": {
+    "repoId": 1483314733,
+    "ownerId": 241632995,
+    "repository": "DastyX-T/antigravity-quotas",
+    "firstSeen": "2026-12-04T10:17:10.931Z"
+  },
+  "davide97g.orchina": {
+    "repoId": 1479213038,
+    "ownerId": 45457304,
+    "repository": "davide97g/orchina",
+    "firstSeen": "2026-12-01T12:54:34.616Z"
+  },
+  "davidseptimus.armada-theme": {
+    "repoId": 1464938043,
+    "ownerId": 110404901,
+    "repository": "DavidSeptimus/armada-theme-orca-plugin",
+    "firstSeen": "2026-11-20T19:14:28.383Z"
+  },
+  "davidseptimus.cookbook": {
+    "repoId": 1482854903,
+    "ownerId": 110404901,
+    "repository": "DavidSeptimus/cookbook-orca-plugin",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
+  "davidtaboas.fountain": {
+    "repoId": 1450427308,
+    "ownerId": 725182,
+    "repository": "davidtaboas/orca-fountain-plugin",
+    "firstSeen": "2026-11-08T16:13:54.257Z"
+  },
+  "dawidsok.dim-sum-theme": {
+    "repoId": 1465136671,
+    "ownerId": 715957,
+    "repository": "dawidsok/dim-sum-orca",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "dawidwetzler.cobalt2-theme": {
+    "repoId": 1439973362,
+    "ownerId": 49675685,
+    "repository": "DawidWetzler/orca-cobalt2-theme",
+    "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "dbraum.tapd-sidebar": {
+    "repoId": 1469611375,
+    "ownerId": 4848041,
+    "repository": "Dbraum/tapd-for-orca",
+    "firstSeen": "2026-11-26T10:42:53.718Z"
+  },
+  "ddantran.rails-syntax": {
+    "repoId": 1443894440,
+    "ownerId": 351825985,
+    "repository": "ddantran/orca-rails-syntax",
+    "firstSeen": "2026-11-05T04:17:00.316Z"
+  },
+  "ddochi-nyang.bot-world": {
+    "repoId": 1466328393,
+    "ownerId": 359454302,
+    "repository": "ddochi-nyang/bot-world-plugin",
+    "firstSeen": "2026-11-21T08:42:50.455Z"
+  },
+  "ddoobyddooby.retro-98-theme": {
+    "repoId": 1469879192,
+    "ownerId": 229688200,
+    "repository": "Ddoobyddooby/orca-retro-theme",
+    "firstSeen": "2026-11-25T01:18:31.688Z"
+  },
+  "decadance-dance.plane": {
+    "repoId": 1456682852,
+    "ownerId": 86170544,
+    "repository": "decadance-dance/orca-plane",
+    "firstSeen": "2026-11-20T08:49:23.972Z"
+  },
+  "dennib.finline": {
+    "repoId": 1446064030,
+    "ownerId": 13068594,
+    "repository": "dennib/finline",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "desk36hq.quotamax": {
+    "repoId": 1473499544,
+    "ownerId": 329089886,
+    "repository": "desk36hq/quotamax",
+    "firstSeen": "2026-11-27T20:43:13.953Z"
+  },
+  "devdog-lab.antigravity-usage": {
+    "repoId": 1479457031,
+    "ownerId": 11753339,
+    "repository": "DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN",
+    "firstSeen": "2026-12-02T01:29:16.571Z"
+  },
+  "devmrko.choice-pilot": {
+    "repoId": 1481554719,
+    "ownerId": 16549019,
+    "repository": "devmrko/choice-pilot",
+    "firstSeen": "2026-12-03T02:53:41.464Z"
+  },
+  "devopsfortunato.auto-compact": {
+    "repoId": 1476008552,
+    "ownerId": 57877156,
+    "repository": "devopsfortunato/orca-auto-compact",
+    "firstSeen": "2026-11-28T21:42:37.329Z"
+  },
+  "diegohonorio.painel-trabalho": {
+    "repoId": 1450403143,
+    "ownerId": 42255462,
+    "repository": "DiegoHonorio/orca-painel",
+    "firstSeen": "2026-11-08T18:15:31.587Z"
+  },
+  "dimsedra.borderless-mono": {
+    "repoId": 1458288178,
+    "ownerId": 162383832,
+    "repository": "dimsedra/borderless-mono",
+    "firstSeen": "2026-11-15T00:38:16.550Z"
+  },
+  "dimti.taskfile-runner": {
+    "repoId": 1455375033,
+    "ownerId": 582144,
+    "repository": "dimti/orca-plugin-taskfile",
+    "firstSeen": "2026-11-25T08:21:53.246Z"
+  },
+  "dinhkarate.incognito-projects": {
+    "repoId": 1454847441,
+    "ownerId": 57869841,
+    "repository": "dinhkarate/orca-incognito",
+    "firstSeen": "2026-11-16T08:36:55.622Z"
+  },
+  "divlook.sidenote": {
+    "repoId": 1453378312,
+    "ownerId": 11136980,
+    "repository": "divlook/orca-sidenote",
+    "firstSeen": "2026-11-12T08:19:19.885Z"
+  },
+  "diwakersurya.cards-board": {
+    "repoId": 1481872155,
+    "ownerId": 7386665,
+    "repository": "diwakersurya/orca-dwkr-bot",
+    "firstSeen": "2026-12-03T08:54:27.405Z"
+  },
+  "diwakersurya.dwkr-bot": {
+    "repoId": 1481872155,
+    "ownerId": 7386665,
+    "repository": "diwakersurya/orca-dwkr-bot",
+    "firstSeen": "2026-12-03T09:48:45.915Z"
+  },
+  "dohaidang.living-ascii-themes": {
+    "repoId": 1445009325,
+    "ownerId": 41058561,
+    "repository": "dohaidang/orca-theme-plugin",
+    "firstSeen": "2026-11-04T01:40:52.596Z"
+  },
+  "dohaidang.vietnamese": {
+    "repoId": 1444105283,
+    "ownerId": 41058561,
+    "repository": "dohaidang/orca-vietnamese-plugin",
+    "firstSeen": "2026-11-03T10:39:03.733Z"
+  },
+  "dohaidang.wallpaper-studio": {
+    "repoId": 1452188762,
+    "ownerId": 41058561,
+    "repository": "dohaidang/orca-wallpaper-studio",
+    "firstSeen": "2026-11-12T10:15:06.330Z"
+  },
+  "dom8509.pi-workflow-status": {
+    "repoId": 1467774524,
+    "ownerId": 933312,
+    "repository": "dom8509/pi-workflow-status",
+    "firstSeen": "2026-11-22T18:18:02.808Z"
+  },
+  "dong4j.makefile": {
+    "repoId": 1482212536,
+    "ownerId": 20341123,
+    "repository": "dong4j/orca-makefile",
+    "firstSeen": "2026-12-04T01:00:17.479Z"
+  },
+  "donghyun-git.petting-friends": {
+    "repoId": 1462556268,
+    "ownerId": 78803763,
+    "repository": "Donghyun-git/petting-friends",
+    "firstSeen": "2026-11-18T12:20:25.794Z"
+  },
+  "dos2locos.openspec-pulse": {
+    "repoId": 1474159820,
+    "ownerId": 63706182,
+    "repository": "Dos2Locos/openspec-pulse",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "dr-xjx.session-progress": {
+    "repoId": 1461364184,
+    "ownerId": 208565774,
+    "repository": "dr-xjx/orca-session-progress",
+    "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "drecchia.telegram-bridge": {
+    "repoId": 1471712448,
+    "ownerId": 5439830,
+    "repository": "drecchia/orca-telegram-bridge",
+    "firstSeen": "2026-11-26T18:42:36.309Z"
+  },
+  "duck1eee.void-glow": {
+    "repoId": 1455043795,
+    "ownerId": 90901839,
+    "repository": "duck1eee/void-glow",
+    "firstSeen": "2026-11-12T09:11:14.306Z"
+  },
+  "duegin.ensemble": {
+    "repoId": 1459957480,
+    "ownerId": 81874051,
+    "repository": "DueGin/orca-ensemble",
+    "firstSeen": "2026-11-21T09:16:27.576Z"
+  },
+  "dungnt95.flexoki-theme": {
+    "repoId": 1472566798,
+    "ownerId": 33015211,
+    "repository": "dungnt95/orca-flexoki-theme",
+    "firstSeen": "2026-11-26T02:21:37.145Z"
+  },
+  "dungnt95.mermaid-studio": {
+    "repoId": 1473911070,
+    "ownerId": 33015211,
+    "repository": "dungnt95/mermaid-studio-orca",
+    "firstSeen": "2026-11-27T03:42:27.601Z"
+  },
+  "durumari-cloud.durumari-context": {
+    "repoId": 1474342679,
+    "ownerId": 342318185,
+    "repository": "durumari-cloud/orca-durumari-context",
+    "firstSeen": "2026-11-29T23:42:55.756Z"
+  },
+  "dustywusty.yak": {
+    "repoId": 1478602966,
+    "ownerId": 389949,
+    "repository": "dustywusty/yak-orca",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
+  "dwenking.commit-file-tree": {
+    "repoId": 1356637323,
+    "ownerId": 53037214,
+    "repository": "dwenking/commit-file-tree",
+    "firstSeen": "2026-11-26T04:43:17.080Z"
+  },
+  "ebbop.italiano": {
+    "repoId": 1448741097,
+    "ownerId": 205441686,
+    "repository": "Ebbop/orca-italiano",
+    "firstSeen": "2026-11-09T17:14:11.943Z"
+  },
+  "ebrgr.backlog-md": {
+    "repoId": 1459010071,
+    "ownerId": 28059587,
+    "repository": "ebrgr/backlog-md-orca",
+    "firstSeen": "2026-11-15T19:39:25.607Z"
+  },
+  "eddiejaoude.oss-health": {
+    "repoId": 1481224343,
+    "ownerId": 624760,
+    "repository": "eddiejaoude/orca-plugin-oss-health",
+    "firstSeen": "2026-12-03T20:47:57.566Z"
+  },
+  "ehart004.monokai-theme": {
+    "repoId": 1449636544,
+    "ownerId": 7690156,
+    "repository": "ehart004/orca-monokai-theme",
+    "firstSeen": "2026-11-07T18:39:32.735Z"
+  },
+  "ehesh.read-aloud": {
+    "repoId": 1480295566,
+    "ownerId": 23515035,
+    "repository": "Ehesh/orca-read-aloud",
+    "firstSeen": "2026-12-02T07:02:00.596Z"
+  },
+  "eliasjnior.script-runner": {
+    "repoId": 1445830071,
+    "ownerId": 5036316,
+    "repository": "eliasjnior/orca-script-runner",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "eliasjnior.worktree-notes": {
+    "repoId": 1445830253,
+    "ownerId": 5036316,
+    "repository": "eliasjnior/orca-worktree-notes",
+    "firstSeen": "2026-11-04T12:20:02.665Z",
+    "previousRepoIds": [
+      1444880386
+    ]
+  },
+  "eliomelo.potiwave-theme": {
+    "repoId": 1475037771,
+    "ownerId": 4874825,
+    "repository": "eliomelo/orca-potiwave-theme",
+    "firstSeen": "2026-11-28T00:35:31.586Z"
+  },
+  "ellebam.context-meter": {
+    "repoId": 1451358235,
+    "ownerId": 66612367,
+    "repository": "Ellebam/orca-context-meter",
+    "firstSeen": "2026-11-09T14:15:49.138Z"
+  },
+  "elonzh.fafa": {
+    "repoId": 1483714048,
+    "ownerId": 8749411,
+    "repository": "elonzh/orca-fafa",
+    "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
+  "emamalet.git-log": {
+    "repoId": 1444427278,
+    "ownerId": 43491715,
+    "repository": "emamalet/orca-git-log-panel",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "enostech-inc.worklog": {
+    "repoId": 1468201472,
+    "ownerId": 164618298,
+    "repository": "ENOSTECH-inc/orca-worklog",
+    "firstSeen": "2026-11-23T02:43:31.951Z"
+  },
+  "eppen.luban-chat": {
+    "repoId": 1470273502,
+    "ownerId": 2772936,
+    "repository": "eppen/luban-orca-plugin",
+    "firstSeen": "2026-11-24T14:43:22.375Z"
+  },
+  "erlhon9.pod": {
+    "repoId": 1456275386,
+    "ownerId": 108442817,
+    "repository": "Erlhon9/orca-pod",
+    "firstSeen": "2026-11-13T07:15:49.640Z"
+  },
+  "ernlel.d-syntax": {
+    "repoId": 1461799626,
+    "ownerId": 14764900,
+    "repository": "ernlel/orca-d-syntax",
+    "firstSeen": "2026-11-17T18:17:38.222Z"
+  },
+  "erom.agent-claude-managed": {
+    "repoId": 1467530291,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-cma",
+    "firstSeen": "2026-11-24T18:42:33.242Z"
+  },
+  "erom.agent-network": {
+    "repoId": 1459947554,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-agent-network",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "erom.agent-profiles": {
+    "repoId": 1459055882,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-agent-profiles",
+    "firstSeen": "2026-11-15T19:11:12.954Z"
+  },
+  "erom.agent-progress-sp": {
+    "repoId": 1461103177,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-agent-progress-sp",
+    "firstSeen": "2026-11-17T14:41:07.648Z"
+  },
+  "erom.agent-skills": {
+    "repoId": 1459803891,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-agent-skills",
+    "firstSeen": "2026-11-20T09:18:00.306Z"
+  },
+  "erom.human-scratchpad": {
+    "repoId": 1463064377,
+    "ownerId": 146684,
+    "repository": "eRom/orca-plugin-human-scratchpad",
+    "firstSeen": "2026-11-18T17:55:27.417Z"
+  },
+  "eskono.docker-logs": {
+    "repoId": 1446788033,
+    "ownerId": 4644133,
+    "repository": "eskono/orca-docker-logs",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "estalions.claude-code-session-status": {
+    "repoId": 1455374882,
+    "ownerId": 16132478,
+    "repository": "Estalions/claude-code-session-status",
+    "firstSeen": "2026-11-12T14:13:42.663Z"
+  },
+  "esykai.catppuccin-exact": {
+    "repoId": 1449815236,
+    "ownerId": 45533799,
+    "repository": "esykai/orca-catppuccin-exact",
+    "firstSeen": "2026-11-07T23:39:32.009Z"
+  },
+  "eszetael.polski": {
+    "repoId": 1464648239,
+    "ownerId": 166819313,
+    "repository": "Eszetael/orca-polski",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "etherll.usage-insights": {
+    "repoId": 1444892043,
+    "ownerId": 61019402,
+    "repository": "Etherll/orca-usage-insights",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "evanbiz08.feishu-agent-bridge": {
+    "repoId": 1479183952,
+    "ownerId": 214596098,
+    "repository": "evanbiz08/feishu-agent-bridge",
+    "firstSeen": "2026-12-01T12:30:53.106Z"
+  },
+  "eveetc.flutter-dart": {
+    "repoId": 1466548820,
+    "ownerId": 45205682,
+    "repository": "eveetc/flutter-dart-orca-plugin",
+    "firstSeen": "2026-11-21T13:14:14.264Z"
+  },
+  "everlightlabs.multica": {
+    "repoId": 1473516069,
+    "ownerId": 209480577,
+    "repository": "everlightlabs/orca-plugin-multica",
+    "firstSeen": "2026-11-26T18:19:21.715Z"
+  },
+  "evgarct.doop-canvas": {
+    "repoId": 1476467008,
+    "ownerId": 2476006,
+    "repository": "evgarct/orca-doop-canvas",
+    "firstSeen": "2026-11-29T14:15:56.642Z"
+  },
+  "fabiopbarbieri.azure-boards": {
+    "repoId": 1465232057,
+    "ownerId": 49872514,
+    "repository": "fabiopbarbieri/azure-boards-orca-plugin",
+    "firstSeen": "2026-11-20T10:16:42.499Z"
+  },
+  "fabiopbarbieri.omarchy": {
+    "repoId": 1451998579,
+    "ownerId": 49872514,
+    "repository": "fabiopbarbieri/omarchy-orca-plugin",
+    "firstSeen": "2026-11-10T00:33:17.505Z"
+  },
+  "facundomalgieri.oceanic-custom": {
+    "repoId": 1478125152,
+    "ownerId": 25178381,
+    "repository": "FacundoMalgieri/oceanic-orca",
+    "firstSeen": "2026-11-30T16:44:15.444Z"
+  },
+  "faisalmuhammad.assets-library": {
+    "repoId": 1455609343,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-assets-library",
+    "firstSeen": "2026-11-12T21:13:05.981Z"
+  },
+  "faisalmuhammad.graphiql": {
+    "repoId": 1446309071,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-graphiql",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "faisalmuhammad.json-visualizer": {
+    "repoId": 1449887851,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-json-visualizer",
+    "firstSeen": "2026-11-08T02:39:40.759Z"
+  },
+  "faisalmuhammad.monospace-dark": {
+    "repoId": 1443401001,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-monospace-themes",
+    "firstSeen": "2026-11-02T20:13:35.006Z"
+  },
+  "faisalmuhammad.monospace-icons": {
+    "repoId": 1443404387,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-monospace-icons",
+    "firstSeen": "2026-11-02T21:40:41.285Z"
+  },
+  "faisalmuhammad.monospace-themes": {
+    "repoId": 1443401001,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-monospace-themes",
+    "firstSeen": "2026-11-02T21:13:45.789Z"
+  },
+  "faisalmuhammad.n8n": {
+    "repoId": 1452993777,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-n8n",
+    "firstSeen": "2026-11-10T18:15:51.007Z"
+  },
+  "faisalmuhammad.news-feeds": {
+    "repoId": 1449894332,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-news-feeds",
+    "firstSeen": "2026-11-08T02:18:58.290Z"
+  },
+  "faisalmuhammad.sidequest": {
+    "repoId": 1447533444,
+    "ownerId": 3476670,
+    "repository": "faisalmuhammad/orca-sidequest",
+    "firstSeen": "2026-11-05T22:13:45.702Z"
+  },
+  "fang2hou.gruvbox-material-mix-theme": {
+    "repoId": 1464984592,
+    "ownerId": 6694722,
+    "repository": "fang2hou/orca-gruvbox-material-mix-theme",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "fang2hou.gruvbox-material-theme": {
+    "repoId": 1470289922,
+    "ownerId": 6694722,
+    "repository": "fang2hou/orca-gruvbox-material-theme",
+    "firstSeen": "2026-11-24T15:17:26.118Z"
+  },
+  "favasconcelos.pod": {
+    "repoId": 1477978795,
+    "ownerId": 758190,
+    "repository": "favasconcelos/ftools-orca-pod",
+    "firstSeen": "2026-11-30T15:18:36.796Z"
+  },
+  "fbqweasd.antigravity-usage": {
+    "repoId": 1476184864,
+    "ownerId": 31226525,
+    "repository": "fbqweasd/orca-antigravity-usage",
+    "firstSeen": "2026-11-29T02:42:30.766Z"
+  },
+  "feifeifeimoon.neo-brutalism": {
+    "repoId": 1469824307,
+    "ownerId": 26476500,
+    "repository": "feifeifeimoon/orca-neo-brutalism",
+    "firstSeen": "2026-11-24T08:21:32.059Z"
+  },
+  "felipemayerdev.omarchy-sync": {
+    "repoId": 1449684076,
+    "ownerId": 65250731,
+    "repository": "FelipeMayerDev/omarchy-theme-sync",
+    "firstSeen": "2026-11-07T20:12:29.706Z"
+  },
+  "felipemayerdev.walkthrough": {
+    "repoId": 1452618453,
+    "ownerId": 65250731,
+    "repository": "FelipeMayerDev/orca-walkthrough",
+    "firstSeen": "2026-11-10T16:39:58.800Z"
+  },
+  "felix-lj-ct.agent-inbox": {
+    "repoId": 1446473404,
+    "ownerId": 75980151,
+    "repository": "felix-lj-ct/orca-agent-inbox",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "fernando24164.clippy-companion": {
+    "repoId": 1483379500,
+    "ownerId": 9928476,
+    "repository": "fernando24164/orca-clippy-companion",
+    "firstSeen": "2026-12-04T11:02:34.355Z"
+  },
+  "fernando24164.vault-secrets": {
+    "repoId": 1483458605,
+    "ownerId": 9928476,
+    "repository": "fernando24164/vault-secrets",
+    "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "fladioarmandika.project-prs": {
+    "repoId": 1460268720,
+    "ownerId": 12187126,
+    "repository": "FladioArmandika/orca-gh-plugin",
+    "firstSeen": "2026-11-16T21:13:46.802Z"
+  },
+  "flpcovre.blade-syntax": {
+    "repoId": 1471805641,
+    "ownerId": 140737398,
+    "repository": "flpcovre/orca-blade-syntax",
+    "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "flpcovre.horizon-theme": {
+    "repoId": 1471131910,
+    "ownerId": 140737398,
+    "repository": "flpcovre/horizon-theme",
+    "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "flux-ai-agent.fluxcut": {
+    "repoId": 1442396415,
+    "ownerId": 252822752,
+    "repository": "Flux-AI-Agent/fluxcut-plugin",
+    "firstSeen": "2026-11-23T08:43:29.405Z"
+  },
+  "flybywind2.gencode-usage": {
+    "repoId": 1468822374,
+    "ownerId": 221364076,
+    "repository": "flybywind2/gencode-usage",
+    "firstSeen": "2026-11-23T14:19:09.633Z"
+  },
+  "fmcardoso.pomodoro": {
+    "repoId": 1474563564,
+    "ownerId": 5882701,
+    "repository": "fmcardoso/orca-pomodoro",
+    "firstSeen": "2026-11-27T15:16:32.055Z"
+  },
+  "francisvega.claude-cache-panel": {
+    "repoId": 1469988304,
+    "ownerId": 906119,
+    "repository": "FrancisVega/claude-cache-panel",
+    "firstSeen": "2026-11-24T10:43:29.666Z"
+  },
+  "frankgraave.sentry": {
+    "repoId": 1480876565,
+    "ownerId": 9481723,
+    "repository": "frankgraave/orca-sentry",
+    "firstSeen": "2026-12-04T19:42:24.469Z"
+  },
+  "funnysomething.idleorca": {
+    "repoId": 1483058046,
+    "ownerId": 91384193,
+    "repository": "funnysomething/IdleOrca",
+    "firstSeen": "2026-12-04T05:42:48.894Z"
+  },
+  "gabrielalmir.clickup": {
+    "repoId": 1475478648,
+    "ownerId": 98054504,
+    "repository": "gabrielalmir/orca-clickup",
+    "firstSeen": "2026-11-28T11:13:56.881Z"
+  },
+  "gabrielvidal1.ask-form": {
+    "repoId": 1464413195,
+    "ownerId": 31007874,
+    "repository": "GabrielVidal1/ask-form-orca",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "gaket.quota-dashboard": {
+    "repoId": 1476772594,
+    "ownerId": 4466100,
+    "repository": "Gaket/orca-quota-dashboard",
+    "firstSeen": "2026-11-29T15:42:16.842Z"
+  },
+  "gaoshang212.csharp": {
+    "repoId": 1442699329,
+    "ownerId": 7921785,
+    "repository": "gaoshang212/orca-csharp",
+    "firstSeen": "2026-11-02T09:19:51.152Z"
+  },
+  "gaspardmoindrot.worktree-load": {
+    "repoId": 1471639998,
+    "ownerId": 44836297,
+    "repository": "gaspardmoindrot/orca-worktree-load",
+    "firstSeen": "2026-11-25T11:42:36.368Z"
+  },
+  "gdulamat.ork-db": {
+    "repoId": 1461742878,
+    "ownerId": 48654087,
+    "repository": "gdulamat/ork-db",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "gek0v.signature-themes": {
+    "repoId": 1448822326,
+    "ownerId": 53224831,
+    "repository": "gek0v/orca-signature-themes",
+    "firstSeen": "2026-11-06T23:12:04.996Z"
+  },
+  "gentilfp.post-it": {
+    "repoId": 1474671837,
+    "ownerId": 356881,
+    "repository": "gentilfp/orca-post-it",
+    "firstSeen": "2026-11-29T21:14:38.178Z"
+  },
+  "gentilfp.snakai": {
+    "repoId": 1446983111,
+    "ownerId": 356881,
+    "repository": "gentilfp/orca-snakAI",
+    "firstSeen": "2026-11-05T16:18:38.814Z"
+  },
+  "geromendez135.pr-review": {
+    "repoId": 1455564960,
+    "ownerId": 113253381,
+    "repository": "Geromendez135/orca-pr-review",
+    "firstSeen": "2026-11-12T16:40:37.534Z"
+  },
+  "ghoulghoulgo.muse-chat": {
+    "repoId": 1480282801,
+    "ownerId": 45753560,
+    "repository": "ghoulghoulgo/orca-muse-chat",
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
+  "ghoulghoulgo.openclaw-chat": {
+    "repoId": 1483702052,
+    "ownerId": 45753560,
+    "repository": "ghoulghoulgo/orca-openclaw-chat",
+    "firstSeen": "2026-12-04T17:42:42.534Z"
+  },
+  "ghxxaqtv.agy-dart-monitor": {
+    "repoId": 1475141089,
+    "ownerId": 362186617,
+    "repository": "ghxxaqtv/agy-dart-monitor",
+    "firstSeen": "2026-11-28T03:42:29.724Z"
+  },
+  "gino8080.git-overview": {
+    "repoId": 1445790640,
+    "ownerId": 1710920,
+    "repository": "gino8080/orca-git-overview",
+    "firstSeen": "2026-11-09T08:55:33.576Z"
+  },
+  "glaicer.sidebar-player": {
+    "repoId": 1458476798,
+    "ownerId": 23294266,
+    "repository": "Glaicer/orca-sidebar-player",
+    "firstSeen": "2026-11-15T05:39:40.965Z"
+  },
+  "gokul-kulkarni.narada": {
+    "repoId": 1467596953,
+    "ownerId": 6063899,
+    "repository": "gokul-kulkarni/narada-orca",
+    "firstSeen": "2026-11-22T13:43:14.217Z"
+  },
+  "gokul-kulkarni.objectlens": {
+    "repoId": 1326383340,
+    "ownerId": 6063899,
+    "repository": "gokul-kulkarni/objectlens",
+    "firstSeen": "2026-11-22T13:43:14.217Z"
+  },
+  "gongxliang.claude-paper": {
+    "repoId": 1450372557,
+    "ownerId": 174983892,
+    "repository": "GongXLiang/Claude-paper",
+    "firstSeen": "2026-11-08T15:11:52.944Z"
+  },
+  "gook-lab.agent-scheduler": {
+    "repoId": 1460739421,
+    "ownerId": 319692094,
+    "repository": "gook-lab/orca-agent-scheduler",
+    "firstSeen": "2026-11-17T00:56:46.705Z"
+  },
+  "gops132.gray": {
+    "repoId": 1466550558,
+    "ownerId": 62019651,
+    "repository": "gOps132/gray-orca",
+    "firstSeen": "2026-11-21T13:14:14.264Z"
+  },
+  "gthjnk.clickup-tasks": {
+    "repoId": 1466298954,
+    "ownerId": 82693410,
+    "repository": "gthjnk/orca-clickup-tasks",
+    "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "guilatrova.bot-kanban-board": {
+    "repoId": 1472025846,
+    "ownerId": 14880710,
+    "repository": "guilatrova/bot-kanban-board",
+    "firstSeen": "2026-11-25T21:42:53.465Z"
+  },
+  "guilhermehs2.bot-spend-tracker": {
+    "repoId": 1480711506,
+    "ownerId": 116928454,
+    "repository": "GuilhermeHS2/bot-metrics",
+    "firstSeen": "2026-12-02T12:54:42.605Z"
+  },
+  "guillebe.inbox": {
+    "repoId": 1453008831,
+    "ownerId": 65037298,
+    "repository": "guillebe/orca-inbox",
+    "firstSeen": "2026-11-10T18:15:51.007Z"
+  },
+  "guraur.jira-day-report": {
+    "repoId": 1479031801,
+    "ownerId": 90138166,
+    "repository": "GurauR/orca-jira-day-report",
+    "firstSeen": "2026-12-02T15:48:01.159Z"
+  },
+  "gusainhimanshu.control-room": {
+    "repoId": 1467795697,
+    "ownerId": 3341820,
+    "repository": "gusainhimanshu/orca-control-room-plugin",
+    "firstSeen": "2026-11-25T07:19:09.106Z"
+  },
+  "gyach.deepseek-balance": {
+    "repoId": 1477577926,
+    "ownerId": 9217872,
+    "repository": "gyach/orca-deepseek-balance",
+    "firstSeen": "2026-11-30T08:43:58.820Z"
+  },
+  "gzimbron.svelte-syntax": {
+    "repoId": 1443718470,
+    "ownerId": 7065779,
+    "repository": "gzimbron/svelte-syntax-orca",
+    "firstSeen": "2026-11-03T02:39:31.994Z"
+  },
+  "gzimbron.vuejs-lang": {
+    "repoId": 1443689564,
+    "ownerId": 7065779,
+    "repository": "gzimbron/vuejs-lang-orca",
+    "firstSeen": "2026-11-03T02:20:17.984Z"
+  },
+  "h00ns.test-runner": {
+    "repoId": 1465406152,
+    "ownerId": 97011015,
+    "repository": "h00ns/test-runner-for-orca",
+    "firstSeen": "2026-11-20T13:43:09.438Z"
+  },
+  "hackoak.gitscope": {
+    "repoId": 1479074450,
+    "ownerId": 42913248,
+    "repository": "Hackoak/GitScope",
+    "firstSeen": "2026-12-01T13:47:35.312Z"
+  },
+  "hadisd.markdown-colorize": {
+    "repoId": 1450798059,
+    "ownerId": 125417294,
+    "repository": "Hadisd/markdown-colorize",
+    "firstSeen": "2026-11-09T03:27:05.381Z"
+  },
+  "hadisd.moonlit-pastel": {
+    "repoId": 1448946642,
+    "ownerId": 125417294,
+    "repository": "Hadisd/moonlit-pastel",
+    "firstSeen": "2026-11-07T02:18:07.362Z"
+  },
+  "hadisd.quiet-pastel": {
+    "repoId": 1448951715,
+    "ownerId": 125417294,
+    "repository": "Hadisd/quiet-pastel",
+    "firstSeen": "2026-11-07T02:39:14.006Z"
+  },
+  "hajubal.json-editor": {
+    "repoId": 1481615131,
+    "ownerId": 30306097,
+    "repository": "hajubal/orca-json-editor",
+    "firstSeen": "2026-12-03T04:24:49.181Z"
+  },
+  "hanyscz.deepseek-credit": {
+    "repoId": 1471693154,
+    "ownerId": 20701109,
+    "repository": "hanyscz/orca-deepseek-credit",
+    "firstSeen": "2026-11-25T12:24:35.681Z"
+  },
+  "harsh97.agent-awake-display-off": {
+    "repoId": 1459206358,
+    "ownerId": 12786118,
+    "repository": "harsh97/agent-awake-display-off",
+    "firstSeen": "2026-11-15T20:39:05.036Z"
+  },
+  "harsh97.command-code-usage": {
+    "repoId": 1459206208,
+    "ownerId": 12786118,
+    "repository": "harsh97/command-code-usage",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "harsh97.muse-usage": {
+    "repoId": 1459206271,
+    "ownerId": 12786118,
+    "repository": "harsh97/muse-usage",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "hasanalituran.toggle-light-dark-theme": {
+    "repoId": 1466412173,
+    "ownerId": 8539918,
+    "repository": "hasanalituran/orca-auto-dark-mode-windows",
+    "firstSeen": "2026-11-21T11:14:00.764Z"
+  },
+  "hds-vdomingos.github-explorer": {
+    "repoId": 1475560025,
+    "ownerId": 156004750,
+    "repository": "hds-vdomingos/orca-github-explorer",
+    "firstSeen": "2026-11-28T12:42:25.891Z"
+  },
+  "heartinsert.topology-dispatch": {
+    "repoId": 1481174678,
+    "ownerId": 16183829,
+    "repository": "heartInsert/topology-dispatch",
+    "firstSeen": "2026-12-02T19:26:01.972Z"
+  },
+  "heath0xff.stillwater": {
+    "repoId": 1442181874,
+    "ownerId": 35548666,
+    "repository": "heath0xFF/stillwater",
+    "firstSeen": "2026-11-04T13:40:05.964Z"
+  },
+  "heibaige123.vscode-icons": {
+    "repoId": 1481110853,
+    "ownerId": 58593878,
+    "repository": "heibaige123/orca-vscode-icons",
+    "firstSeen": "2026-12-03T05:49:09.370Z"
+  },
+  "henryma96.telegram-bridge": {
+    "repoId": 1468652099,
+    "ownerId": 11695523,
+    "repository": "HenryMa96/orca-telegram-bridge",
+    "firstSeen": "2026-11-23T13:18:57.617Z"
+  },
+  "hexmyn.service-pack-sky": {
+    "repoId": 1462470919,
+    "ownerId": 160804092,
+    "repository": "hexmyn/orca-win-2000-theme",
+    "firstSeen": "2026-11-18T08:18:52.219Z"
+  },
+  "heycqing.agy-usage-local": {
+    "repoId": 1477483178,
+    "ownerId": 19289180,
+    "repository": "heycqing/orca-agy-usage",
+    "firstSeen": "2026-11-30T06:59:30.619Z"
+  },
+  "heyfey.vaporview": {
+    "repoId": 1459724264,
+    "ownerId": 19587790,
+    "repository": "heyfey/vaporview-orca",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "hijiri-sec.microsandbox-workspaces": {
+    "repoId": 1480934563,
+    "ownerId": 251079815,
+    "repository": "hijiri-sec/microsandbox-workspaces",
+    "firstSeen": "2026-12-02T19:26:01.972Z"
+  },
+  "hilbana.hilbana": {
+    "repoId": 1451666508,
+    "ownerId": 310960506,
+    "repository": "hilbana/orca-plugin",
+    "firstSeen": "2026-11-09T18:40:05.940Z"
+  },
+  "hlhr202.argocd": {
+    "repoId": 1477425347,
+    "ownerId": 2355528,
+    "repository": "hlhr202/orca-argocd",
+    "firstSeen": "2026-11-30T06:35:29.513Z"
+  },
+  "hlhr202.carbon-indigo": {
+    "repoId": 1476651777,
+    "ownerId": 2355528,
+    "repository": "hlhr202/Orca-Carbon-Indigo",
+    "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
+  "hlhr202.kubernetes": {
+    "repoId": 1478213043,
+    "ownerId": 2355528,
+    "repository": "hlhr202/orca-kubernetes",
+    "firstSeen": "2026-11-30T18:22:17.520Z"
+  },
+  "hmdrams-dev.alias": {
+    "repoId": 1464976261,
+    "ownerId": 116369056,
+    "repository": "HMDRAMS-DEV/orca-plugin-alias",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "houdunwang.droid-usage": {
+    "repoId": 1480971037,
+    "ownerId": 13848593,
+    "repository": "houdunwang/orca-droid-usage",
+    "firstSeen": "2026-12-02T16:25:24.857Z"
+  },
+  "hseunghwan.coordinator-board": {
+    "repoId": 1471120733,
+    "ownerId": 47944635,
+    "repository": "hseunghwan/orca-coordinator-board",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "hsnils.github-notifications": {
+    "repoId": 1462169986,
+    "ownerId": 26026366,
+    "repository": "HSnils/orca-github-notifications",
+    "firstSeen": "2026-11-18T11:39:09.837Z"
+  },
+  "hu-qi.grape-tasks": {
+    "repoId": 1474109095,
+    "ownerId": 17986122,
+    "repository": "hu-qi/orca-grape-tasks",
+    "firstSeen": "2026-11-27T07:42:51.937Z"
+  },
+  "hubo1989.codegraph-init": {
+    "repoId": 1446601247,
+    "ownerId": 770080,
+    "repository": "hubo1989/orca-codegraph-init",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "husrevkorpe.turkce": {
+    "repoId": 1472833723,
+    "ownerId": 142094173,
+    "repository": "HusrevKorpe/orca-turkce",
+    "firstSeen": "2026-11-26T08:47:35.948Z"
+  },
+  "hygorfragas.sftp-bridge": {
+    "repoId": 1470316484,
+    "ownerId": 49405898,
+    "repository": "hygorfragas/sftp-bridge",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "iamfaist.source-control": {
+    "repoId": 1474503423,
+    "ownerId": 147599377,
+    "repository": "iamfaist/orca-source-control",
+    "firstSeen": "2026-11-27T14:17:33.641Z"
+  },
+  "ianwelerson.strukt": {
+    "repoId": 1471910480,
+    "ownerId": 20309515,
+    "repository": "ianwelerson/strukt",
+    "firstSeen": "2026-12-04T22:43:05.576Z"
+  },
+  "ianwelerson.strukt-dashboards": {
+    "repoId": 1471910480,
+    "ownerId": 20309515,
+    "repository": "ianwelerson/strukt",
+    "firstSeen": "2026-12-04T17:16:25.620Z"
+  },
+  "ianwelerson.strukt-editor": {
+    "repoId": 1471910480,
+    "ownerId": 20309515,
+    "repository": "ianwelerson/strukt",
+    "firstSeen": "2026-12-03T22:22:56.023Z"
+  },
+  "ias0nas.seaqull": {
+    "repoId": 1450463636,
+    "ownerId": 9936844,
+    "repository": "ias0nas/SeaQull",
+    "firstSeen": "2026-11-10T21:13:18.593Z"
+  },
+  "ibazylchuk.openspec-board": {
+    "repoId": 1451586319,
+    "ownerId": 663999,
+    "repository": "IBazylchuk/orca-plugin-openspec-board",
+    "firstSeen": "2026-11-09T19:14:58.688Z"
+  },
+  "icaceresc.b-side": {
+    "repoId": 1465869478,
+    "ownerId": 103128282,
+    "repository": "icaceresc/b-side",
+    "firstSeen": "2026-11-21T02:20:37.058Z"
+  },
+  "icaceresc.pixtuoid-office": {
+    "repoId": 1463948053,
+    "ownerId": 103128282,
+    "repository": "icaceresc/pixtuoid-orca-windows",
+    "firstSeen": "2026-11-21T17:43:08.726Z"
+  },
+  "iml885203.orbit-status": {
+    "repoId": 1445257937,
+    "ownerId": 17023091,
+    "repository": "iml885203/orca-orbit",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "incompletebiped.localdock": {
+    "repoId": 1410848657,
+    "ownerId": 16612816,
+    "repository": "incompletebiped/orca-localdock",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "inody.solarized-dark-theme": {
+    "repoId": 1464184104,
+    "ownerId": 13987367,
+    "repository": "inody/orca-solarized-dark-theme",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "insforge.instabox": {
+    "repoId": 1442493926,
+    "ownerId": 198419463,
+    "repository": "InsForge/orca-instabox-plugin",
+    "firstSeen": "2026-11-02T05:39:32.817Z"
+  },
+  "iosrxwy.chatstamp": {
+    "repoId": 1357240862,
+    "ownerId": 184130225,
+    "repository": "iosrxwy/ChatStamp",
+    "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "irozuku.backdrop": {
+    "repoId": 1478538308,
+    "ownerId": 76766154,
+    "repository": "Irozuku/backdrop",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
+  "ishubhoshaha.apple-reminders": {
+    "repoId": 1466228157,
+    "ownerId": 7293317,
+    "repository": "ishubhoshaha/orca-apple-reminders",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "ivanha-dev.openproject": {
+    "repoId": 1446347493,
+    "ownerId": 114482426,
+    "repository": "IvanHa-dev/mcp-openproject",
+    "firstSeen": "2026-11-05T00:35:49.772Z"
+  },
+  "ivanmunozruiz.claude-autoswitch": {
+    "repoId": 1471545967,
+    "ownerId": 11923105,
+    "repository": "ivanmunozruiz/orca-claude-autoswitch",
+    "firstSeen": "2026-11-25T10:17:47.584Z"
+  },
+  "ivanscm.bmad-tickets-viewer": {
+    "repoId": 1474879172,
+    "ownerId": 278208,
+    "repository": "ivanscm/bmad-tickets-viewer",
+    "firstSeen": "2026-11-27T20:43:13.953Z"
+  },
+  "ivo922.everforest-theme": {
+    "repoId": 1442610915,
+    "ownerId": 59027079,
+    "repository": "ivo922/everforest-theme",
+    "firstSeen": "2026-11-02T07:17:52.172Z"
+  },
+  "ivo922.liquid-syntax": {
+    "repoId": 1443441615,
+    "ownerId": 59027079,
+    "repository": "ivo922/liquid-syntax",
+    "firstSeen": "2026-11-05T09:15:58.009Z"
+  },
+  "j7-dev.gherkin-syntax": {
+    "repoId": 1452319779,
+    "ownerId": 9213776,
+    "repository": "j7-dev/orca-gherkin-syntax",
+    "firstSeen": "2026-11-10T07:15:44.809Z"
+  },
+  "jajaspider.usage-statusbar": {
+    "repoId": 1479428950,
+    "ownerId": 16714415,
+    "repository": "jajaspider/orca-usage-statusbar",
+    "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
+  "jake-101.ahakey": {
+    "repoId": 1453143696,
+    "ownerId": 39825740,
+    "repository": "jake-101/ahakey-x1",
+    "firstSeen": "2026-11-10T22:13:15.972Z"
+  },
+  "jalarrea2.agent-trace": {
+    "repoId": 1458043945,
+    "ownerId": 269060510,
+    "repository": "jalarrea2/orca-agent-trace",
+    "firstSeen": "2026-11-15T14:39:24.670Z"
+  },
+  "jamesjfoong.github-workbench": {
+    "repoId": 1450390956,
+    "ownerId": 52956968,
+    "repository": "jamesjfoong/orca-plugin-github-workbench",
+    "firstSeen": "2026-11-08T15:39:43.515Z"
+  },
+  "jameslatajan.openspec": {
+    "repoId": 1461167067,
+    "ownerId": 45154585,
+    "repository": "jameslatajan/orca-openspec",
+    "firstSeen": "2026-11-18T07:16:51.432Z"
+  },
+  "jameslatajan.svn": {
+    "repoId": 1463679757,
+    "ownerId": 45154585,
+    "repository": "jameslatajan/orca-svn",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "jargez.docker-vm": {
+    "repoId": 1392323464,
+    "ownerId": 17633366,
+    "repository": "JargeZ/orca-recipes",
+    "firstSeen": "2026-11-07T09:19:31.194Z"
+  },
+  "jason-shen2.t3-ocean-light": {
+    "repoId": 1475345620,
+    "ownerId": 287273204,
+    "repository": "Jason-Shen2/t3-ocean-for-orca",
+    "firstSeen": "2026-11-28T08:19:16.401Z"
+  },
+  "javierorp.nan-credits": {
+    "repoId": 1458187205,
+    "ownerId": 55992061,
+    "repository": "javierorp/orca-nan-credits",
+    "firstSeen": "2026-11-15T11:39:44.091Z"
+  },
+  "javiervinus.vinus-arcade": {
+    "repoId": 1455830705,
+    "ownerId": 24733930,
+    "repository": "Javiervinus/vinus-arcade-orca",
+    "firstSeen": "2026-11-12T21:13:05.981Z"
+  },
+  "jdflament.coordinator-board": {
+    "repoId": 1452892838,
+    "ownerId": 24875026,
+    "repository": "jdflament/orca-coordinator",
+    "firstSeen": "2026-11-14T07:39:35.652Z"
+  },
+  "jecyxyf.tps-stats": {
+    "repoId": 1449216058,
+    "ownerId": 89952284,
+    "repository": "jecyxyf/Orca-TPS-Plugin",
+    "firstSeen": "2026-11-08T04:00:42.683Z"
+  },
+  "jeong-jae-hun.ping-inbox": {
+    "repoId": 1454137375,
+    "ownerId": 122011723,
+    "repository": "Jeong-Jae-Hun/orca-ping-public",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "jerrazuw.gallery-panel-demo": {
+    "repoId": 1424680336,
+    "ownerId": 297254608,
+    "repository": "jerrazuw/orca-gallery-panel",
+    "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "jiang-xiaoxing.quiet-usage": {
+    "repoId": 1472998788,
+    "ownerId": 323080157,
+    "repository": "Jiang-Xiaoxing/orca-quiet-usage",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "jiangwanyutao.claude-theme": {
+    "repoId": 1450899416,
+    "ownerId": 94118879,
+    "repository": "jiangwanyutao/orca-claude-theme",
+    "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "jiaonang.zh-cn": {
+    "repoId": 1471399608,
+    "ownerId": 9261122,
+    "repository": "jiaonang/orca-chinese",
+    "firstSeen": "2026-11-25T07:19:09.106Z"
+  },
+  "jig-harness.jig": {
+    "repoId": 1442927570,
+    "ownerId": 344299046,
+    "repository": "jig-harness/orca-plugin",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "jimliu.open-artifact": {
+    "repoId": 1481481792,
+    "ownerId": 648674,
+    "repository": "JimLiu/open-artifact-orca",
+    "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
+  "jodac.git-controls": {
+    "repoId": 1443512208,
+    "ownerId": 24722398,
+    "repository": "JoDaC/orca-git-controls",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "jolynestarchaser.svg-annotate": {
+    "repoId": 1454922581,
+    "ownerId": 210427748,
+    "repository": "jolynestarchaser/orca-svg-annotate",
+    "firstSeen": "2026-11-12T09:11:14.306Z"
+  },
+  "jonah-chan.gitee": {
+    "repoId": 1481984444,
+    "ownerId": 80475900,
+    "repository": "Jonah-Chan/orca-gitee",
+    "firstSeen": "2026-12-03T10:47:38.581Z"
+  },
+  "jondmarien.discord-presence": {
+    "repoId": 1357830522,
+    "ownerId": 2687328,
+    "repository": "jondmarien/orca-discord-presence",
+    "firstSeen": "2026-11-05T04:39:18.589Z"
+  },
+  "joneszeng.orchestra": {
+    "repoId": 1446615741,
+    "ownerId": 37136863,
+    "repository": "JonesZeng/orca-orchestra",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "jonstuebe.todos": {
+    "repoId": 1458007942,
+    "ownerId": 156722,
+    "repository": "jonstuebe/orca-todos",
+    "firstSeen": "2026-11-14T18:15:34.260Z"
+  },
+  "jookebawx.agent-sounds": {
+    "repoId": 1479313723,
+    "ownerId": 110410554,
+    "repository": "jookebawx/orca-agent-sounds",
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
+  "jookebawx.bastion": {
+    "repoId": 1479170767,
+    "ownerId": 110410554,
+    "repository": "jookebawx/orca-bastion",
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
+  "jozoko.agy-swarm": {
+    "repoId": 1474899615,
+    "ownerId": 8778425,
+    "repository": "Jozoko/orca-plugin-agy",
+    "firstSeen": "2026-11-27T23:15:19.804Z"
+  },
+  "juancruzc97.parquet-viewer": {
+    "repoId": 1465664118,
+    "ownerId": 63983689,
+    "repository": "JuanCruzC97/orca-parquet-viewer",
+    "firstSeen": "2026-11-20T16:43:33.966Z"
+  },
+  "juanikitro.agent-supervisor": {
+    "repoId": 1482142997,
+    "ownerId": 78654392,
+    "repository": "juanikitro/orca-agent-supervisor",
+    "firstSeen": "2026-12-03T13:24:07.420Z"
+  },
+  "juanpe.mobile-launchpad": {
+    "repoId": 1471711161,
+    "ownerId": 1409041,
+    "repository": "Juanpe/orca-mobile-launchpad",
+    "firstSeen": "2026-11-26T00:37:12.114Z"
+  },
+  "juanpe.pit-wall": {
+    "repoId": 1468725454,
+    "ownerId": 1409041,
+    "repository": "Juanpe/orca-pit-wall",
+    "firstSeen": "2026-11-23T12:45:46.245Z"
+  },
+  "juansarnaude.orcaj": {
+    "repoId": 1473252385,
+    "ownerId": 86983117,
+    "repository": "juansarnaude/OrcaJ",
+    "firstSeen": "2026-11-30T21:18:06.569Z"
+  },
+  "k22pr.arctic-night-theme": {
+    "repoId": 201760770,
+    "ownerId": 12038868,
+    "repository": "k22pr/arctic-night-theme",
+    "firstSeen": "2026-11-30T10:19:13.744Z"
+  },
+  "kaichenqu.multica-inbox": {
+    "repoId": 1478583828,
+    "ownerId": 156231319,
+    "repository": "KaichenQu/orca-multica",
+    "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "karazum.fizz-syntax": {
+    "repoId": 1455895675,
+    "ownerId": 36571184,
+    "repository": "karazum/orca-fizz-syntax",
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
+  "karazum.make-syntax": {
+    "repoId": 1456562062,
+    "ownerId": 36571184,
+    "repository": "karazum/orca-make-syntax",
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
+  "kawamura0807.asana-tasks": {
+    "repoId": 1460044809,
+    "ownerId": 110145678,
+    "repository": "kawamura0807/orca-asana-tasks",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "kdb-wind.strange-life": {
+    "repoId": 1481537761,
+    "ownerId": 271925278,
+    "repository": "KDB-Wind/strange-life",
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
+  "keltuo.touchbar-claude": {
+    "repoId": 1479074319,
+    "ownerId": 2955345,
+    "repository": "keltuo/touchbar-claude-orca",
+    "firstSeen": "2026-12-01T10:23:17.133Z"
+  },
+  "kennedytedesco.wake": {
+    "repoId": 1471043244,
+    "ownerId": 999232,
+    "repository": "KennedyTedesco/wake",
+    "firstSeen": "2026-11-25T03:43:17.712Z"
+  },
+  "kianxm.luau-syntax": {
+    "repoId": 1446327006,
+    "ownerId": 73912215,
+    "repository": "kianxm/orca-luau",
+    "firstSeen": "2026-11-05T00:35:49.772Z"
+  },
+  "klausbegnis.agent-center": {
+    "repoId": 1455824267,
+    "ownerId": 68127491,
+    "repository": "klausbegnis/agent-center",
+    "firstSeen": "2026-11-12T22:39:17.336Z"
+  },
+  "klcd.agent-permissions": {
+    "repoId": 1455781426,
+    "ownerId": 26007047,
+    "repository": "klcd/agent-cli-permissions",
+    "firstSeen": "2026-11-13T07:15:49.640Z"
+  },
+  "kloppers-labs.azure-devops": {
+    "repoId": 1449153492,
+    "ownerId": 334841805,
+    "repository": "kloppers-labs/orca-azure-devops",
+    "firstSeen": "2026-11-10T09:00:20.371Z"
+  },
+  "kolebayev.narrow-markdown": {
+    "repoId": 1440333829,
+    "ownerId": 24884175,
+    "repository": "kolebayev/orca-md-layout",
+    "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "kvdecvlt.russian-language": {
+    "repoId": 1367852002,
+    "ownerId": 92969018,
+    "repository": "kvdecvlt/orca-russian-language",
+    "firstSeen": "2026-11-22T04:42:47.271Z"
+  },
+  "ky1ezer0.git-graph": {
+    "repoId": 1446942384,
+    "ownerId": 61507247,
+    "repository": "Ky1ezer0/orca-git-graph",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "kyino-pan.agent-activity": {
+    "repoId": 1444060793,
+    "ownerId": 63436915,
+    "repository": "Kyino-Pan/agents-director",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "l1155665.project-board": {
+    "repoId": 1479129515,
+    "ownerId": 58096370,
+    "repository": "l1155665/orca-project-board",
+    "firstSeen": "2026-12-01T10:23:17.133Z"
+  },
+  "lamtuanvu.cv-hub": {
+    "repoId": 1390260454,
+    "ownerId": 3332603,
+    "repository": "lamtuanvu/cv-hub-orca-plugin",
+    "firstSeen": "2026-11-23T09:22:48.769Z"
+  },
+  "lazy9sascha.p-999k": {
+    "repoId": 1462856636,
+    "ownerId": 9911649,
+    "repository": "lazy9sascha/p-999k",
+    "firstSeen": "2026-11-27T02:22:17.757Z"
+  },
+  "lazyjerry.forrrk": {
+    "repoId": 1450076334,
+    "ownerId": 22562898,
+    "repository": "lazyjerry/orca-forrrk",
+    "firstSeen": "2026-11-09T13:16:10.415Z"
+  },
+  "lazyjerry.todo-list": {
+    "repoId": 1450910676,
+    "ownerId": 22562898,
+    "repository": "lazyjerry/todo-for-orca",
+    "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "leeleelee3264.spyhop-orca": {
+    "repoId": 1460948798,
+    "ownerId": 35620531,
+    "repository": "leeleelee3264/spyhop-orca",
+    "firstSeen": "2026-11-17T05:39:16.536Z"
+  },
+  "leo-ni88.agent-island": {
+    "repoId": 1471961907,
+    "ownerId": 65437462,
+    "repository": "Leo-Ni88/orca-island",
+    "firstSeen": "2026-11-26T08:21:26.584Z"
+  },
+  "leo-ni88.multica": {
+    "repoId": 1472605956,
+    "ownerId": 65437462,
+    "repository": "Leo-Ni88/orca-multica",
+    "firstSeen": "2026-11-26T03:19:31.944Z"
+  },
+  "leobessin.mongo-studio": {
+    "repoId": 1460156950,
+    "ownerId": 72224798,
+    "repository": "LeoBessin/orca-mongo-studio",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "li363920783.tapd-todo": {
+    "repoId": 1472925023,
+    "ownerId": 42560742,
+    "repository": "li363920783/orca-tapd-todo",
+    "firstSeen": "2026-11-26T09:18:51.967Z"
+  },
+  "li363920783.tok-speed": {
+    "repoId": 1482986727,
+    "ownerId": 42560742,
+    "repository": "li363920783/orca-tok-speed",
+    "firstSeen": "2026-12-04T04:17:26.294Z"
+  },
+  "lielinah.pixel-office": {
+    "repoId": 1477546715,
+    "ownerId": 98141404,
+    "repository": "LielinaH/orca-pixel-office",
+    "firstSeen": "2026-11-30T09:23:16.057Z"
+  },
+  "lifegood-acc.3d-modeler": {
+    "repoId": 1469140011,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/3d-modeler",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "lifegood-acc.model-viewer-3d": {
+    "repoId": 1467266502,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/model-viewer-3d",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "lifegood-acc.step-viewer-3d": {
+    "repoId": 1467266834,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/step-viewer-3d",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "lilykos.design-canvas": {
+    "repoId": 1472450433,
+    "ownerId": 2445433,
+    "repository": "Lilykos/orca-design",
+    "firstSeen": "2026-11-26T01:44:18.372Z"
+  },
+  "lilykos.fishbone-api-usage": {
+    "repoId": 1483624256,
+    "ownerId": 2445433,
+    "repository": "Lilykos/fishbone-api-usage",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
+  "lilykos.openrouter-usage": {
+    "repoId": 1453417604,
+    "ownerId": 2445433,
+    "repository": "Lilykos/orca-openrouter-usage",
+    "firstSeen": "2026-11-11T02:17:53.939Z"
+  },
+  "lilykos.the-lobby": {
+    "repoId": 1456960610,
+    "ownerId": 2445433,
+    "repository": "Lilykos/orca-the-lobby",
+    "firstSeen": "2026-11-13T19:12:38.522Z"
+  },
+  "lindoo67.drawio": {
+    "repoId": 1440632874,
+    "ownerId": 268206566,
+    "repository": "lindoo67/drawio-plugin",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "linkrjr.buildkite-orca-plugin": {
+    "repoId": 1454916811,
+    "ownerId": 71968,
+    "repository": "linkrjr/buildkite-orca-plugin",
+    "firstSeen": "2026-11-18T23:13:07.938Z"
+  },
+  "lkgilgamesh.ayu": {
+    "repoId": 1440935757,
+    "ownerId": 6620302,
+    "repository": "LKGilgamesh/orca-ayu",
+    "firstSeen": "2026-10-31T14:39:05.596Z"
+  },
+  "llima.craftar": {
+    "repoId": 1448274479,
+    "ownerId": 777984,
+    "repository": "llima/craftar-orca",
+    "firstSeen": "2026-11-09T01:16:08.445Z"
+  },
+  "loqiu.wechat-binding": {
+    "repoId": 1481682840,
+    "ownerId": 35633174,
+    "repository": "loqiu/Orca-WeChat-Bridge",
+    "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
+  "luckjokerwang.nightwave-theme": {
+    "repoId": 1481783160,
+    "ownerId": 168917197,
+    "repository": "luckjokerwang/nightwave-theme",
+    "firstSeen": "2026-12-03T07:28:45.285Z"
+  },
+  "lukechu88.weixin-clawbot": {
+    "repoId": 1478705407,
+    "ownerId": 189251820,
+    "repository": "Lukechu88/orca-weixin",
+    "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "lukkaz.autopilot": {
+    "repoId": 1482667120,
+    "ownerId": 5005962,
+    "repository": "Lukkaz/OrcaAutopilot",
+    "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
+  "luxiangze.plasmid-viewer": {
+    "repoId": 1474437404,
+    "ownerId": 48643189,
+    "repository": "luxiangze/plasmid-viewer",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "manasbhati24.before-after": {
+    "repoId": 1455952849,
+    "ownerId": 284469418,
+    "repository": "manasbhati24/orca-before-after",
+    "firstSeen": "2026-11-28T05:16:04.915Z"
+  },
+  "mancunianez.ukrainian": {
+    "repoId": 1452944727,
+    "ownerId": 20801333,
+    "repository": "mancunianez/orca-ukrainian",
+    "firstSeen": "2026-11-10T17:12:20.405Z"
+  },
+  "manomilano.mascots": {
+    "repoId": 1465980168,
+    "ownerId": 75548110,
+    "repository": "manomilano/orca-mascots",
+    "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "marcelofrau.confluence": {
+    "repoId": 1472836959,
+    "ownerId": 1341820,
+    "repository": "marcelofrau/orca-confluence",
+    "firstSeen": "2026-11-26T08:47:35.948Z"
+  },
+  "marcelofrau.markdown-themes": {
+    "repoId": 1472777845,
+    "ownerId": 1341820,
+    "repository": "marcelofrau/orca-markdown-themes",
+    "firstSeen": "2026-11-26T07:42:21.721Z"
+  },
+  "marciusmcflay.antigravity-usage": {
+    "repoId": 1477155981,
+    "ownerId": 2756956,
+    "repository": "MarciusMcflay/antigravity-usage",
+    "firstSeen": "2026-11-29T23:42:55.756Z"
+  },
+  "marco-calderon.nord-midnight-theme": {
+    "repoId": 1448862369,
+    "ownerId": 47753684,
+    "repository": "marco-calderon/nord-midnight-orca-theme",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "marcoronline.ballast": {
+    "repoId": 1455184754,
+    "ownerId": 7857568,
+    "repository": "MarcorOnline/ballast-orca-plugin",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "mars-crater.jsonnet-syntax": {
+    "repoId": 1444137360,
+    "ownerId": 285895746,
+    "repository": "mars-crater/orca-jsonnet-syntax",
+    "firstSeen": "2026-11-03T12:40:04.830Z"
+  },
+  "mathiassol.notes": {
+    "repoId": 1461449993,
+    "ownerId": 114577027,
+    "repository": "mathiassol/orca-notes",
+    "firstSeen": "2026-11-17T13:40:14.176Z"
+  },
+  "mathiassol.prisjakt-tracker": {
+    "repoId": 1459805701,
+    "ownerId": 114577027,
+    "repository": "mathiassol/prisjakt-tracker",
+    "firstSeen": "2026-11-16T09:47:12.363Z"
+  },
+  "mathiassol.sweep": {
+    "repoId": 1482683148,
+    "ownerId": 114577027,
+    "repository": "mathiassol/orca-sweep",
+    "firstSeen": "2026-12-03T21:19:32.172Z"
+  },
+  "matteoeusebi.italiano": {
+    "repoId": 1455231145,
+    "ownerId": 263868399,
+    "repository": "matteoeusebi/orca-italiano",
+    "firstSeen": "2026-11-12T12:21:15.853Z"
+  },
+  "matteoeusebi.pulse": {
+    "repoId": 1458358057,
+    "ownerId": 263868399,
+    "repository": "matteoeusebi/orca-pulse",
+    "firstSeen": "2026-11-15T02:19:48.080Z"
+  },
+  "mattguetta.superset-dark-theme": {
+    "repoId": 1465487677,
+    "ownerId": 11231454,
+    "repository": "mattguetta/orca-theme-superset-dark",
+    "firstSeen": "2026-11-20T14:16:57.417Z"
+  },
+  "maxfedorov.youtrack-for-orca": {
+    "repoId": 1453789863,
+    "ownerId": 10705898,
+    "repository": "maxfedorov/youtrack-for-orca",
+    "firstSeen": "2026-11-11T11:39:58.743Z"
+  },
+  "maximeberetvas.dbt-syntax": {
+    "repoId": 1474335257,
+    "ownerId": 295840340,
+    "repository": "MaximeBeretvas/orca-dbt-syntax",
+    "firstSeen": "2026-11-27T11:16:09.316Z"
+  },
+  "maximechbt.beads-orca-ui": {
+    "repoId": 1450307615,
+    "ownerId": 14289013,
+    "repository": "maximechbt/beads-orca-ui",
+    "firstSeen": "2026-11-08T19:39:07.822Z"
+  },
+  "mberetvas.dbt-syntax": {
+    "repoId": 1482195951,
+    "ownerId": 100215730,
+    "repository": "mberetvas/orca-dbt-syntax",
+    "firstSeen": "2026-12-03T13:48:14.370Z"
+  },
+  "mbirepinte.asciidoc-viewer": {
+    "repoId": 1439885549,
+    "ownerId": 113261345,
+    "repository": "Mbirepinte/Orca-asciidoc-viewer",
+    "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "mcxinyu.adb-helper": {
+    "repoId": 1468254688,
+    "ownerId": 9566116,
+    "repository": "mcxinyu/adb-helper-orca-plugin",
+    "firstSeen": "2026-11-23T10:43:26.872Z"
+  },
+  "mcxinyu.jb-git-panel": {
+    "repoId": 1472855245,
+    "ownerId": 9566116,
+    "repository": "mcxinyu/jb-git-orca-plugin",
+    "firstSeen": "2026-12-03T07:51:37.248Z"
+  },
+  "mel0day.account-failover": {
+    "repoId": 1477932974,
+    "ownerId": 3293883,
+    "repository": "Mel0day/account-failover",
+    "firstSeen": "2026-11-30T14:19:20.793Z"
+  },
+  "mel0day.agent-auto-recover": {
+    "repoId": 1479216196,
+    "ownerId": 3293883,
+    "repository": "Mel0day/agent-auto-recover",
+    "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
+  "meteorpark.looknmedam": {
+    "repoId": 1483065336,
+    "ownerId": 8869584,
+    "repository": "meteorpark/looknmedam",
+    "firstSeen": "2026-12-04T05:42:48.894Z"
+  },
+  "michelvelzr.ork-dbclient": {
+    "repoId": 1448636810,
+    "ownerId": 131314046,
+    "repository": "MichelVelzr/ork-dbclient",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "miinwan.vietnamese": {
+    "repoId": 1426611563,
+    "ownerId": 186194717,
+    "repository": "Miinwan/orca-vietnamese",
+    "firstSeen": "2026-11-21T10:15:12.672Z"
+  },
+  "mike623.kanagawa-theme": {
+    "repoId": 1460746101,
+    "ownerId": 14008281,
+    "repository": "mike623/kanagawa-orca-theme",
+    "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "mike666wq.alma-console": {
+    "repoId": 1479496057,
+    "ownerId": 224575247,
+    "repository": "Mike666wq/orca-alma",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
+  "mingi6292.emulator-panel": {
+    "repoId": 1476425577,
+    "ownerId": 45776453,
+    "repository": "mingi6292/orca-emulator-panel",
+    "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
+  "miragon.bpmn-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-08T13:12:03.745Z"
+  },
+  "miragon.business-model-canvas-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-11T13:39:19.593Z"
+  },
+  "miragon.context-maps-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-07T08:07:58.652Z"
+  },
+  "miragon.event-storming-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-07T08:07:58.652Z"
+  },
+  "miragon.team-topologies-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-07T08:27:44.427Z"
+  },
+  "miragon.value-chain-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-07T08:07:58.652Z"
+  },
+  "miragon.wardley-maps-modeler": {
+    "repoId": 1446885777,
+    "ownerId": 58698887,
+    "repository": "Miragon/orca-modelers",
+    "firstSeen": "2026-11-07T08:07:58.652Z"
+  },
+  "moilolon.notes": {
+    "repoId": 1472009063,
+    "ownerId": 17927894,
+    "repository": "moilolon/orca-obsidian-notes",
+    "firstSeen": "2026-11-26T16:42:41.570Z"
+  },
+  "moilolon.sfcc-tools": {
+    "repoId": 1473108793,
+    "ownerId": 17927894,
+    "repository": "moilolon/orca-sfcc-tools",
+    "firstSeen": "2026-12-01T21:22:04.564Z"
+  },
+  "molanojf.json-canvas": {
+    "repoId": 1444503272,
+    "ownerId": 199264747,
+    "repository": "MolanoJF/orca-json-canvas",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "momokun7.3d-viewer": {
+    "repoId": 1447118988,
+    "ownerId": 105904524,
+    "repository": "momokun7/orca-3d-viewer",
+    "firstSeen": "2026-11-08T04:00:42.683Z"
+  },
+  "monarchmaisuriya.zinc": {
+    "repoId": 1475757765,
+    "ownerId": 37824914,
+    "repository": "monarchmaisuriya/zinc-orca-theme",
+    "firstSeen": "2026-11-28T16:42:16.250Z"
+  },
+  "moseoh.git-history": {
+    "repoId": 1445571671,
+    "ownerId": 45132207,
+    "repository": "moseoh/orca-git-history",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "mqnoy.antigravity-flow": {
+    "repoId": 1468996003,
+    "ownerId": 1677058,
+    "repository": "mqnoy/orca-antigravity-flow",
+    "firstSeen": "2026-11-23T16:18:06.461Z"
+  },
+  "mrakofff.palenight-theme": {
+    "repoId": 1444621109,
+    "ownerId": 21972136,
+    "repository": "mrakofff/orca-palenight-theme-plugin",
+    "firstSeen": "2026-11-03T17:40:13.866Z"
+  },
+  "mrksoftware.pod": {
+    "repoId": 1470828399,
+    "ownerId": 7292153,
+    "repository": "mrksoftware/orca-pod",
+    "firstSeen": "2026-11-24T21:16:15.592Z"
+  },
+  "mswdev.fleet-monitor": {
+    "repoId": 1454660025,
+    "ownerId": 11341771,
+    "repository": "mswdev/orca-fleet-monitor",
+    "firstSeen": "2026-11-12T07:30:06.871Z"
+  },
+  "mustafakylmz.git-workbench": {
+    "repoId": 1483546981,
+    "ownerId": 76853281,
+    "repository": "mustafakylmz/orca-git-workbench",
+    "firstSeen": "2026-12-04T13:42:46.205Z"
+  },
+  "mz-jy.dbt": {
+    "repoId": 1469988757,
+    "ownerId": 12036014,
+    "repository": "mz-jy/orca-dbt",
+    "firstSeen": "2026-11-24T10:43:29.666Z"
+  },
+  "mz-jy.sql-workbench": {
+    "repoId": 1473869070,
+    "ownerId": 12036014,
+    "repository": "mz-jy/orca-sql-workbench",
+    "firstSeen": "2026-11-27T02:22:17.757Z"
+  },
+  "naitsric.claude-procesos": {
+    "repoId": 1456855616,
+    "ownerId": 1311370,
+    "repository": "naitsric/orca-claude-procesos",
+    "firstSeen": "2026-11-13T17:13:02.088Z"
+  },
+  "namnameeroo.claude-pinboard": {
+    "repoId": 1465097065,
+    "ownerId": 69442847,
+    "repository": "namnameeroo/orca-pinboard",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "nanangprasetya.ascii-themes": {
+    "repoId": 1469254369,
+    "ownerId": 47396677,
+    "repository": "Nanangprasetya/ascii-glyphscape",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "narimanisakhanov-creator.xlsx-editor": {
+    "repoId": 1447300057,
+    "ownerId": 291232506,
+    "repository": "narimanisakhanov-creator/orca-xlsx-editor",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "net-runners-com.everything-viewer": {
+    "repoId": 1468939093,
+    "ownerId": 240148764,
+    "repository": "net-runners-com/everything-viewer",
+    "firstSeen": "2026-11-24T06:26:12.950Z"
+  },
+  "net-runners-com.tube": {
+    "repoId": 1469690553,
+    "ownerId": 240148764,
+    "repository": "net-runners-com/tube",
+    "firstSeen": "2026-11-24T05:43:14.370Z"
+  },
+  "ngoclinh93qt.bot-metrics": {
+    "repoId": 1477653813,
+    "ownerId": 55199882,
+    "repository": "ngoclinh93qt/orca-bot-metrics",
+    "firstSeen": "2026-11-30T10:43:10.873Z"
+  },
+  "ngoohebi.auto-handoff": {
+    "repoId": 1463480973,
+    "ownerId": 301464,
+    "repository": "ngoohebi/orca-auto-handoff",
+    "firstSeen": "2026-11-19T00:35:51.572Z"
+  },
+  "ngxuancam.backlog-tasks": {
+    "repoId": 1469782306,
+    "ownerId": 89535832,
+    "repository": "ngxuancam/orca-backlog",
+    "firstSeen": "2026-11-24T07:18:39.574Z"
+  },
+  "nhangen.git-issues": {
+    "repoId": 1452251963,
+    "ownerId": 451202,
+    "repository": "nhangen/orca-plugins",
+    "firstSeen": "2026-11-10T18:15:51.007Z"
+  },
+  "nik45114.gmail-desk": {
+    "repoId": 1458898015,
+    "ownerId": 237370226,
+    "repository": "nik45114/mail-desk",
+    "firstSeen": "2026-11-15T23:21:32.724Z"
+  },
+  "ninjars.pr-radar": {
+    "repoId": 1473090779,
+    "ownerId": 5053926,
+    "repository": "Ninjars/orca-pr-radar",
+    "firstSeen": "2026-11-26T12:49:15.741Z"
+  },
+  "niraj-khatiwada.github-issues": {
+    "repoId": 1480309579,
+    "ownerId": 51436631,
+    "repository": "niraj-khatiwada/orca-plugin-git",
+    "firstSeen": "2026-12-02T18:33:19.977Z"
+  },
+  "nithinpaul1360.claude-subagent-viewer": {
+    "repoId": 1454525289,
+    "ownerId": 45524206,
+    "repository": "NithinPaul1360/orca-plugins",
+    "firstSeen": "2026-11-14T16:13:50.148Z"
+  },
+  "nithinpaul1360.tmux-peek": {
+    "repoId": 1454525289,
+    "ownerId": 45524206,
+    "repository": "NithinPaul1360/orca-plugins",
+    "firstSeen": "2026-11-11T21:39:41.383Z"
+  },
+  "nithinpaul1360.tmux-subagent-viewer": {
+    "repoId": 1454525289,
+    "ownerId": 45524206,
+    "repository": "NithinPaul1360/orca-plugins",
+    "firstSeen": "2026-11-14T15:39:10.626Z"
+  },
+  "nknwns.wakatime": {
+    "repoId": 1423645641,
+    "ownerId": 75518063,
+    "repository": "nknwns/orca-wakatime",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "nodesource.nodesource-theme": {
+    "repoId": 1472178280,
+    "ownerId": 6759417,
+    "repository": "nodesource/nodesource-orca-theme",
+    "firstSeen": "2026-11-25T18:45:39.695Z"
+  },
+  "nomadiction8991.automation-terminal-cleanup": {
+    "repoId": 1466154054,
+    "ownerId": 159034763,
+    "repository": "Nomadiction8991/terminal-clearup",
+    "firstSeen": "2026-11-21T04:18:16.503Z"
+  },
+  "noppu-labs.phpantom": {
+    "repoId": 1472732560,
+    "ownerId": 150813436,
+    "repository": "noppu-labs/orca-phpantom",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "noripi10.expo-themes": {
+    "repoId": 1462308162,
+    "ownerId": 55979374,
+    "repository": "noripi10/orca-expo-themes",
+    "firstSeen": "2026-11-18T05:00:47.069Z"
+  },
+  "nurollinsiii.dorca": {
+    "repoId": 1483639085,
+    "ownerId": 94088135,
+    "repository": "nurollinsiii/dorca",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
+  "oddieradhie.jenkins": {
+    "repoId": 1468436092,
+    "ownerId": 8626156,
+    "repository": "oddieradhie/orca-jenkins",
+    "firstSeen": "2026-11-23T08:23:33.374Z"
+  },
+  "oddieradhie.kerjan": {
+    "repoId": 1464028550,
+    "ownerId": 8626156,
+    "repository": "oddieradhie/orca-kerjan",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "olegoliyar-cmd.oliyar-uk": {
+    "repoId": 1473995815,
+    "ownerId": 273304767,
+    "repository": "olegoliyar-cmd/orca-ukrainian",
+    "firstSeen": "2026-11-27T05:42:46.146Z"
+  },
+  "omar227.peon-ping": {
+    "repoId": 1463041813,
+    "ownerId": 22567629,
+    "repository": "omar227/orca-peon-ping",
+    "firstSeen": "2026-11-18T17:06:26.944Z"
+  },
+  "omar227.peonping": {
+    "repoId": 1463118601,
+    "ownerId": 22567629,
+    "repository": "omar227/orca-peon-ping",
+    "firstSeen": "2026-11-18T21:47:04.044Z"
+  },
+  "omerfarukgzr.git-panel": {
+    "repoId": 1459212452,
+    "ownerId": 114485198,
+    "repository": "omerfarukgzr/orca-git-plugin",
+    "firstSeen": "2026-11-16T07:02:04.819Z"
+  },
+  "orvillelim.code-explainer": {
+    "repoId": 1458765176,
+    "ownerId": 14125451,
+    "repository": "orvillelim/orca-code-explainer",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "oscarbotteri.db-studio": {
+    "repoId": 1448757961,
+    "ownerId": 68121922,
+    "repository": "oscarbotteri/orca-db-studio",
+    "firstSeen": "2026-11-08T04:00:42.683Z"
+  },
+  "ossianravn.cache-expiry": {
+    "repoId": 1455476483,
+    "ownerId": 29551107,
+    "repository": "ossianravn/orca-cache-expiry",
+    "firstSeen": "2026-11-12T15:40:16.248Z"
+  },
+  "ostkost.avari-glow-theme": {
+    "repoId": 1455831216,
+    "ownerId": 20598460,
+    "repository": "OstKost/avari-glow-orca-theme",
+    "firstSeen": "2026-11-12T21:13:05.981Z"
+  },
+  "ostkost.avari-glow-tweaks": {
+    "repoId": 1455834986,
+    "ownerId": 20598460,
+    "repository": "OstKost/avari-glow-orca-tweaks",
+    "firstSeen": "2026-11-12T21:13:05.981Z"
+  },
+  "ozzy-e.agent-headquarters": {
+    "repoId": 1475028507,
+    "ownerId": 137323615,
+    "repository": "ozzy-e/agent-headquarters",
+    "firstSeen": "2026-11-28T22:14:35.168Z"
+  },
+  "palulabs.office-tycoon": {
+    "repoId": 1446103121,
+    "ownerId": 15814449,
+    "repository": "palulabs/orca-tycoon",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "patrickschababerle.workflow-progress": {
+    "repoId": 1481081156,
+    "ownerId": 60884971,
+    "repository": "patrickschababerle/orca-plugins",
+    "firstSeen": "2026-12-02T18:55:30.768Z"
+  },
+  "pawelkiszczak.harness-switchboard": {
+    "repoId": 1482047413,
+    "ownerId": 117113911,
+    "repository": "pawelkiszczak/harness-switchboard",
+    "firstSeen": "2026-12-03T12:31:20.816Z"
+  },
+  "pblobp.os-vitals": {
+    "repoId": 1461833052,
+    "ownerId": 12371798,
+    "repository": "pblobp/orca-plugins",
+    "firstSeen": "2026-11-18T14:40:09.649Z"
+  },
+  "pcauhi.hairline-theme": {
+    "repoId": 1453447879,
+    "ownerId": 37795823,
+    "repository": "pcauhi/orca-hairline-theme",
+    "firstSeen": "2026-11-11T03:16:45.666Z"
+  },
+  "penguinwokrs.items-board": {
+    "repoId": 1469620952,
+    "ownerId": 6317094,
+    "repository": "penguinwokrs/orca-items-board",
+    "firstSeen": "2026-11-24T04:42:27.643Z"
+  },
+  "pepodev.openrouter-key-usage": {
+    "repoId": 1469760252,
+    "ownerId": 15852891,
+    "repository": "PePoDev/orca-openrouter-key-usage",
+    "firstSeen": "2026-11-24T06:47:13.044Z"
+  },
+  "pereiraemerson-afk.aws-explorer": {
+    "repoId": 1464429433,
+    "ownerId": 353447018,
+    "repository": "pereiraemerson-afk/orca-aws-explorer",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "pereiraemerson-afk.sql-syntax": {
+    "repoId": 1460868675,
+    "ownerId": 353447018,
+    "repository": "pereiraemerson-afk/orca-sql-syntax",
+    "firstSeen": "2026-11-17T03:39:47.165Z"
+  },
+  "petercr.entire": {
+    "repoId": 1442213979,
+    "ownerId": 26460352,
+    "repository": "petercr/orca-entire-extension",
+    "firstSeen": "2026-11-14T22:11:58.202Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar": {
+    "repoId": 1474078540,
+    "ownerId": 361849047,
+    "repository": "peterhiroshi-hub/cyber-hq-radar",
+    "firstSeen": "2026-11-27T07:18:30.847Z"
+  },
+  "peterurban.graphite": {
+    "repoId": 1462702976,
+    "ownerId": 979646,
+    "repository": "peterurban/orca-graphite-theme",
+    "firstSeen": "2026-11-18T11:39:09.837Z"
+  },
+  "phs0901.diff-viewer": {
+    "repoId": 1480264113,
+    "ownerId": 41588107,
+    "repository": "phs0901/orca-diff-viewer",
+    "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
+  "pidack.trace-viewer": {
+    "repoId": 1449939451,
+    "ownerId": 104877312,
+    "repository": "piDack/orca-trace-viewer",
+    "firstSeen": "2026-11-08T03:39:32.174Z"
+  },
+  "pierreb40.claude-memory": {
+    "repoId": 1455095676,
+    "ownerId": 29147306,
+    "repository": "PierreB40/claude-memory",
+    "firstSeen": "2026-11-12T10:15:06.330Z"
+  },
+  "pinion05.server-stats": {
+    "repoId": 1472045499,
+    "ownerId": 117980824,
+    "repository": "pinion05/orca-server-stats",
+    "firstSeen": "2026-11-25T16:43:39.577Z"
+  },
+  "pinion05.todoist-viewer": {
+    "repoId": 1471143555,
+    "ownerId": 117980824,
+    "repository": "pinion05/orca-todoist",
+    "firstSeen": "2026-11-25T03:19:46.249Z"
+  },
+  "pinion05.zai-usage": {
+    "repoId": 1471102215,
+    "ownerId": 117980824,
+    "repository": "pinion05/coffinfish",
+    "firstSeen": "2026-11-25T02:42:13.804Z"
+  },
+  "piter75.gruvbox-material-theme": {
+    "repoId": 1441284983,
+    "ownerId": 639590,
+    "repository": "piter75/orca-gruvbox-material-theme",
+    "firstSeen": "2026-10-31T22:12:32.874Z"
+  },
+  "plozmun.redmine-tasks": {
+    "repoId": 1444025053,
+    "ownerId": 879675,
+    "repository": "plozmun/orca-redmine",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "pr1p.mermaid-editor": {
+    "repoId": 1439803990,
+    "ownerId": 48266347,
+    "repository": "Pr1p/orca-mermaid-editor",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "prabowosd.grok-themes": {
+    "repoId": 1445112428,
+    "ownerId": 5931987,
+    "repository": "prabowosd/orca-grok-themes",
+    "firstSeen": "2026-11-04T04:16:52.211Z"
+  },
+  "prized-dev.prized-sandbox": {
+    "repoId": 1452048659,
+    "ownerId": 306136083,
+    "repository": "prized-dev/orca-prized-plugin",
+    "firstSeen": "2026-11-10T03:16:23.010Z"
+  },
+  "psaren.magpie-monitor": {
+    "repoId": 1476798083,
+    "ownerId": 18643034,
+    "repository": "psaren/orca-magpie-monitor",
+    "firstSeen": "2026-11-29T16:16:22.669Z"
+  },
+  "qobyn.s-git": {
+    "repoId": 1347202632,
+    "ownerId": 270818317,
+    "repository": "QOBYN/s-git-extension",
+    "firstSeen": "2026-11-23T10:18:13.648Z"
+  },
+  "quanghau123.openvpn-auto": {
+    "repoId": 1482004313,
+    "ownerId": 185668253,
+    "repository": "Quanghau123/orca-openvpn-auto",
+    "firstSeen": "2026-12-03T11:47:12.584Z"
+  },
+  "quanghau123.vps-manager": {
+    "repoId": 1482244341,
+    "ownerId": 185668253,
+    "repository": "Quanghau123/orca-vps-manager",
+    "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
+  "quddlr9015.ai-token-ranking": {
+    "repoId": 1477619710,
+    "ownerId": 68423627,
+    "repository": "quddlr9015/ai-token-ranking",
+    "firstSeen": "2026-11-30T09:23:16.057Z"
+  },
+  "quocnt85.workspace-radar": {
+    "repoId": 1461027191,
+    "ownerId": 143376457,
+    "repository": "quocnt85/orca-better-tasks",
+    "firstSeen": "2026-11-17T07:16:57.191Z"
+  },
+  "realcat1st.rojo-studio": {
+    "repoId": 1467702888,
+    "ownerId": 260922535,
+    "repository": "RealCat1st/orca-plugin-rojo-studio",
+    "firstSeen": "2026-11-22T15:42:28.664Z"
+  },
+  "reisen7.opencode-tps": {
+    "repoId": 1443999573,
+    "ownerId": 89134690,
+    "repository": "reisen7/orca-tps",
+    "firstSeen": "2026-11-04T11:39:15.588Z"
+  },
+  "rekanara.fvm-manager": {
+    "repoId": 1468403937,
+    "ownerId": 291965963,
+    "repository": "rekanara/fvm-orca-plugin",
+    "firstSeen": "2026-11-23T07:42:31.383Z"
+  },
+  "rekanara.git-source-control": {
+    "repoId": 1479355997,
+    "ownerId": 291965963,
+    "repository": "rekanara/git-source-control-orca-plugin",
+    "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
+  "rekanara.nvm-manager": {
+    "repoId": 1468441928,
+    "ownerId": 291965963,
+    "repository": "rekanara/nvm-orca-plugin",
+    "firstSeen": "2026-11-23T08:23:33.374Z"
+  },
+  "rekanara.waqt": {
+    "repoId": 1468478226,
+    "ownerId": 291965963,
+    "repository": "rekanara/waqt-prayer-times-orca-plugin",
+    "firstSeen": "2026-11-24T13:43:17.940Z"
+  },
+  "rekanara.worklog": {
+    "repoId": 1468733035,
+    "ownerId": 291965963,
+    "repository": "rekanara/worklog-timesheets-orca-plugin",
+    "firstSeen": "2026-11-23T13:18:57.617Z"
+  },
+  "rem021.workspace-naming-guard": {
+    "repoId": 1450180648,
+    "ownerId": 302418465,
+    "repository": "Rem021/workspace-naming-guard",
+    "firstSeen": "2026-11-14T09:13:42.030Z"
+  },
+  "renanleonel.vesper-theme": {
+    "repoId": 1453147449,
+    "ownerId": 62075475,
+    "repository": "renanleonel/vesper-orca",
+    "firstSeen": "2026-11-10T20:39:32.180Z"
+  },
+  "renanluiz.limits-tracker": {
+    "repoId": 1455430426,
+    "ownerId": 51143814,
+    "repository": "renanluiz/usage-companion",
+    "firstSeen": "2026-11-12T15:15:58.231Z"
+  },
+  "renhaha6.magpie-quotas": {
+    "repoId": 1476326328,
+    "ownerId": 186306011,
+    "repository": "renhaha6/magpie-orca-quotas",
+    "firstSeen": "2026-11-29T06:44:54.454Z"
+  },
+  "rgarciade.containers": {
+    "repoId": 1446899420,
+    "ownerId": 10086855,
+    "repository": "rgarciade/orca-containers",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "ricardo-benicio.docker-containers": {
+    "repoId": 1464548715,
+    "ownerId": 65983088,
+    "repository": "ricardo-benicio/orca-docker-containers",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "ricardogranar.touch-bar": {
+    "repoId": 1475588471,
+    "ownerId": 113988168,
+    "repository": "ricardogranar/orca-touch-bar",
+    "firstSeen": "2026-11-28T15:14:47.036Z"
+  },
+  "rickyking.agent-tasks": {
+    "repoId": 1474683181,
+    "ownerId": 2820809,
+    "repository": "rickyking/orca-tasks",
+    "firstSeen": "2026-11-27T17:15:43.826Z"
+  },
+  "rickyoliva.keep-awake": {
+    "repoId": 1472069384,
+    "ownerId": 82555064,
+    "repository": "rickyoliva/keep-awake",
+    "firstSeen": "2026-11-27T21:43:10.470Z"
+  },
+  "rizanw.steno": {
+    "repoId": 1457501116,
+    "ownerId": 32553461,
+    "repository": "rizanw/steno-spec",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "rmrfmybrain.session-tree": {
+    "repoId": 1472466419,
+    "ownerId": 111752404,
+    "repository": "rmrfmybrain/orca-session-tree",
+    "firstSeen": "2026-11-26T00:37:12.114Z"
+  },
+  "robmarcopolo.moonlight-theme": {
+    "repoId": 1463480826,
+    "ownerId": 106952857,
+    "repository": "robMarcoPolo/orca-moonlight-theme",
+    "firstSeen": "2026-11-19T00:35:51.572Z"
+  },
+  "robshox.skill-tracker": {
+    "repoId": 1466930340,
+    "ownerId": 3449891,
+    "repository": "robshox/skill-tracker",
+    "firstSeen": "2026-11-21T20:42:41.411Z"
+  },
+  "rodrigorodrigo.agent-config-sync": {
+    "repoId": 1457808336,
+    "ownerId": 46758811,
+    "repository": "rodrigorodrigo/orca-agent-config-sync",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "roflochinsky.beads": {
+    "repoId": 1448428108,
+    "ownerId": 188368209,
+    "repository": "Roflochinsky/beads-orca",
+    "firstSeen": "2026-11-07T09:19:31.194Z"
+  },
+  "rolottr.auto-collapse": {
+    "repoId": 1444756898,
+    "ownerId": 85008132,
+    "repository": "rolottr/orca-collapse",
+    "firstSeen": "2026-11-03T20:14:59.950Z"
+  },
+  "rolottr.no-worktrees": {
+    "repoId": 1444551954,
+    "ownerId": 85008132,
+    "repository": "rolottr/orca-no-worktrees",
+    "firstSeen": "2026-11-03T16:40:44.759Z"
+  },
+  "ronancodes.reminders": {
+    "repoId": 1448353112,
+    "ownerId": 6930753,
+    "repository": "RonanCodes/orca-reminders",
+    "firstSeen": "2026-11-06T21:51:41.101Z"
+  },
+  "royklo.rego-syntax": {
+    "repoId": 1449599161,
+    "ownerId": 76492458,
+    "repository": "royklo/orca-rego",
+    "firstSeen": "2026-11-07T18:14:43.248Z"
+  },
+  "rr235.power-sessions": {
+    "repoId": 1451877372,
+    "ownerId": 24721832,
+    "repository": "rr235/orca-power-sessions",
+    "firstSeen": "2026-11-10T16:15:59.224Z"
+  },
+  "rr235.task-launcher": {
+    "repoId": 1449838805,
+    "ownerId": 24721832,
+    "repository": "rr235/orca-task-launcher",
+    "firstSeen": "2026-11-08T00:37:57.772Z"
+  },
+  "rsedano.spotify-cd": {
+    "repoId": 1475605572,
+    "ownerId": 1515530,
+    "repository": "rsedano/spotify-cd",
+    "firstSeen": "2026-11-28T14:15:35.889Z"
+  },
+  "ruchkung.textile": {
+    "repoId": 1465822658,
+    "ownerId": 4424616,
+    "repository": "Ruchkung/orca-textile",
+    "firstSeen": "2026-11-20T19:42:31.333Z"
+  },
+  "runzivo.runzivo-sandboxes": {
+    "repoId": 1447618281,
+    "ownerId": 328516895,
+    "repository": "Runzivo/rzv-orca-plugin",
+    "firstSeen": "2026-11-06T01:15:05.036Z"
+  },
+  "rusharlabs.party-wave": {
+    "repoId": 1469627641,
+    "ownerId": 332816837,
+    "repository": "rusharlabs/party-wave",
+    "firstSeen": "2026-11-26T15:17:09.030Z"
+  },
+  "ryusenkei-inc.hostslot": {
+    "repoId": 1448164475,
+    "ownerId": 289414937,
+    "repository": "ryusenkei-inc/hostslot",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "rzkmak.neuralwatt-usage": {
+    "repoId": 1452666715,
+    "ownerId": 12380302,
+    "repository": "rzkmak/orca-neuralwatt-usage",
+    "firstSeen": "2026-11-10T13:14:32.720Z"
+  },
+  "sachabigou.synthwave-2077": {
+    "repoId": 1444844994,
+    "ownerId": 97250860,
+    "repository": "sachabigou/synthwave-2077-orca",
+    "firstSeen": "2026-11-03T21:39:36.122Z"
+  },
+  "said-zenhr.material-ocean-theme": {
+    "repoId": 1450548755,
+    "ownerId": 225670052,
+    "repository": "said-zenhr/orca-material-ocean-theme",
+    "firstSeen": "2026-11-08T23:40:03.713Z"
+  },
+  "saltshakerlabs.go-syntax": {
+    "repoId": 1473761535,
+    "ownerId": 212061035,
+    "repository": "saltshakerlabs/orca-go-syntax",
+    "firstSeen": "2026-11-27T01:44:27.141Z"
+  },
+  "saltshakerlabs.one-dark-vivid-theme": {
+    "repoId": 1473802555,
+    "ownerId": 212061035,
+    "repository": "saltshakerlabs/orca-one-dark-vivid",
+    "firstSeen": "2026-11-27T01:44:27.141Z"
+  },
+  "samfaina.kickoff": {
+    "repoId": 1453962022,
+    "ownerId": 13818206,
+    "repository": "samfaina/orca-kickoff",
+    "firstSeen": "2026-11-24T11:16:41.590Z"
+  },
+  "sanchman21.brain-rot-premium": {
+    "repoId": 1480018260,
+    "ownerId": 61009643,
+    "repository": "sanchman21/orca-brain-rot-premium",
+    "firstSeen": "2026-12-02T00:48:01.833Z"
+  },
+  "santiagocaprile.chat-board": {
+    "repoId": 1454644540,
+    "ownerId": 103329387,
+    "repository": "SantiagoCaprile/orca-chat-board",
+    "firstSeen": "2026-11-12T00:35:58.381Z"
+  },
+  "santigamo.purser": {
+    "repoId": 1466497908,
+    "ownerId": 26361103,
+    "repository": "santigamo/orca-purser",
+    "firstSeen": "2026-11-21T12:20:51.564Z"
+  },
+  "santii90.artifact-viewer": {
+    "repoId": 1462365548,
+    "ownerId": 4355286,
+    "repository": "santii90/orca-plugin-artifact-viewer",
+    "firstSeen": "2026-11-18T05:46:12.359Z"
+  },
+  "sasagar.ktrz-monokai": {
+    "repoId": 1450760013,
+    "ownerId": 22128441,
+    "repository": "sasagar/orca-ktrz-monokai",
+    "firstSeen": "2026-11-09T00:38:04.764Z"
+  },
+  "satangbudsai.git-control": {
+    "repoId": 1446721393,
+    "ownerId": 123102920,
+    "repository": "SatangBudsai/orca-git-extension",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "savenkosy.buttons": {
+    "repoId": 1446708900,
+    "ownerId": 9272724,
+    "repository": "SavenkoSy/orca-buttons",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "schowave.asciidoc-diagrams": {
+    "repoId": 1441331902,
+    "ownerId": 3199330,
+    "repository": "schowave/orca-asciidoc-diagrams",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "seanrobertwright.orchon": {
+    "repoId": 1462045194,
+    "ownerId": 2528042,
+    "repository": "seanrobertwright/Orchon",
+    "firstSeen": "2026-11-21T23:14:12.253Z"
+  },
+  "senadaruc.grazr": {
+    "repoId": 1440225977,
+    "ownerId": 14252382,
+    "repository": "senadaruc/orca-grazr",
+    "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "sergei-popov.api-spec-viewer": {
+    "repoId": 1458826849,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-api-spec-viewer",
+    "firstSeen": "2026-11-15T21:20:48.528Z"
+  },
+  "sergei-popov.archive-viewer": {
+    "repoId": 1457892568,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-archive-viewer",
+    "firstSeen": "2026-11-14T19:08:18.719Z"
+  },
+  "sergei-popov.class-viewer": {
+    "repoId": 1458826256,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-class-viewer",
+    "firstSeen": "2026-11-15T19:11:12.954Z"
+  },
+  "sergei-popov.font-viewer": {
+    "repoId": 1457893031,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-font-viewer",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "sergei-popov.har-viewer": {
+    "repoId": 1458825842,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-har-viewer",
+    "firstSeen": "2026-11-15T19:11:12.954Z"
+  },
+  "sergei-popov.image-viewer": {
+    "repoId": 1458826544,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-image-viewer",
+    "firstSeen": "2026-11-15T19:39:25.607Z"
+  },
+  "sergei-popov.media-viewer": {
+    "repoId": 1457245484,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-media-viewer",
+    "firstSeen": "2026-11-14T08:39:05.935Z"
+  },
+  "serhii-f8.docker": {
+    "repoId": 1452618076,
+    "ownerId": 22273976,
+    "repository": "serhii-f8/orca-Docker",
+    "firstSeen": "2026-11-12T09:11:14.306Z"
+  },
+  "serhii-f8.git-toolbox": {
+    "repoId": 1452623725,
+    "ownerId": 22273976,
+    "repository": "serhii-f8/orca-GitToolBox",
+    "firstSeen": "2026-11-10T13:39:20.220Z"
+  },
+  "serjd1t.reverse-ssh": {
+    "repoId": 1469873517,
+    "ownerId": 109649700,
+    "repository": "SerjD1t/reverse-ssh-for-orca",
+    "firstSeen": "2026-11-24T08:42:52.411Z"
+  },
+  "shakechi.prs": {
+    "repoId": 1469599029,
+    "ownerId": 46280444,
+    "repository": "shakechi/orca-prs",
+    "firstSeen": "2026-11-24T15:43:03.590Z"
+  },
+  "shakedm100.latex-preview": {
+    "repoId": 1444543423,
+    "ownerId": 32491464,
+    "repository": "shakedm100/orca-latex-preview",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "shakedm100.parquet-viewer": {
+    "repoId": 1445326020,
+    "ownerId": 32491464,
+    "repository": "shakedm100/orca-parquet-viewer",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "shaurgon.conport-orca": {
+    "repoId": 1451239680,
+    "ownerId": 3669124,
+    "repository": "shaurgon/conport-orca",
+    "firstSeen": "2026-11-09T11:14:18.152Z"
+  },
+  "sheaguev.cursor-dark-theme": {
+    "repoId": 1473779490,
+    "ownerId": 128555572,
+    "repository": "SheaGuev/orca-cursor-dark-theme",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "sheaguev.review-desk": {
+    "repoId": 1473779365,
+    "ownerId": 128555572,
+    "repository": "SheaGuev/orca-review-desk",
+    "firstSeen": "2026-11-27T20:16:37.102Z"
+  },
+  "shelmecha.doki-terminal-dark-1": {
+    "repoId": 1468794850,
+    "ownerId": 153463624,
+    "repository": "shelmecha/doki-orca-dark-1",
+    "firstSeen": "2026-11-23T14:43:27.583Z"
+  },
+  "shelmecha.doki-terminal-dark-2": {
+    "repoId": 1468795027,
+    "ownerId": 153463624,
+    "repository": "shelmecha/doki-orca-dark-2",
+    "firstSeen": "2026-11-23T14:43:27.583Z"
+  },
+  "shelmecha.doki-terminal-light": {
+    "repoId": 1468795228,
+    "ownerId": 153463624,
+    "repository": "shelmecha/doki-orca-light",
+    "firstSeen": "2026-11-23T14:43:27.583Z"
+  },
+  "shenkegs.agent-token-monitor": {
+    "repoId": 1478945769,
+    "ownerId": 24503843,
+    "repository": "shenkegs/orca-agent-token-monitor",
+    "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
+  "shu-vro.read-aloud": {
+    "repoId": 1455716056,
+    "ownerId": 72239897,
+    "repository": "shu-vro/orca-read-aloud",
+    "firstSeen": "2026-11-12T19:12:38.846Z"
+  },
+  "shumkov.cliproxy-usage": {
+    "repoId": 1459738990,
+    "ownerId": 24296,
+    "repository": "shumkov/orca-cliproxy-usage",
+    "firstSeen": "2026-11-16T08:36:55.622Z"
+  },
+  "shun-shobon.cloudflare-access": {
+    "repoId": 1469044230,
+    "ownerId": 37236438,
+    "repository": "shun-shobon/orca-cloudflare-access",
+    "firstSeen": "2026-11-23T17:16:03.273Z"
+  },
+  "sim0nj.gemini-quota": {
+    "repoId": 1483141319,
+    "ownerId": 25130004,
+    "repository": "sim0nj/orca-gemini-quota",
+    "firstSeen": "2026-12-04T07:18:59.783Z"
+  },
+  "simplycreatecode.companion-chat": {
+    "repoId": 1466935711,
+    "ownerId": 359530843,
+    "repository": "SimplyCreateCode/companion-chat",
+    "firstSeen": "2026-11-21T20:42:41.411Z"
+  },
+  "simplycreatecode.copilot-chat-agent": {
+    "repoId": 1466892932,
+    "ownerId": 359530843,
+    "repository": "SimplyCreateCode/github-copilot-for-orca-ade",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "simplycreatecode.projects-sessions-sidebar": {
+    "repoId": 1466911137,
+    "ownerId": 359530843,
+    "repository": "SimplyCreateCode/projects-sessions-sidebar",
+    "firstSeen": "2026-11-21T20:15:38.162Z"
+  },
+  "singray.doubleshift": {
+    "repoId": 1468173274,
+    "ownerId": 25574287,
+    "repository": "singray/doubleshift",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "sjlee42.seasons": {
+    "repoId": 1476182109,
+    "ownerId": 198209872,
+    "repository": "sjlee42/seasons",
+    "firstSeen": "2026-11-29T02:42:30.766Z"
+  },
+  "sks-other.dsh-web": {
+    "repoId": 1451161422,
+    "ownerId": 153529997,
+    "repository": "SkS-Other/orca-dsh-web",
+    "firstSeen": "2026-11-27T20:16:37.102Z"
+  },
+  "sks-other.endpoint-editor": {
+    "repoId": 1451161036,
+    "ownerId": 153529997,
+    "repository": "SkS-Other/orca-endpoint-editor",
+    "firstSeen": "2026-11-27T20:16:37.102Z"
+  },
+  "sleet1k.quota-panel": {
+    "repoId": 1471523796,
+    "ownerId": 171479338,
+    "repository": "sleet1k/orca-quota-panel",
+    "firstSeen": "2026-11-25T09:43:07.775Z"
+  },
+  "slg1119.rabbitmq-visualizer": {
+    "repoId": 1483149209,
+    "ownerId": 3414577,
+    "repository": "slg1119/orca-rabbitmq-visualizer",
+    "firstSeen": "2026-12-04T08:42:38.707Z"
+  },
+  "sloweyyy.codex-import-cleanup": {
+    "repoId": 1484054783,
+    "ownerId": 37492460,
+    "repository": "sloweyyy/orca-codex-import-cleanup",
+    "firstSeen": "2026-12-04T22:14:48.372Z"
+  },
+  "sofiacnm.inside-the-black-box": {
+    "repoId": 1452855004,
+    "ownerId": 180988982,
+    "repository": "sofiacnm/orca-workshop-plugin",
+    "firstSeen": "2026-11-17T23:12:53.941Z"
+  },
+  "sonthh.pitwall": {
+    "repoId": 1464991129,
+    "ownerId": 30369609,
+    "repository": "sonthh/orca-pitwall",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "sotoru.designmd": {
+    "repoId": 1469016897,
+    "ownerId": 28980223,
+    "repository": "Sotoru/orca-designmd",
+    "firstSeen": "2026-11-23T16:43:37.480Z"
+  },
+  "sotoru.fallow": {
+    "repoId": 1464594619,
+    "ownerId": 28980223,
+    "repository": "Sotoru/orca-fallow",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "sotoru.versionlens": {
+    "repoId": 1464527038,
+    "ownerId": 28980223,
+    "repository": "Sotoru/versionlens",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "spgsroot.omp-usage": {
+    "repoId": 1452554647,
+    "ownerId": 67481268,
+    "repository": "spgsroot/orca-usage-plugin",
+    "firstSeen": "2026-11-10T12:20:14.540Z"
+  },
+  "spscream.fairway": {
+    "repoId": 1467078314,
+    "ownerId": 116317,
+    "repository": "spscream/orca-fairway",
+    "firstSeen": "2026-11-22T00:39:20.366Z"
+  },
+  "steinlabz.octopus": {
+    "repoId": 1469152173,
+    "ownerId": 278769479,
+    "repository": "SteinLabz/octopus",
+    "firstSeen": "2026-11-23T19:13:45.185Z"
+  },
+  "structworks.richdown": {
+    "repoId": 1466277162,
+    "ownerId": 262143292,
+    "repository": "StructWorks/richdown-orca",
+    "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "sumonta056.better-markdown-preview": {
+    "repoId": 1450274489,
+    "ownerId": 61287791,
+    "repository": "Sumonta056/orca-better-markdown-preview",
+    "firstSeen": "2026-11-08T15:39:43.515Z"
+  },
+  "sumonta056.monokai-midnight": {
+    "repoId": 1446949999,
+    "ownerId": 61287791,
+    "repository": "Sumonta056/orca-midnight-dev",
+    "firstSeen": "2026-11-05T12:21:07.976Z"
+  },
+  "sunm233.antigravity-usage-win": {
+    "repoId": 1480766114,
+    "ownerId": 107420736,
+    "repository": "SunM233/antigravity-usage-win",
+    "firstSeen": "2026-12-03T15:47:47.163Z"
+  },
+  "superfly.sprites": {
+    "repoId": 1448256207,
+    "ownerId": 22525303,
+    "repository": "superfly/orca-sprites",
+    "firstSeen": "2026-11-06T21:51:41.101Z"
+  },
+  "surferhalo.opencode-theme": {
+    "repoId": 1476232486,
+    "ownerId": 11332464,
+    "repository": "surferHalo/OrcaOpencodeTheme",
+    "firstSeen": "2026-11-29T06:24:36.059Z"
+  },
+  "suside.spacemacs-orca-theme": {
+    "repoId": 1478904846,
+    "ownerId": 197044,
+    "repository": "suside/spacemacs-orca-theme",
+    "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
+  "syharipf.antigravity-rotator": {
+    "repoId": 1458871008,
+    "ownerId": 154748261,
+    "repository": "Syharipf/orca-agy-rotator",
+    "firstSeen": "2026-11-15T16:13:56.116Z"
+  },
+  "tagliatti.openapi-preview": {
+    "repoId": 1457071871,
+    "ownerId": 4907036,
+    "repository": "Tagliatti/orca-openapi",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "taplioofficial.taplio-for-linkedin": {
+    "repoId": 1480775048,
+    "ownerId": 294865819,
+    "repository": "TaplioOfficial/taplio-orca-plugin",
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
+  "tauri-epo.pstack-orca": {
+    "repoId": 1467818076,
+    "ownerId": 176725071,
+    "repository": "Tauri-EPO/pstack-orca",
+    "firstSeen": "2026-11-22T18:42:33.872Z"
+  },
+  "tazaq.jb-containers": {
+    "repoId": 1443463783,
+    "ownerId": 12658664,
+    "repository": "TAZAQ/jb-like-docker-service",
+    "firstSeen": "2026-11-13T14:15:07.626Z"
+  },
+  "tesser-sh.tesser": {
+    "repoId": 1464775734,
+    "ownerId": 319273144,
+    "repository": "tesser-sh/orca-plugin",
+    "firstSeen": "2026-11-21T02:43:02.991Z"
+  },
+  "thailoc-dev.dev-toolbox": {
+    "repoId": 1440796189,
+    "ownerId": 113083148,
+    "repository": "thailoc-dev/orca-dev-toolbox",
+    "firstSeen": "2026-10-31T11:39:15.834Z"
+  },
+  "thailoc-dev.dracula-night": {
+    "repoId": 1449528958,
+    "ownerId": 113083148,
+    "repository": "thailoc-dev/orca-dracula-night",
+    "firstSeen": "2026-11-07T16:39:03.807Z"
+  },
+  "thailoc-dev.pptx-viewer": {
+    "repoId": 1440511554,
+    "ownerId": 113083148,
+    "repository": "thailoc-dev/orca-pptx-viewer",
+    "firstSeen": "2026-10-31T05:12:42.373Z"
+  },
+  "thailoc-dev.rose-pine": {
+    "repoId": 1440728806,
+    "ownerId": 113083148,
+    "repository": "thailoc-dev/orca-rose-pine",
+    "firstSeen": "2026-10-31T10:12:38.962Z"
+  },
+  "thanhh2615.datanoa": {
+    "repoId": 1463963913,
+    "ownerId": 93583813,
+    "repository": "Thanhh2615/datanoa",
+    "firstSeen": "2026-11-20T09:43:15.339Z"
+  },
+  "thanhtrung5763.git-graph": {
+    "repoId": 1457539965,
+    "ownerId": 69342146,
+    "repository": "thanhtrung5763/orca-git-graph",
+    "firstSeen": "2026-11-14T08:39:05.935Z"
+  },
+  "thanut-suw-work.dnb-drop-and-boom": {
+    "repoId": 1471790793,
+    "ownerId": 177523505,
+    "repository": "thanut-suw-work/orca-dnb-plugin",
+    "firstSeen": "2026-11-25T13:18:00.813Z"
+  },
+  "thinkjson.worktree-dashboard": {
+    "repoId": 1467721618,
+    "ownerId": 200365,
+    "repository": "thinkjson/orca-dashboard",
+    "firstSeen": "2026-11-22T23:43:06.009Z"
+  },
+  "thirstydevil.rhai-syntax": {
+    "repoId": 1457955284,
+    "ownerId": 280485,
+    "repository": "thirstydevil/rhai-syntax",
+    "firstSeen": "2026-11-14T17:11:39.233Z"
+  },
+  "thisisryanswift.scratchpad": {
+    "repoId": 1470322931,
+    "ownerId": 2552959,
+    "repository": "thisisryanswift/orca-scratchpad",
+    "firstSeen": "2026-11-24T16:19:36.795Z"
+  },
+  "thriftykapila.git-insights": {
+    "repoId": 1466195106,
+    "ownerId": 47074849,
+    "repository": "thriftykapila/git-insights",
+    "firstSeen": "2026-11-21T05:16:06.464Z"
+  },
+  "tiagodanin.flutter": {
+    "repoId": 1460290231,
+    "ownerId": 5731176,
+    "repository": "TiagoDanin/Orca-Flutter",
+    "firstSeen": "2026-11-16T19:13:28.723Z"
+  },
+  "tiagodanin.solarized-plus": {
+    "repoId": 1481565323,
+    "ownerId": 5731176,
+    "repository": "TiagoDanin/orca-solarized-plus",
+    "firstSeen": "2026-12-03T02:53:41.464Z"
+  },
+  "tienne.git-logs": {
+    "repoId": 1446153782,
+    "ownerId": 9584768,
+    "repository": "tienne/orca-plugins",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "tienne.jira-tasks": {
+    "repoId": 1457798171,
+    "ownerId": 9584768,
+    "repository": "tienne/jira-tasks",
+    "firstSeen": "2026-11-14T14:39:02.611Z"
+  },
+  "tienne.landmark-island": {
+    "repoId": 1450826060,
+    "ownerId": 9584768,
+    "repository": "tienne/orcatopia",
+    "firstSeen": "2026-11-09T03:27:05.381Z"
+  },
+  "tksuns12.account-token-tracker": {
+    "repoId": 1468094794,
+    "ownerId": 16596559,
+    "repository": "tksuns12/account-token-tracker",
+    "firstSeen": "2026-11-23T00:40:09.202Z"
+  },
+  "tomasmarik-sys.czech": {
+    "repoId": 1462784659,
+    "ownerId": 244070248,
+    "repository": "tomasmarik-sys/orca-czech",
+    "firstSeen": "2026-11-18T13:19:47.159Z"
+  },
+  "tonykey.dashboard-os": {
+    "repoId": 1467185538,
+    "ownerId": 725424,
+    "repository": "TonyKey/orca-dashboard-os",
+    "firstSeen": "2026-11-22T04:18:17.363Z"
+  },
+  "toriskr.toris-neon": {
+    "repoId": 1463752746,
+    "ownerId": 66780368,
+    "repository": "torisKR/orca-toris-neon",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "tornadodai.bot-office": {
+    "repoId": 1469049764,
+    "ownerId": 59360883,
+    "repository": "TornadoDai/orca-bot-office",
+    "firstSeen": "2026-11-23T17:16:03.273Z"
+  },
+  "tourbut.claude-pin": {
+    "repoId": 1447632672,
+    "ownerId": 42790398,
+    "repository": "tourbut/claude-pin",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "tourbut.grokbot-notify": {
+    "repoId": 1444000708,
+    "ownerId": 42790398,
+    "repository": "tourbut/orca-helm",
+    "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "truongthanhquan.cloudflare-relay": {
+    "repoId": 1467387124,
+    "ownerId": 9301763,
+    "repository": "truongthanhquan/orca-cloudflare-relay-plugin",
+    "firstSeen": "2026-11-23T00:40:09.202Z"
+  },
+  "tterumiimurett.audio-preview": {
+    "repoId": 1465363478,
+    "ownerId": 77393436,
+    "repository": "tterumiimurett/orca-audio-preview",
+    "firstSeen": "2026-11-20T12:22:19.271Z"
+  },
+  "tuna-etech.git-graph": {
+    "repoId": 1452191927,
+    "ownerId": 70469740,
+    "repository": "TuNa-eTech/gitgraph-orca",
+    "firstSeen": "2026-11-10T07:15:44.809Z"
+  },
+  "turingfx.omp-usage": {
+    "repoId": 1451354007,
+    "ownerId": 250263194,
+    "repository": "turingfx/omp-stats",
+    "firstSeen": "2026-11-09T13:16:10.415Z"
+  },
+  "unisol1020.sleeping-worktrees": {
+    "repoId": 1480883826,
+    "ownerId": 66306912,
+    "repository": "unisol1020/sleeping-worktrees",
+    "firstSeen": "2026-12-02T15:21:59.109Z"
+  },
+  "unisol1020.t3code-theme": {
+    "repoId": 1477886297,
+    "ownerId": 66306912,
+    "repository": "unisol1020/orca-t3code-theme",
+    "firstSeen": "2026-11-30T14:19:20.793Z"
+  },
+  "unitea1992.gate-inbox": {
+    "repoId": 1452619421,
+    "ownerId": 127289237,
+    "repository": "unitea1992/orca-extensions",
+    "firstSeen": "2026-11-10T13:14:32.720Z"
+  },
+  "unz47.neon-glass": {
+    "repoId": 1449485237,
+    "ownerId": 130633356,
+    "repository": "unz47/neon-glass-theme",
+    "firstSeen": "2026-11-07T15:39:01.001Z"
+  },
+  "upstash.upstash-box": {
+    "repoId": 1439710636,
+    "ownerId": 74989412,
+    "repository": "upstash/box-orca-plugin",
+    "firstSeen": "2026-10-30T12:45:24.272Z"
+  },
+  "uttam-gelot.todos": {
+    "repoId": 1443018543,
+    "ownerId": 38095267,
+    "repository": "uttam-gelot/orca-todos",
+    "firstSeen": "2026-11-16T06:36:40.519Z"
+  },
+  "valaciel.doc-stats": {
+    "repoId": 1477268685,
+    "ownerId": 310323370,
+    "repository": "Valaciel/orca-plugins",
+    "firstSeen": "2026-11-30T03:22:38.103Z"
+  },
+  "vale-c.arc-blueberry": {
+    "repoId": 1446813529,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-arc-blueberry",
+    "firstSeen": "2026-11-05T10:16:03.952Z"
+  },
+  "vale-c.aura": {
+    "repoId": 1447092327,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-aura",
+    "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "vale-c.catppuccin": {
+    "repoId": 1438303768,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-catppuccin",
+    "firstSeen": "2026-10-30T10:17:20.820Z"
+  },
+  "vale-c.cyberpunk": {
+    "repoId": 1453148721,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-cyberpunk",
+    "firstSeen": "2026-11-10T20:39:32.180Z"
+  },
+  "vale-c.shades-of-purple": {
+    "repoId": 1447092122,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-shades-of-purple",
+    "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "vale-c.theme-studio": {
+    "repoId": 1476632905,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-theme-studio",
+    "firstSeen": "2026-11-29T13:14:58.717Z"
+  },
+  "vale-c.tokyonight": {
+    "repoId": 1440251542,
+    "ownerId": 21361479,
+    "repository": "vale-c/orca-tokyonight",
+    "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "vann-dev.indonesian": {
+    "repoId": 1467371231,
+    "ownerId": 82990248,
+    "repository": "Vann-Dev/orca-indonesian-plugin",
+    "firstSeen": "2026-11-22T11:42:26.139Z"
+  },
+  "vann-dev.palenight-theme": {
+    "repoId": 1470325690,
+    "ownerId": 82990248,
+    "repository": "Vann-Dev/orca-palenight-theme",
+    "firstSeen": "2026-11-24T17:43:55.387Z"
+  },
+  "vdhoangson.agent-world": {
+    "repoId": 1462425288,
+    "ownerId": 4547214,
+    "repository": "vdhoangson/orca-agent-world",
+    "firstSeen": "2026-11-18T07:16:51.432Z"
+  },
+  "vectorflight.symbols-icons": {
+    "repoId": 1461744702,
+    "ownerId": 357952307,
+    "repository": "VectorFlight/symbols-orca-icon-theme",
+    "firstSeen": "2026-11-17T17:41:46.765Z"
+  },
+  "vibers-ai.dark-purple": {
+    "repoId": 1480275021,
+    "ownerId": 206991736,
+    "repository": "Vibers-ai/orca-dark-purple-theme",
+    "firstSeen": "2026-12-02T05:48:00.512Z"
+  },
+  "victorhmh18713.git-graph-diff": {
+    "repoId": 1478924532,
+    "ownerId": 85204399,
+    "repository": "VictorHMH18713/orca-git-graph-diff",
+    "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
+  "victorstochero.agent-pool": {
+    "repoId": 1443550013,
+    "ownerId": 92390114,
+    "repository": "VictorStochero/orca-agent-pool",
+    "firstSeen": "2026-11-08T04:00:42.683Z"
+  },
+  "vidosen.unity-tools": {
+    "repoId": 1451390238,
+    "ownerId": 44365736,
+    "repository": "Vidosen/orca-unity-tools",
+    "firstSeen": "2026-11-09T14:15:49.138Z"
+  },
+  "vincentferniot.catppuccin-icons": {
+    "repoId": 1461751587,
+    "ownerId": 672002,
+    "repository": "vincentferniot/catppuccin-orca-icons",
+    "firstSeen": "2026-11-17T19:13:16.439Z"
+  },
+  "vladislav009.sentry-issues": {
+    "repoId": 1479189189,
+    "ownerId": 36544567,
+    "repository": "Vladislav009/orca-sentry-issues",
+    "firstSeen": "2026-12-01T11:22:18.178Z"
+  },
+  "vribeirocmp.session-radar": {
+    "repoId": 1464492689,
+    "ownerId": 56563464,
+    "repository": "vribeirocmp/session-radar",
+    "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "vrwolf1004.obsidian-for-orca": {
+    "repoId": 1456358598,
+    "ownerId": 181196302,
+    "repository": "vrwolf1004/orca-obsidian",
+    "firstSeen": "2026-11-18T08:18:52.219Z"
+  },
+  "vrwolf1004.radio-for-orca": {
+    "repoId": 1456355136,
+    "ownerId": 181196302,
+    "repository": "vrwolf1004/orca-radio",
+    "firstSeen": "2026-11-17T07:16:57.191Z"
+  },
+  "vrwolf1004.tetris-for-orca": {
+    "repoId": 1456360369,
+    "ownerId": 181196302,
+    "repository": "vrwolf1004/orca-tetris",
+    "firstSeen": "2026-11-18T03:39:43.286Z"
+  },
+  "vukancekic.council": {
+    "repoId": 1448148816,
+    "ownerId": 68559496,
+    "repository": "VukanCekic/orca-council",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "vzxxbacq.colab": {
+    "repoId": 1450989917,
+    "ownerId": 29952934,
+    "repository": "vzxxbacq/orca-colab",
+    "firstSeen": "2026-11-14T03:39:29.959Z"
+  },
+  "wahaha1024.inkstone-theme": {
+    "repoId": 1457921937,
+    "ownerId": 61113260,
+    "repository": "wahaha1024/inkstone-orca",
+    "firstSeen": "2026-11-14T16:13:50.148Z"
+  },
+  "web-tree.runspore": {
+    "repoId": 1459371335,
+    "ownerId": 4123740,
+    "repository": "Web-tree/orca-runspore",
+    "firstSeen": "2026-11-16T00:41:05.759Z"
+  },
+  "websolutionfalcon.ai-factory": {
+    "repoId": 1464427876,
+    "ownerId": 17783011,
+    "repository": "websolutionfalcon/orca-aif",
+    "firstSeen": "2026-11-20T14:16:57.417Z"
+  },
+  "weixijia.remote-activity-monitor": {
+    "repoId": 1473129745,
+    "ownerId": 17016006,
+    "repository": "weixijia/orca-remote-activity-monitor",
+    "firstSeen": "2026-11-26T12:49:15.741Z"
+  },
+  "wilkywayre.orcarchy": {
+    "repoId": 1446321459,
+    "ownerId": 315470107,
+    "repository": "Wilkywayre/orcarchy",
+    "firstSeen": "2026-11-08T06:12:29.165Z"
+  },
+  "williamwxz.bot-for-orca": {
+    "repoId": 1458095834,
+    "ownerId": 23340720,
+    "repository": "williamwxz/orca-bot",
+    "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "wilsonliu123.token-pulse": {
+    "repoId": 1453595219,
+    "ownerId": 11918825,
+    "repository": "wilsonliu123/orca-token-used",
+    "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "wizhelp.proxmox-visualizer": {
+    "repoId": 1472358248,
+    "ownerId": 86989629,
+    "repository": "wizhelp/orca-proxmox",
+    "firstSeen": "2026-11-25T21:42:53.465Z"
+  },
+  "woodfishhhh.better-project-tree": {
+    "repoId": 1450923793,
+    "ownerId": 176751902,
+    "repository": "woodfishhhh/better-project-tree",
+    "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "wooseungw.rich-tex-editor": {
+    "repoId": 1466197482,
+    "ownerId": 97976494,
+    "repository": "wooseungw/rich-tex-editor",
+    "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "wqliang.wecom-bridge": {
+    "repoId": 1474603832,
+    "ownerId": 6831968,
+    "repository": "wqliang/orca-wecom-bridge",
+    "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "wst-ki.server-status": {
+    "repoId": 1473516434,
+    "ownerId": 99245787,
+    "repository": "wst-ki/orca-server-status",
+    "firstSeen": "2026-11-26T18:19:21.715Z"
+  },
+  "wujiahu.antigravity-swarm-hive": {
+    "repoId": 1480380727,
+    "ownerId": 9441891,
+    "repository": "WuJiahu/antigravity-swarm-hive",
+    "firstSeen": "2026-12-02T07:28:38.786Z"
+  },
+  "wurenrumian.canvas-view": {
+    "repoId": 1443828386,
+    "ownerId": 78588705,
+    "repository": "wurenrumian/canvas-view",
+    "firstSeen": "2026-11-03T05:14:51.642Z"
+  },
+  "wurenrumian.night-owl-custom": {
+    "repoId": 1475565954,
+    "ownerId": 78588705,
+    "repository": "wurenrumian/lightowl",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "x-taqu.japanese": {
+    "repoId": 1475175914,
+    "ownerId": 332784777,
+    "repository": "x-taqu/orca-japanese",
+    "firstSeen": "2026-11-28T11:42:32.166Z"
+  },
+  "xclas721.xclas721-theme": {
+    "repoId": 1453629377,
+    "ownerId": 190682545,
+    "repository": "xclas721/xclas721-theme",
+    "firstSeen": "2026-11-11T10:02:52.458Z"
+  },
+  "xiaoclovemoney.idea-new-ui-themes": {
+    "repoId": 1464012806,
+    "ownerId": 91772192,
+    "repository": "xiaocLoveMoney/idea-new-ui-themes",
+    "firstSeen": "2026-11-27T16:18:19.985Z"
+  },
+  "xuan666-lab.artifact-workbench": {
+    "repoId": 1455563571,
+    "ownerId": 276170146,
+    "repository": "xuan666-lab/orca-latest-artifacts",
+    "firstSeen": "2026-11-12T16:40:37.534Z"
+  },
+  "yeleup.agent-queue-kit-probe": {
+    "repoId": 1470360939,
+    "ownerId": 10289602,
+    "repository": "Yeleup/agent-queue-kit-probe",
+    "firstSeen": "2026-11-24T15:43:03.590Z"
+  },
+  "yeonjin1357.line-blame": {
+    "repoId": 1454717156,
+    "ownerId": 85864510,
+    "repository": "yeonjin1357/orca-line-blame",
+    "firstSeen": "2026-11-12T02:18:53.360Z"
+  },
+  "yohaneowo.pstack-orca-sync": {
+    "repoId": 1470983035,
+    "ownerId": 74855079,
+    "repository": "yohaneowo/pstack-orca-sync",
+    "firstSeen": "2026-11-24T23:43:36.297Z"
+  },
+  "yohangwak.agy-quota-mirror": {
+    "repoId": 1475313283,
+    "ownerId": 8709587,
+    "repository": "yohangwak/orca-agy-quota-mirror",
+    "firstSeen": "2026-11-28T07:42:37.039Z"
+  },
+  "yoshhiide.codex-session-inspector": {
+    "repoId": 1475604805,
+    "ownerId": 8830451,
+    "repository": "yoshhiide/orca-plugin-codex-session-inspector",
+    "firstSeen": "2026-11-28T13:42:12.025Z"
+  },
+  "yoshhiide.session-board": {
+    "repoId": 1473811939,
+    "ownerId": 8830451,
+    "repository": "yoshhiide/orca-plugin-session-board",
+    "firstSeen": "2026-11-27T00:54:03.791Z"
+  },
+  "yubinfengjjd.roundtable": {
+    "repoId": 1457446376,
+    "ownerId": 150507592,
+    "repository": "yubinfengjjd/orca-roundtable",
+    "firstSeen": "2026-11-14T06:20:24.131Z"
+  },
+  "yuribodo.neon-horizon": {
+    "repoId": 1454613664,
+    "ownerId": 83407152,
+    "repository": "yuribodo/neon-horizon",
+    "firstSeen": "2026-11-11T23:39:41.127Z"
+  },
+  "yyxxd.onyx": {
+    "repoId": 1481113729,
+    "ownerId": 62706229,
+    "repository": "yyxxd/orca-theme-onyx",
+    "firstSeen": "2026-12-02T18:55:30.768Z"
+  },
+  "zb4608656.session-organizer": {
+    "repoId": 1480050998,
+    "ownerId": 44523182,
+    "repository": "zb4608656/orca-session-enhance",
+    "firstSeen": "2026-12-02T01:54:49.383Z"
+  },
+  "zeiion.pigeon": {
+    "repoId": 1480369227,
+    "ownerId": 36582414,
+    "repository": "Zeiion/orca-pigeon",
+    "firstSeen": "2026-12-02T07:51:45.466Z"
+  },
+  "zhanxiaogao.ai-usage": {
+    "repoId": 1472951471,
+    "ownerId": 59564582,
+    "repository": "Zhanxiaogao/orca-ai-usage",
+    "firstSeen": "2026-11-26T09:43:28.105Z"
+  },
+  "zifengjiang.workspace-namer": {
+    "repoId": 1457809652,
+    "ownerId": 63494980,
+    "repository": "zifengjiang/orca-workspace-namer",
+    "firstSeen": "2026-11-14T14:12:35.695Z"
+  },
+  "zwbx.nextcode": {
+    "repoId": 1471634005,
+    "ownerId": 38418735,
+    "repository": "zwbx/orca-nextcode",
+    "firstSeen": "2026-11-25T11:42:36.368Z"
+  }
+}
