@@ -1,0 +1,4936 @@
+{
+  "version": 1,
+  "targetLang": "zh-CN",
+  "updatedAt": "2026-12-06T14:58:26Z",
+  "entries": {
+    "0xskars.agent-monitor-mimamori": {
+      "hash": "769ee9f891ead336",
+      "descZh": "Orca 的代理监视器：每个会话的状态、RAM、CPU、令牌和子代理，以及图表、警报和快速关闭过时的代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "0xskars.todo-kanso": {
+      "hash": "d7caa9ef19a44394",
+      "descZh": "Orca 的待办事项列表和看板，包含项目、标签、优先级、Markdown 注释和任务，您可以将其交给编码代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "111e111.droid-usage": {
+      "hash": "8d3868ac97629e85",
+      "descZh": "Orca 状态栏中的 Factory Droid 配额使用情况。单击可刷新五小时、每周和每月窗口。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "1am.agent-deck": {
+      "hash": "323b348fde4128d2",
+      "descZh": "一目了然地了解哪个 Orca 代理需要您。每个窗格都有一个 Stream Deck 键，该键显示其状态并在按下时聚焦该窗格。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "2589195970.jumplens": {
+      "hash": "22dcffedbd27cee3",
+      "descZh": "Java、Vue 与 JS/TS 代码导航、Java 语义着色和同版本 Git 提交阅读，提供 One Dark 与 IDEA 配色。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "2589195970.shiftlens": {
+      "hash": "483cac649df17149",
+      "descZh": "双击 Shift，搜文件、查内容、即刻预览。macOS 原生悬浮窗，支持源码高亮、图片和文档预览。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "437204933.agy-swarm-panel": {
+      "hash": "c478a47e6d695140",
+      "descZh": "Orca 右侧边栏中的实时 Google Antigravity (AgY) Swarm 监控器，包含概述、成员、实时记录和董事会。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "4bdullatif.php-syntax": {
+      "hash": "2269ba184548fd70",
+      "descZh": "PHP 使用 VS Code 的语法突出显示其周围和内部的 HTML、CSS、JavaScript 和 SQL。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aamonnaig4.activity-monitor": {
+      "hash": "84617cc5f34a8bc2",
+      "descZh": "Orca 侧边栏中实时显示 CPU 核心、内存、网络、磁盘、GPU 和进程，并在计算机锁定之前发出警告。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aamonnaig4.now-playing": {
+      "hash": "0c7b738a24ca9e79",
+      "descZh": "从 Orca 控制 Spotify 或 Apple Music：现在在侧边栏中播放、控制您的音乐库、搜索、队列和设备。在 Mac 上无需任何设置即可使用；连接 Spotify 会添加您的音乐库和队列。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aamonnaig4.oled-pair": {
+      "hash": "22148391ab2e1987",
+      "descZh": "纯黑和纯白主题以及匹配的终端颜色。深色主题是 MIT 许可的 Orca OLED 主题的未更改副本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aamonnaig4.putt-request": {
+      "hash": "40c5681ce505633b",
+      "descZh": "Orca 侧栏中的像素艺术迷你高尔夫球场可供客服人员等待。离线和单人，有私人排行榜。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "abdelrahmanaboegela.tilawa": {
+      "hash": "a66471aadaa80172",
+      "descZh": "Orca 的古兰经背诵：数百名背诵者或您自己的文件，在您的特工工作时播放。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ablause.bot-inbox": {
+      "hash": "93b4eefe6a5a0ada",
+      "descZh": "Orca 机器人在一个侧边栏面板中等待您的每一项任务，满足您首先需要的任务。从面板回答机器人的问题，将某个项目推迟到明天或下周，查看其拉取请求，并在状态栏中计算需要您做什么。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ablause.github-pull-requests": {
+      "hash": "d941ade5dabc2dc6",
+      "descZh": "批准或请求 Orca 进行更改，将所有未解决的审核线程立即发送给代理而不解决它们，并阅读适当的说明。加上检查、文件和合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "acture.bot-context-sync": {
+      "hash": "b8db72226842523d",
+      "descZh": "保持机器人上下文的共享 Git 存储库在计算机之间同步，安装每个机器人的角色文件夹，用其运行的设备标记每个机器人文件夹，并提供一个小型 MCP 服务器来读取和写入该上下文。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "acture.tailnet-pair": {
+      "hash": "35bff5ccb4671051",
+      "descZh": "在对每台机器进行一次性批准后，在您的 Tailscale 尾网上找到 Orca 机器，并在两个方向上将它们相互配对。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "actus7.autocomplete": {
+      "hash": "d7ce59937f936d35",
+      "descZh": "您键入时会出现灰色内联建议，由您选择的 AI 提供商（OpenAI、Anthropic、OpenRouter、Mistral、Ollama 或任何兼容的 API）提供支持，以及片段、后缀模板和关闭 AI 的语言服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "adamthewilliam.diff-breakdown": {
+      "hash": "161f69fe127e4024",
+      "descZh": "查看按类型细分的分支更改：运行时、测试、合约、数据库迁移、CI/CD、配置、依赖项、AI 代理和文档，以及每种更改行的份额。读取该计算机上的存储库；尚不支持远程工作空间。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "adamthewilliam.pr-tour": {
+      "hash": "fd095f35214e1c47",
+      "descZh": "了解 PR，然后按照解释它的顺序浏览它的差异。对于等待您的每个 PR，您的代理都会编写一份指南：内容、原因和影响、风险和发现、逐站游览以及您发布到 GitHub 的评论。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "addisflava.llm-router": {
+      "hash": "b16818fffd5a7cfc",
+      "descZh": "在 Orca 中的任何代理上，在一个地方使用来自任何提供商的所有订阅和 API 积分以及编码计划，而无需离开 Orca。具有多密钥凭证池，具有平滑的加权轮换、优先级、在单个模型名称后面路由不同的提供商并具有无缝回退功能，以及",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "adiityaastr.mint-chibi-responses": {
+      "hash": "6816ed6415401c6c",
+      "descZh": "订购 Mint Chibi 以更改 Orca 的特工状态。",
+      "srcLang": "id",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aetna000.atmem-architect": {
+      "hash": "34936f0bf0c23835",
+      "descZh": "探索可运行的 AI 示例，创建您自己的设计并在 Orca 中下载项目文件。联系方式：hello@atmem.ai。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ahang008.review-board": {
+      "hash": "4825ec0bfb0c3a2e",
+      "descZh": "把助手已回复的对话留在「待我审查」中间态，直到你回复或手动确认完成；支持按工作区筛选、快捷回复与底栏提醒，已完成模块默认隐藏。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "ainlee.zh-hant-full-patch": {
+      "hash": "85297d920acb0c18",
+      "descZh": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "albuquerquesz.github-dark-theme": {
+      "hash": "fbfe43f4e54bf05b",
+      "descZh": "Orca 的 GitHub Dark 主题，具有更浅的中性灰色界面和匹配的终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alexander-64.agent-pipeline": {
+      "hash": "9ea1cb7bca37acca",
+      "descZh": "在 YAML 或可视化地图上规划编码任务，跨代理运行它们，并将更改发送给第二个代理进行审核。如果代理达到其配额，后备可以接替工作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alexesprit.clock": {
+      "hash": "abcacde7e8567bf2",
+      "descZh": "Orca 状态栏中的当前当地时间。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alexesprit.straude": {
+      "hash": "b9bee1740ce3af75",
+      "descZh": "Straude 在 Orca 中的每日支出、代币使用情况、个人资料和排名。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alexesprit.unfancy-file-icons": {
+      "hash": "87c41c986f69e8ff",
+      "descZh": "Octicons、Codicons 和 Lucide 中的通用类别文件图标，具有适用于浅色和深色背景的平衡调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aliuda.bot-items-board": {
+      "hash": "42cb7802f84c63cb",
+      "descZh": "Orca 机器人项目的实时右侧边栏工作台：跟踪打开和需要的项目、检查详细信息，并通过安全的每个机器人 Webhook 自动化进行操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aliuda.lark-bot-bridge": {
+      "hash": "f05f48a917877177",
+      "descZh": "通过持久 WebSocket 将飞书/Lark 自建机器人桥接到本地 Orca 机器人。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "allgorithm.worktree-skills": {
+      "hash": "a0508c41d1d04e61",
+      "descZh": "显示每个工作树的技能、磁盘使用情况和正在运行的代理。图标卸载技能、复制其名称或将家庭技能复制到活动工作树中。什么都没有被删除。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alterdianne.inspo-board": {
+      "hash": "b41b9048c5da9807",
+      "descZh": "将屏幕截图拖到侧边栏板中，并将您的参考文献放在您的作品旁边。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alvarovegaromero.jinja-palettes": {
+      "hash": "9cafa82edbf77f7c",
+      "descZh": "六种经典调色板（One Dark、Dracula、Monokai、Nord、GitHub Light、Solarized Light）经过调整，使 Jinja 分隔符、标签、变量和过滤器脱颖而出。使用一个作为整个应用程序主题或仅作为编辑器主题。与 Jinja 语法配对。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "alvarovegaromero.jinja-syntax": {
+      "hash": "5e72132c645443d9",
+      "descZh": "Jinja 和 Jinja2 模板突出显示（.j2、.jinja、.jinja2），使用 VS Code 的 Better Jinja 语法：带有 HTML、CSS 和 JavaScript 颜色的 HTML 模板，甚至在属性和 <script> 内部也有颜色的 Jinja 以及 Ansible 风格的 YAML 和配置模板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "amethystliang.emoji-picker": {
+      "hash": "891d1752dd36378f",
+      "descZh": "侧边栏中美丽、快速的表情符号调色板。搜索 1,900 多个表情符号、保存收藏夹、选择肤色并单击复制。完全离线工作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aminechr54.agent-split": {
+      "hash": "63fe57caf854a684",
+      "descZh": "一种将焦点终端拆分到右侧并在新窗格中启动编码代理（claude、codex 或任何命令）的快捷方式。两个可配置插槽，以及状态栏按钮。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ancletoceo.ancleto-sdd": {
+      "hash": "b9d2065634232a8c",
+      "descZh": "Orca 中的 Ancleto (@ancleto/spec)：更改/规格面板、SDD 命令和内存。",
+      "srcLang": "es",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "and3r817.codegraph": {
+      "hash": "f13a24fb01ed9f60",
+      "descZh": "非官方。构建每个新工作区的 CodeGraph 索引并保留代理，直到索引准备就绪。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "and3r817.skills-update": {
+      "hash": "ee8e2dd1ff0fba97",
+      "descZh": "非官方。显示全局 npx 技能或 twg 何时有更新并单击即可更新。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "andreabuttarelli.feega-orca": {
+      "hash": "a0b59a3a33221cda",
+      "descZh": "单击正在运行的应用程序的任何元素并对其进行编辑。 Feega 将更改写入您的代码。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "andypeters.changes-and-pr-sidebar": {
+      "hash": "34a70c7a24b9419f",
+      "descZh": "Orca 侧边栏选项卡中本地和远程工作区的 Git 更改和 GitHub 拉取请求。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "angelcrown24.traffic-light": {
+      "hash": "60f25a2899a844c9",
+      "descZh": "观察代理活动、同步共享功能并按需连接代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "angtdiaz.kittens-arcade": {
+      "hash": "6fdae42a16228652",
+      "descZh": "小猫们在特工之间等待时玩的像素艺术游戏：捉小猫、小猫配对和小猫迷宫。每场游戏中的金币都可以为您的小猫购买外套和帽子，为其家购买家具和零食。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "anhvangiang.agent-accounts": {
+      "hash": "111873f0502fa7aa",
+      "descZh": "使用您在 Orca 中添加的帐户，选择每个存储库、工作区或选项卡在哪个 Claude Code 和 Codex 帐户上运行其代理。将正在运行的克劳德选项卡移至另一个帐户。仅限 macOS。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "anonalabs.anona-compute": {
+      "hash": "c6da86c9a3bff5a8",
+      "descZh": "在其自己的 Anona Compute 沙箱中运行每个 Orca 工作区：一个一次性云 microVM，当工作区休眠时会暂停并随之删除。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "anthony-fp.agent-inbox": {
+      "hash": "7cdf5c820bb21b9e",
+      "descZh": "将代理收件箱选项卡添加到右侧边栏。它提供了工作区计划、等待您决策的问题以及代理在读取代码时发现的错误的高级视图。它还列出了您必须自己完成的后续任务，这样您就不会忘记它们。与克劳德代码一起工作",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "antsht.phosphor-amber": {
+      "hash": "e8f9bf82f1d6ba43",
+      "descZh": "Orca 应用程序和终端主题的灵感源自 20 世纪 80 年代琥珀色荧光 CRT 显示器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "antsht.phosphor-green": {
+      "hash": "b7bdf1b4a7ebe98b",
+      "descZh": "Orca 应用程序和终端主题的灵感来自 20 世纪 80 年代的绿色磷光体 CRT 显示器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aorz.bot-market": {
+      "hash": "6c01d92998e6276e",
+      "descZh": "在侧边栏浏览、筛选 Orca Bot 市场，一键复制可粘贴给任意 bot 执行的安装指引。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "aorz.prism-ricochet": {
+      "hash": "94bd68e41db92c3b",
+      "descZh": "Orca 侧边栏的原创光学物理 Roguelite 弹跳游戏。通过几何棱镜瞄准发光光子，建立协同作用，并随时暂停。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aorz.terminal-protocol": {
+      "hash": "edfcc22bc73e66a3",
+      "descZh": "Orca 侧边栏的原创双语网络终端卡爬 Roguelite。突破 15 个系统节点，堆叠 16 个内核遗迹，并随时暂停。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aoyamashou.workflowy-sidebar": {
+      "hash": "1016e5cd3abe4d4c",
+      "descZh": "在 Orca 侧栏中浏览和编辑您的 Workflowy 大纲。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "apple-ouyang.ai-tab-rename": {
+      "hash": "5891b8fb195adc9b",
+      "descZh": "在第一条消息中自动命名新的 Orca 聊天选项卡、手动重新命名对话中的任何选项卡、实时切换模型以及撤消重命名。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "apple-ouyang.live-usage": {
+      "hash": "30f1c0c7de5845b9",
+      "descZh": "Orca 状态栏和侧边栏面板中本地 AI 编码代理（Claude Code、Codex、Pi、Grok、DSH、Droid）的实时解码速度（tok/s）、缓存命中率、TTFT 和最近的转向成本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "apple-ouyang.office-preview": {
+      "hash": "cb6a6411ceee26db",
+      "descZh": "在 Orca 编辑器选项卡中离线预览 Word（.docx、.docm）、Excel（.xlsx、.xlsm）和 PowerPoint（.pptx、.pptm）文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aprilvkuo.bot-projects-board": {
+      "hash": "fb9ab84b08cef23a",
+      "descZh": "右侧栏机器人 DAG 命令面板（机器人任务拓扑工）和机器人项目板：将实时 Orca 项目和工作人员可视化为动画 SVG 网络机器人，具有自动解析依赖项 DAG、就绪/阻止过滤以及一键切换到完整机器人项目和会话板的功能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "arnaudrinquin.pomodoro": {
+      "hash": "7ecd0ffb004762f2",
+      "descZh": "状态栏中的番茄计时器：单击即可开始或暂停，一键重置，阶段结束时会发出声音和通知。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "arookieofc.jetbrains-icons": {
+      "hash": "b4b09f82fe77bcf2",
+      "descZh": "适用于浅色和深色主题的 JetBrains 文件和文件夹图标的非官方端口。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "arshvinw5.vesper-pp-theme": {
+      "hash": "80ec4d129d7cdc44",
+      "descZh": "Vesper++ for Orca：近乎黑色的暖桃色和薄荷色，移植自 Vesper++ VS Code 主题（基于 raunofreiberg 的 Vesper）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "arthurlaucs.agent-ansi-palettes": {
+      "hash": "1ca805c35461236d",
+      "descZh": "针对使用纯 ANSI 主题的编码代理进行了调整，例如深色或浅色模式下的 Claude Code（仅限 ANSI 颜色）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "arvinho2020.bot-todo-md": {
+      "hash": "b3795bef2bfd1bb6",
+      "descZh": ".todo.md 文件的内联交互式编辑器：单击状态徽章，将任务分配给机器人的 Home Chat，通过 ZT 编号同步只读 Zentao bug，并在任务下查看每个机器人的实时项目状态 - 同时磁盘上的文件保持干净的 Markdown。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "asterysk.flightdeck": {
+      "hash": "5c2c6c5f008e876e",
+      "descZh": "每个 Orca 编码代理都在一个屏幕上：查看正在运行的内容、需要您执行的内容以及失败的内容，就地应答代理，打开全角视图，并从与任何 Stream Deck（硬件可选）匹配的屏幕上的 Deck 驱动所有内容。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "atherrehan.vapi": {
+      "hash": "b8d80f7a8b01cb2e",
+      "descZh": "Orca 的非官方只读 Vapi 控制台：浏览代码旁边的助手、调用、记录、工具调用和成本。不隶属于Vapi。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "augustovicente.pipeline": {
+      "hash": "a7c347177256afab",
+      "descZh": "为您的代理分阶段工作流程：计划、构建、测试和审查链接在一个代理会话中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "awallsr.beads": {
+      "hash": "5256e7ce85b9fe43",
+      "descZh": "Orca 侧边栏中的 Beads 任务跟踪：在自己的工作树中浏览、创建、声明、关闭和启动任务。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "aywengo.omlx": {
+      "hash": "d28d4306ea3a502a",
+      "descZh": "从 Orca 的侧边栏管理一台或多台 oMLX 服务器：与加密密钥中的每服务器 API 密钥进行命名连接、加载和卸载模型、监视内存和实时请求、编辑基本设置以及在不离开工作空间的情况下重新启动。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "azenking.pstack": {
+      "hash": "0ea77b239caea7fc",
+      "descZh": "在 Orca 中管理 orca-pstack 角色、推理预算、项目验证规则并运行检查点。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "azmandios.gradianto": {
+      "hash": "e8b6a30c9d7f866e",
+      "descZh": "Port of Gradianto，JetBrains 主题竞赛获胜者：自然绿、深紫红色、深海和午夜蓝，颜色取自原始 JetBrains 方案，而不是通过眼睛挑选。具有匹配终端调色板和语法颜色的应用程序主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bahachammakhi.kube-panel": {
+      "hash": "f509a7e03d0e81c2",
+      "descZh": "在代码旁边检查 Kubernetes：浏览 pod 和部署、搜索和过滤容器日志、展开 JSON 日志字段以及检查事件和突出显示的 YAML。选择上下文和命名空间，可选择每三秒刷新一次日志，或打开只读 k9s 终端；使用本地 kubectl",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "balakumardev.agent-roster": {
+      "hash": "eb50fa2d2b4cceab",
+      "descZh": "Orca 的活动视图位于其自己的侧边栏窗格中，具有真实的会话标题和在代理之间循环的快捷方式。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "balakumardev.folder-sessionizer": {
+      "hash": "070db756ff14ca81",
+      "descZh": "在本机浮动选取器中模糊选取一个项目文件夹，然后在 Orca 中将其作为终端、Claude 或 Codex 代理或新工作树打开。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "balakumardev.worktree-kit-sync": {
+      "hash": "a1e3fc6f9baeaa60",
+      "descZh": "在代理启动之前，将 gitignored 本地文件（CLAUDE.md、.claude、.mcp.json 或您列出的任何内容，例如 .env）复制到每个存储库中的每个新工作树中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "baroned1707.claude-accounts": {
+      "hash": "63ccf65ddbf4e34a",
+      "descZh": "添加、标记、更新、删除和切换 Claude Code 帐户（保存在系统秘密存储中的一年“claude setup-token”令牌），以及令牌检查和每个帐户的使用情况。侧边栏面板适用于桌面、Orca 移动设备和浏览器客户端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bautistapessagno.calendar": {
+      "hash": "d5b3ecc2a8445223",
+      "descZh": "Orca 侧边栏中的 Google 日历：今天的议程和接下来几天的 Google 任务、状态栏中的下一次会议倒计时、Meet、Zoom、Teams 和 Slack 会议的加入按钮，以及每次会议前的提醒。无需设置即可与 Mac 日历配合使用。不隶属",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bautistapessagno.capture-studio": {
+      "hash": "5c63a7385f902907",
+      "descZh": "直接通过 Orca 窗口捕获代码或对话。预览整个窗口屏幕截图，其中检测到的聊天和编辑器窗格在 macOS 上变得模糊。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bautistapessagno.linear-issues": {
+      "hash": "dc34f1964c4526c0",
+      "descZh": "Orca 侧栏中的线性问题：分配给您的所有内容按状态、当前周期、团队的待办事项和分类进行分组，包括问题详细信息、评论和快速更改，以及状态栏计数。通过 Orca 自己的线性连接工作，无需设置。不隶属于线性。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bautistapessagno.now-playing": {
+      "hash": "6e839af367080ccc",
+      "descZh": "Orca 侧边栏中的 Spotify 或 Apple Music：Spotify 的主页、音乐库、搜索、队列和设备、Apple Music 音乐应用程序的播放器以及正在播放的状态栏项目。您的编码代理也可以播放、暂停、搜索和排队。开箱即用，可与 Mac 上的 Spotify 或音乐应用程序配合使用。不是",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bawakul.go-quota": {
+      "hash": "debee507781b9cf3",
+      "descZh": "您的 OpenCode Go 计划使用情况 — 滚动、每周和每月配额以及重置时间 — 在侧边栏面板和状态栏中。使用您的 API 密钥，而不是浏览器 cookie 之舞。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "be0hhh.cpp-kit": {
+      "hash": "d3007cd4886cc11c",
+      "descZh": "C++ 内联/模板和模块语法，具有本机样式颜色、CMake 脚本和 CMake 缓存突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bf16-ai.bf16": {
+      "hash": "e3e61c58fc0392cc",
+      "descZh": "实时未经审查的 1M 上下文模型目录、操作系统密钥环 API 密钥检查、一键式 Claude Code / Codex / Hermes / OpenCode 工作区设置以及 Orca 的内置 bf16 MCP 服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bhojanibilal24.activity-calendar": {
+      "hash": "14a7afb4a50ae861",
+      "descZh": "Codex 和 Claude 的侧边栏活动日历：工作块、并行代理、Orca 线程名称、工作回顾和 CSV 时间表。阅读当地历史；没有外部服务。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bigsy.milko": {
+      "hash": "9486b0ccf1b1b7d1",
+      "descZh": "直接在渲染视图中编辑 Markdown，并使用 Harper 提供的本地拼写和语法检查功能。包括美人鱼图、数学、主题和可恢复的草稿。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "blaylock1988.markdown-diff": {
+      "hash": "08574df4f1c62c76",
+      "descZh": "显示工作区分支已渲染的已更改 Markdown 文件，其中删除的文本为红色，添加的文本为绿色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bourras6ue.pi-token-usage": {
+      "hash": "dbb78ec5f5cfcc79",
+      "descZh": "跟随当前 Orca 工作区（支持本机与已配对远端服务器）展示 Pi 会话总用量、活跃模型汇总、每轮与逐请求明细及折叠原文。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "boxcompute.vm": {
+      "hash": "4e2f278c4ad1859c",
+      "descZh": "在其自己的 BoxCompute 云虚拟机上运行每个 Orca 工作区，并安装 Claude Code 和 Codex。在“运行于”下选择 BoxCompute VM。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brekit.kanban-for-bot": {
+      "hash": "26586332c5169d56",
+      "descZh": "一个 Orca 机器人的项目位于其聊天旁边的选项卡中的看板：Orca 的状态、作为子问题的工作人员、任务被阻止的原因以及一键点击即可解决的机器人问题。只读。机器人看板的一个分支。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brezzashen.account-keys": {
+      "hash": "7e567d115b8170db",
+      "descZh": "12 个帐户槽位：Alt+F1 到 Alt+F12，调色板或侧边栏面板在焦点工作区中打开一个新的终端选项卡，该工作区运行槽位自己的命令，例如在其自己的帐户配置文件上运行代理 CLI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brian-rey-development.dbml": {
+      "hash": "7b299f8685347c8b",
+      "descZh": "DBML 模式作为实时 ER 图：突出显示、诊断和完成、拆分代码和图表视图以及 PNG 或 SVG 导出。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brodesigns.session-check": {
+      "hash": "4c8250a70e9816c5",
+      "descZh": "一目了然地查看哪些 Orca 工作树仍有未提交的文件、未推送的提交、存储或正在运行的代理，以及哪些会话可以安全关闭。状态栏计数、客服人员离开未完成工作时的通知，以及对名称类似于机密且未被忽略的文件的警告。只读，",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brodesigns.skill-usage": {
+      "hash": "77da83e3d7d0f3f9",
+      "descZh": "查看每个项目中您真正使用的 Claude Code、Codex 和 Gemini 的技能、MCP 服务器、代理和插件，以及未使用的技能在上下文令牌中的成本。英语、德语和西班牙语。仅限本地，无跟踪。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "brodesigns.woodpecker-status": {
+      "hash": "acba0ac0e6f200d0",
+      "descZh": "在侧边栏中显示所有啄木鸟 CI 项目的状态，最新版本优先，包括搜索、过滤器、错误消息和失败步骤的日志摘录。英语和德语。只读：仅与您自己的啄木鸟服务器对话，不进行跟踪。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "bwrong.codepulse": {
+      "hash": "9d96762aad7d2a17",
+      "descZh": "在状态栏显示今日编码时长，面板里按项目查看编码时间分布与 AI 统计。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "bzenky.yotei-theme": {
+      "hash": "bd2691c56a9abe0e",
+      "descZh": "黑暗主题的灵感来自黎明时紫色/红色的天空。 Yotei、Yotei Midnight 和 Yotei Dawn，具有匹配的语法和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "callumjmac.talkback": {
+      "hash": "25e790629b3f8a5a",
+      "descZh": "听听您的编码代理的反馈。将工作区焦点和座席状态转发到本地 orca-talkback 守护进程，该守护进程会说出每个已完成回复的简短摘要。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "canhta.orcaffein": {
+      "hash": "24c30ebf5aaf044b",
+      "descZh": "当 Orca 代理工作时，让您的 MacBook 在盖子关闭的情况下保持唤醒状态。仅限 macOS。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "caocuong2404.observability": {
+      "hash": "a0f0017ca3cf5115",
+      "descZh": "Orca 的审计跟踪：终端输出、发送到终端的文本、代理提示和工具调用以及工作区和代理事件，流入侧边栏提要。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "carlosmanueldiaz.agent-relay": {
+      "hash": "fb63adb0c1eeb37d",
+      "descZh": "使用 Git 和短 .relay.md 合约为编码代理提供干净的顺序切换循环：使用边缘情况进行规划、在干净的会话中实施、使用范围漂移检测和结构化反例进行只读审核、可选的完成后自动审核、上限一键修复以及具有提交切换的 Human Gate",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "carlosmanueldiaz.task-bridge": {
+      "hash": "6a0c0eb0000b73ee",
+      "descZh": "适用于 Linear、Jira 和 Notion 的统一问题到工作树调度程序。水化子任务和验收标准，通过 TicketPrefixes 自动路由多存储库工作区，读取 CLAUDE.md/AGENTS.md 指南，通过工具挂钩强制执行计划优先批准，使用 verify AC 监控您的飞行机队，In Revi",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cartodb.shortcut-for-orca": {
+      "hash": "e0a7e1adf50c930d",
+      "descZh": "Orca 侧边栏中的快捷故事：从故事启动工作区、链接它们以及更新状态和评论。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cattfan.enhance-prompt": {
+      "hash": "bd2969d5cd0c1c89",
+      "descZh": "将粗略的想法转化为编码代理的项目感知提示：5 个上下文级别（规则、堆栈、git、相关代码）、具有回退、历史记录的多个模型，并直接发送到代理终端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ccmax-ai.quota-monitor": {
+      "hash": "6538a5e0975c3f62",
+      "descZh": "状态栏按三色显示代理网关当前账号的 5h / 7d / Fable 额度；面板里查看全部账号、切换主席位；越过阈值时推送到桌面与已配对手机。适用于 /api/user/me 同款接口的代理，配置主域名 + SK 即可。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "cd3vane.jetbrains-themes": {
+      "hash": "0631367a1d727078",
+      "descZh": "受到 JetBrains IDE 的启发：Islands Dark、Islands Light 和经典深色，以及匹配的编辑器语法和终端调色板。不隶属于 JetBrains。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cedarloom.cswap": {
+      "hash": "5bf3700e57a7cd2c",
+      "descZh": "显示活跃的 Claude 帐户及其 claude-swap (cswap) 的 5 小时、每周和每个模型的使用情况。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cemalkilic.lima-recipes": {
+      "hash": "0cb02d5739d01d50",
+      "descZh": "一次性 Lima VM 工作区：使用 limactl 创建、暂停、恢复和销毁。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cfmleditor.cfml": {
+      "hash": "e355ea422511689c",
+      "descZh": "ColdFusion (CFML) 突出显示标签模板、脚本组件和 .cfs 文件，并嵌入 CSS、JavaScript 和 SQL。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ch0rch.seodraft": {
+      "hash": "b360d45350ba2afc",
+      "descZh": "从 Orca 运行您的 seodraft 内容管道：管道、内容地图、证据、配置文件、代理例程以及代理在 seodraft 中执行的操作的提要。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chabinhwang.hwp-viewer": {
+      "hash": "d410f2bcfec1dcce",
+      "descZh": "您可以在 Orca 中查看韩文文档。阅读 Orca 中的韩文（.hwp、.hwpx）文档及其原始页面布局。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chandraliuswanto.subagent-graph": {
+      "hash": "cec7bd6e582154a9",
+      "descZh": "在状态栏中计算 Orca 编排子代理的数量，并将其绘制为嵌套图，适用于本计算机和配对的 Orca 服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chantawatthanyaphattharin.pixel-base": {
+      "hash": "9325e27118a83dcb",
+      "descZh": "为您的人工智能代理提供等距像素艺术虚拟办公室。 Orca 中运行的每个代理都变成了一个小办公室职员：它在工作时坐在办公桌前，举起一个？当它等待你时，大喊！当它被阻塞时，当它空闲时徘徊到休息室。单击角色可查看其个人资料、焦点",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "charleypeng.arkts": {
+      "hash": "36a95202cee3e304",
+      "descZh": "通过 .ets 文件的语法突出显示（包括装饰器、结构声明和 TypeScript 语法），在 Orca 中将 HarmonyOS ArkTS 变为现实。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chengzi0103.workbuddy-balance": {
+      "hash": "845314814a2d2bff",
+      "descZh": "在 macOS 的 Orca 状态栏显示 WorkBuddy 总剩余积分。通过 Orca 内已登录的官网标签页后台刷新。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "chiduk.project-canvas": {
+      "hash": "e45da8723bd6e6aa",
+      "descZh": "在自由格式的画布上将您的项目视为化身：拖动、分组并观察每个代理正在做什么。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chilango74.agent-preflight": {
+      "hash": "67867f94f406b8cf",
+      "descZh": "在本地 Git 工作区中启动终端代理之前运行可配置的准备命令。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chimeyrock999.gh-focus": {
+      "hash": "bbcb44565493feb1",
+      "descZh": "对于 GitHub 存储库：您所在工作区的问题、拉取请求和操作运行（位于代码旁边）。无需离开“任务”页面的编辑器即可阅读、评论、审阅和重新运行。使用 gh CLI；不隶属于 GitHub。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chingqaq.shortcut-studio": {
+      "hash": "694b6fb961186a46",
+      "descZh": "八个可配置的快捷方式插槽，可运行有序的 Orca 操作宏。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "choihjin.agent-haptics": {
+      "hash": "cea79dc264b88eaa",
+      "descZh": "当本机上或通过 SSH 的 Orca 代理完成、失败或需要您时，通过第三方 HapticWeb 插件振动 MX Master 4，每种振动都有不同的振动。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "choihjin.containers": {
+      "hash": "bdb22681a63f184c",
+      "descZh": "从侧边栏面板列出和管理此计算机（macOS 或 Linux）以及 Linux 或 macOS SSH 主机上的容器、映像、卷和网络：登录面板，shell 和映像拉入 Orca 终端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "choihjin.hwp-viewer": {
+      "hash": "9b4a13f6335140d0",
+      "descZh": "Orca 内韩文文字处理文档（.hwp 和 .hwpx）的只读查看器，使用 rhwp 引擎逐页绘制。一个独立项目，不隶属于 Hancom。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "choihjin.ps-workbench": {
+      "hash": "0b67677275ed99b4",
+      "descZh": "根据打开的Baekjun·Programmers问题选项卡创建解决方案文件并在本地运行示例。您不会向本网站发送或提交任何请求。这是第三方工具，不是百俊在线法官·程序员提供的工具。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chrisluo5311.claude-trajectory": {
+      "hash": "95691c22a4fe989b",
+      "descZh": "Claude Code 会话做了什么，逐个请求：提示、模型请求、工具调用和子代理，带有令牌和计时，在 Orca 的浅色和深色主题中。在本地读取成绩单，只读。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "chrisluo5311.snippets": {
+      "hash": "beb364e2ef754be4",
+      "descZh": "保存可重复使用的命令和提示，搜索它们，并将它们发送到终端或一键复制它们。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "christianlemer.nushell-syntax": {
+      "hash": "2062f8709e58cc97",
+      "descZh": "Nushell 脚本 (.nu) 和数据文件 (.nuon) 的语法突出显示、注释切换和括号匹配。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "christinaxvg.care-lens": {
+      "hash": "71fcef81a3267de7",
+      "descZh": "检查屏幕是否存在可访问性、清晰度、感官负荷、用户控制和隐私方面的潜在障碍。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "christinaxvg.design-direction": {
+      "hash": "e2bc3c06b1161c94",
+      "descZh": "将早期的产品创意转化为集中的视觉方向和原型计划。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cmdaltctr.openspec": {
+      "hash": "088177fe27d03ab7",
+      "descZh": "在 Orca 内的一块板上查看您的 OpenSpec 更改。每个更改都会显示当前工作树及其同级工作树的阶段、计划文件和任务进度。按“应用”将更改发送到正在运行的代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cmdaltctr.release-status": {
+      "hash": "9149a9c4fc4f1e71",
+      "descZh": "在您关注的 Orca 工作区中显示项目的拉取请求、GitHub Actions 检查和发布状态。它适用于从 GitHub 发货的开发人员。读取任何分支或添加的存储库的检查，重新运行失败的检查，并要求代理接管发布。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cnzgray.mattpocock-workflow": {
+      "hash": "46048cae2e67a2a0",
+      "descZh": "Matt Pocock 工作流程面板：工单分类、待办事项概览、环境检查、一键提示复制和 Orca 工作树创建。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "coffeepy.swampling": {
+      "hash": "679278363c356cae",
+      "descZh": "显示重点工作区存储库的沼泽工作流程以及每次运行的步骤、日志、输出和数据；批准或拒绝候机口；并将失败的运行传递给代理终端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "computerhof.merge-review": {
+      "hash": "b539d082ae1fb1e0",
+      "descZh": "在合并之前检查分支和代理工作区，预测冲突，合并，在宽选项卡中逐块解决冲突，以及向代理手动检查或冲突。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cplog.github-trending": {
+      "hash": "01daa2f8da2d9ab5",
+      "descZh": "发现热门 GitHub 存储库、保存项目并复制其 Git 链接。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "crilofer.streamdeck-bridge": {
+      "hash": "115d6690e1369d33",
+      "descZh": "在 Elgato Stream Deck 上显示您的代理和机器人：按键上的状态，以及打开工作区或机器人、转到代理或启动代理的点击。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "crow-rojas.spyhop": {
+      "hash": "2baebf412cbb14a5",
+      "descZh": "监视您的编码代理运行的机器：systemd 单元、计时器及其日志。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "crsthn-slv.spaces": {
+      "hash": "4e9cc615c3d8cbe7",
+      "descZh": "Orca 的禅宗风格空间：对项目进行分组并在它们之间切换侧边栏。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "crunchysoul.mist-pet": {
+      "hash": "c4d0767a06fb4058",
+      "descZh": "Orca 侧栏中有一个浮动的万神殿风格的 MIST 伴侣。抚摸她，给她喂灯，并观察她对您的工作区代理的实时反应。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cryptosecco.regia": {
+      "hash": "3c4bc2be5e390b4d",
+      "descZh": "Orca 机器人的控制室：等待您的是什么、队列、谁负责什么以及工作如何从机器人流向拉取请求。可选的状态文件添加了上下文窗口的使用。只读，除非您选择一个机器人来接收您单击的答案。配对的 Orca 服务器将保持关闭状态，直到您将其打开。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "csavur.simple-todo": {
+      "hash": "95de694162ffd1a0",
+      "descZh": "侧边栏中的待办事项列表：带有优先级、到期日、标签和列表的 Markdown 待办事项，用您的 Orca 项目标记，您可以将其交给代理并遵循。打开状态栏中显示的待办事项。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "csic21.finpulse": {
+      "hash": "7ca2d2cdf7ae0dfc",
+      "descZh": "多市场实时金融行情插件：支持 A 股、港股、美股、全球大盘指数及黄金原油，提供底部状态栏实时盯盘、自选管理与 K 线技术指标分析（MA / MACD / KDJ）。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "ctodarealpro.specsmd-fire": {
+      "hash": "ec27b30137d14ada",
+      "descZh": "Orca 中的 specs.md 项目的非官方仪表板：活动和已完成的运行、意图和工作项，以及 FIRE 项目 (.specs-fire) 的进度和概述，例如 VS Code 扩展。",
+      "srcLang": "pt",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "cuni0716.monokai-pro-ce-theme": {
+      "hash": "5d489907143d951c",
+      "descZh": "Monokai Pro (CE)，Monokai Pro for Orca 的社区版本：应用程序、语法和终端颜色（默认过滤器）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "danielcech.jira-branch-link": {
+      "hash": "04c73ccb4f2cefdd",
+      "descZh": "在聚焦工作区的分支名称中查找 Jira 问题密钥（例如 PROJ-123），将其显示在状态栏中，在 Jira 中将其打开并在侧边栏面板中显示问题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "danisoronellas.dbt-syntax": {
+      "hash": "e4d44bacdec55b53",
+      "descZh": "dbt 的突出显示：11 个仓库的 SQL with Jinja，以及 YAML with Jinja（dbt 属性文件、dbt_project.yml、profiles.yml）。还有 Databricks 指标视图。替换所有 .sql、.yml 和 .yaml 文件的 Orca 突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dastyx-t.antigravity-quotas": {
+      "hash": "b518afc6a762a8b3",
+      "descZh": "安全、按需的反重力 5 小时和每周配额跟踪器（通过官方 agy/usage），具有可定制的小部件和跨代理会话统计信息。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "davide97g.orchina": {
+      "hash": "a872e2eed17f53c0",
+      "descZh": "Kawaii orca 可以拨号显示您的 Claude、Codex 和 Cursor 使用窗口、您的代理会话和轨道上的子代理，以及您的订阅按 API 价格计算的价值。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "davidseptimus.armada-theme": {
+      "hash": "80d16f62a1163514",
+      "descZh": "深色和浅色主题的灵感来自 JetBrains Fleet and Air 的主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "davidseptimus.cookbook": {
+      "hash": "da751c76795511d3",
+      "descZh": "打开 Cooklang、schema.org 食谱 JSON 和 Paprika 食谱作为食谱卡，您可以缩放、转换为公制或美制单位、使用计时器逐步烹饪、打印和编辑，并使用列出和搜索工作区中每个食谱的食谱面板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "davidtaboas.fountain": {
+      "hash": "7847d4e3d462b0f6",
+      "descZh": "Fountain 剧本支持：完整语法突出显示、剧本视图（可将剧本作为打印页面读取或在键入时使用剧本格式编写）、页数和演员统计数据以及新剧本模板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dawidsok.dim-sum-theme": {
+      "hash": "e2f0f3560928e59c",
+      "descZh": "Orca 的 Dim Sum 主题：昏暗、受 Flexoki 启发的 UI 和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dawidwetzler.cobalt2-theme": {
+      "hash": "07beba24f58b28e1",
+      "descZh": "Wes Bos 的 Cobalt2：深蓝色应用程序主题，具有黄色、橙色和绿色代码颜色，以及匹配的终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dbraum.tapd-sidebar": {
+      "hash": "5f5c1bb9ef5b393a",
+      "descZh": "在 Orca 侧边栏中浏览 TAPD 工作项目和跨项目待办事项。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ddantran.rails-syntax": {
+      "hash": "73e331855ada9d18",
+      "descZh": "Rails 的 Ruby 和 ERB 语法高亮显示，使用 Ruby LSP VS Code 扩展的语法。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ddochi-nyang.bot-world": {
+      "hash": "600342b192fc1ef3",
+      "descZh": "虚拟办公室、Boss Raid、Git History Theater 和 Orca 机器人和实时子工作人员的 Pocket Pet 可视化工具（默认只读，选择快速发送）",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ddoobyddooby.retro-98-theme": {
+      "hash": "d81dda5cc6cdc611",
+      "descZh": "Orca 的复古 90 年代桌面外观：银色面板、海军蓝亮点、青色夜间变体、经典蓝色编辑器变体、黑色复古终端和像素艺术文件图标。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "decadance-dance.plane": {
+      "hash": "e4da47530e78e4da",
+      "descZh": "您在 Orca 侧栏中打开的 Plane 工作项目：查看分配给您的内容、读取项目并在新工作区中启动编码代理。 Plane 云或自托管 (API v2)。与飞机无关。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dennib.finline": {
+      "hash": "a523163307e10e2a",
+      "descZh": "活动工作树的 Git 图表：彩色通道中的分支、标签和遥控器、提交详细信息以及右键单击的 git 操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "desk36hq.quotamax": {
+      "hash": "b60a28afdba34f1a",
+      "descZh": "实时配额节奏、Apply 的模型 + 思维建议以及 AI 编码订阅中的 API 等效成本估算。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "devdog-lab.antigravity-usage": {
+      "hash": "cadd0ef3a432aed8",
+      "descZh": "显示 Orca 中 Antigravity CLI 配额使用情况的非官方 macOS 插件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "devmrko.choice-pilot": {
+      "hash": "6d38c01f5d6c5671",
+      "descZh": "为每个座席会话设置规则，并自动响应终端上的号码选择。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "devopsfortunato.auto-compact": {
+      "hash": "733f0a38ae1e7f6c",
+      "descZh": "通过结构化锚焦点提示、阶段感知和过时缓存计时、自适应前缀相对阈值、模型定价悬崖保护、可选的 Claude Read 护栏和本机启动配置，智能压缩空闲 CLI 代理终端会话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "diegohonorio.painel-trabalho": {
+      "hash": "0ae1acf3a8b1b508",
+      "descZh": "查看您每天、每周和每月的工作内容（Claude Code 和 Codex 时间、代币、估计成本、提交、番茄工作、待办事项）、每个文件夹中打开的聊天以及轻系统视图：CPU、GPU、内存、热门程序、开放端口、网络和电池。一切都保留在您的机器上。英语、葡萄牙语",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dimsedra.borderless-mono": {
+      "hash": "f13901578484a7ec",
+      "descZh": "Orca 的无边框单色深色和浅色应用程序和终端主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dimti.taskfile-runner": {
+      "hash": "8aa2958282f16a2f",
+      "descZh": "包含来自焦点工作区的 Taskfile.yml 的任务列表的面板：单击任务会在工作区的终端选项卡中启动任务、状态、停止和重新启动 - 在面板中并以 Taskfile Runner 的形式。",
+      "srcLang": "ru",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dinhkarate.incognito-projects": {
+      "hash": "525c6263c92440f9",
+      "descZh": "将 Orca 的私人项目隐藏在密码后面，并在需要时将它们带回来。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "divlook.sidenote": {
+      "hash": "6e831f6854e84f98",
+      "descZh": "侧边栏面板可自动保存每个项目和工作树的 Markdown 注释",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "diwakersurya.dwkr-bot": {
+      "hash": "9b55853c132562e9",
+      "descZh": "Orca 机器人将您的邮件、Jira 票证和 Slack 提及内容转换为卡片。该面板在一个屏幕上显示它们：接受、暂停或清除每一项，然后机器人会执行您接受的操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dixitram.ticket-board": {
+      "hash": "2849fcd6797ae2b1",
+      "descZh": "Orca 中的看板票务板。将工单移至进行中，其代理在新的工作树中启动；客服人员会报告工单（评论、清单、问题），并在完成后将其移至“审核”。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dohaidang.living-ascii-themes": {
+      "hash": "08c8b0410a25b3a2",
+      "descZh": "23 种动画 ASCII 壁纸（18 种深色，5 种浅色），带有匹配的侧边栏变体、终端调色板和文件图标。 Orca 1.4.254+ 上的视频，旧版本上的静止图像。要查看壁纸，请将“背景不透明度”设置为低于 1，并关闭“减少视觉效果”",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dohaidang.vietnamese": {
+      "hash": "5a4e328f419885a1",
+      "descZh": "使用越南语 Orca：AI 聊天、设置、Git、SSH 和工作工具。社区语言包，不运行代码，不需要权限。",
+      "srcLang": "vi",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dohaidang.wallpaper-studio": {
+      "hash": "43b6e2cbd186aee6",
+      "descZh": "使用您自己的图片和视频作为逆戟鲸壁纸：裁剪、修剪和调整它们，Studio 会保持“我的壁纸”主题与它们保持同步。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dom8509.pi-workflow-status": {
+      "hash": "88a8d66919586d6c",
+      "descZh": "监控 Orca 中由 pi-agent-suite 支持的 Pi 工作流程：带有工作流程芯片的代理活动列表，以及包含已完成、当前和待处理阶段的所选代理管道。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dong4j.makefile": {
+      "hash": "f6bd7f43daddcaa4",
+      "descZh": "浏览本机 Orca 项目中的 Makefile，在专用 Orca 终端运行目标。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "donghyun-git.petting-friends": {
+      "hash": "d2f62e26be6e0945",
+      "descZh": "用鼠标抚摸可爱的朋友来宠爱他们。选择四种语言之一，英语或韩语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dos2locos.openspec-pulse": {
+      "hash": "6446abee3aea8805",
+      "descZh": "在 Orca 的侧边栏和板上跟踪 OpenSpec 更改、任务、规格和共享商店。查看英语、西班牙语或简体中文的代理命令和本地 Claude/Codex 用法。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dr-xjx.session-progress": {
+      "hash": "7ee9442c712cca69",
+      "descZh": "显示聚焦工作区的代理现在正在做什么、运行了多长时间以及它自己的待办事项计划（作为任务树），从它已写入的会话文件中读取。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "drecchia.telegram-bridge": {
+      "hash": "3cdd9d09cbb50381",
+      "descZh": "在任何设备上通过 Telegram 与您的 Orca 机器人聊天：每个 Orca 机器人一个 Telegram 机器人、访问列表和角色、组、语音消息、双向文件和审计跟踪。没有服务器或网络钩子。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "duck1eee.void-glow": {
+      "hash": "d3f2ffd170e6cf6b",
+      "descZh": "近乎黑色的深空主题，配有逼真的星空和漂浮的宇宙尘埃壁纸，以及纯 OLED 黑色变体。要查看壁纸，请将“背景不透明度”设置为低于 1，并关闭“减少视觉效果”。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "duegin.ensemble": {
+      "hash": "7371e08911612ccf",
+      "descZh": "与代理团队一起运行请求：负责接收的领导、共享任务板、计划批准、消息和文件索赔（团队模式），或将工作分配给独立的成员（委派模式）。每个角色都在其自己的代理 CLI 和模型上运行。实时数据流仪表板、可视化团队编辑器、预设、",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dungnt95.flexoki-theme": {
+      "hash": "2e41d12bb102b65f",
+      "descZh": "Flexoki 的非官方端口，Steph Ango 的散文和代码的墨色配色方案 (stephango.com/flexoki)：浅色和深色应用程序主题、匹配语法和终端颜色以及 Flexoki Icons 文件图标（基于 Symbols 和 Pierre Trees 图标）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dungnt95.mermaid-studio": {
+      "hash": "12bb713b6734e400",
+      "descZh": "美人鱼图的所见即所得可视化编辑器：直接在画布上编辑流程图、序列、状态和思维导图，代码和画布保持同步。形状、颜色、手动布局、主题、Markdown 栅栏和 SVG/PNG 导出。非官方;与美人鱼项目无关。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "durumari-cloud.durumari-context": {
+      "hash": "8dd108809b0a2a90",
+      "descZh": "从侧边栏浏览和搜索您的 Durumari 上下文：云、空间和文档。在浏览器中使用您的 Durumari 帐户登录。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dustywusty.yak": {
+      "hash": "8160c495b7945ae2",
+      "descZh": "从工作区侧边栏阅读 Yak 板上的任务并关注对话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "dwenking.commit-file-tree": {
+      "hash": "d8a5c2c17b6f21ab",
+      "descZh": "像 PR 一样审查 AI 生成的提交：未推送的工作作为文件树（按提交、组合或按依赖项）、行注释、已审核的复选标记、风险标记以及一键导出代理的反馈。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ebrgr.backlog-md": {
+      "hash": "dcc8454e5b18da8a",
+      "descZh": "从 Orca 浏览并启动 Backlog.md 任务：按重点工作区、搜索和状态栏计数器的状态分组的任务。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eddiejaoude.oss-health": {
+      "hash": "8f42616dac1d582a",
+      "descZh": "审核您的存储库的开源运行状况并获得可以交给编码代理的优先修复程序。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ehart004.monokai-theme": {
+      "hash": "c540eeedcacc746d",
+      "descZh": "Orca 应用程序、编辑器和终端的 Monokai：经典调色板，加上与 VS Code 内置 Monokai 匹配的变体。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ehesh.read-aloud": {
+      "hash": "5e4df331fde75d05",
+      "descZh": "大声朗读您正在处理的 Markdown、Quarto 或文本文件，支持播放、暂停和章节跳转。 Kokoro 默认使用英语和西班牙语，任何本地引擎均可通过命令进行语音。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eliasjnior.script-runner": {
+      "hash": "0c036abd50a56230",
+      "descZh": "从右侧边栏运行工作树的 orca.yaml 脚本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eliasjnior.worktree-notes": {
+      "hash": "6f82edc6e02bd077",
+      "descZh": "每个工作树的概念风格 Markdown 注释位于右侧边栏中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eliomelo.potiwave-theme": {
+      "hash": "84f270da256719d8",
+      "descZh": "Orca 的霓虹灯合成波主题：近乎黑色的深色主题和柔和的淡紫色浅色主题，具有匹配的语法和终端颜色。受到 SynthWave '84 的启发。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ellebam.context-meter": {
+      "hash": "38e47dbb96f08ed0",
+      "descZh": "每个编码代理的上下文有多完整：Orca 侧栏中的每个实时 Claude Code 和 Codex 代理，在这台机器和您配对的 Orcas 上，首先最完整，并进行压缩。无需设置。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "elonzh.fafa": {
+      "hash": "631481b12b1ca40c",
+      "descZh": "本地优先的微信公众号草稿Markdown发布工具箱：直接从Orca预览、检查、导出和推送草稿。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "emamalet.git-log": {
+      "hash": "df3c1990e3411658",
+      "descZh": "Git 日志：提交图、分支、过滤器、详细信息和文件差异，通过右键单击菜单进行多选压缩、修复、删除、重写、交互式变基、樱桃选择、恢复和重置。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "enostech-inc.worklog": {
+      "hash": "c9506b4899ca8397",
+      "descZh": "可视化 Orca 内的人类和 AI 代理活动时间线、活动时间、实时工具跟踪以及每日/每周 Markdown 报告。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eppen.luban-chat": {
+      "hash": "10e4794d86235e4b",
+      "descZh": "通过 ACP 在侧边栏面板中运行 Luban 编码代理 — 无需终端，无需借用代理槽。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erlhon9.pod": {
+      "hash": "99b52c127ca801e4",
+      "descZh": "在一张地图上查看并引导每个 Orca 工作区和代理会话",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ernlel.d-syntax": {
+      "hash": "54af43ded02cbdae",
+      "descZh": "D 编程语言的语法突出显示：.d 和 .di 文件，包含属性、模板语法、字符串插值和嵌套注释。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.agent-claude-managed": {
+      "hash": "f5689c82ab8146b7",
+      "descZh": "浏览您的 Claude Managed Agents 并从 Orca 驱动他们的会话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.agent-network": {
+      "hash": "4de23bad34a348ed",
+      "descZh": "让 Orca 工作区中的编码代理相互发送消息：为每个线束安装队友指令并显示每个工作区的代理及其最新消息。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.agent-profiles": {
+      "hash": "324993666813ea2d",
+      "descZh": "启动 Orca 的代理并保存配置文件：模型、工作量、额外参数，对于 Claude 来说，还有 Ollama 或 OpenRouter 等提供商。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.agent-progress-sp": {
+      "hash": "dcaa8ea90f94149d",
+      "descZh": "需要超能力。显示每个 Superpowers 计划的立场，从其规范、计划和分类账中读取：当前项目的任务和代理、主要结账和工作树、其他正在进行的工作以及状态栏中的阶段。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.agent-skills": {
+      "hash": "95debaacf0143fde",
+      "descZh": "管理 Orca 运行的每个代理的开放项目的技能：搜索 Skills.sh、从存储库或本地文件夹添加、删除、查看哪个代理读取哪个技能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "erom.human-scratchpad": {
+      "hash": "f0ad15b75b3cf0d8",
+      "descZh": "用于编辑一个全局 Markdown 暂存器文件的侧边栏面板。它作为受信任的工作程序运行，因为它在任何工作区之外读取和写入用户选择的单个 Markdown 文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "eskono.docker-logs": {
+      "hash": "735e613804186a47",
+      "descZh": "Orca 内的 Docker Compose：发现根和嵌套配置，检测正在运行的堆栈，解析 .env 配置文件，并使用 Ask 代理检查容器、实时日志、统计信息和错误。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "estalions.claude-code-session-status": {
+      "hash": "3403bccc8034134b",
+      "descZh": "Claude Code 的 Orca 状态栏：状态栏和侧边栏面板中的文件夹、git 状态、模型、工作量、上下文、编辑以及每个对话的下一个/循环触发器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "esykai.catppuccin-exact": {
+      "hash": "29c0839149ec6763",
+      "descZh": "Catppuccin for Orca：#1e1e2e 画布，#181825 面板和作曲家，没有 Orca 的额外表面色调。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "etherll.usage-insights": {
+      "hash": "fc9df89c504a4f82",
+      "descZh": "您的 Claude Code、Codex 和 OpenCode 代币使用情况图表，以及按天、项目、模型和机器估计的 API 成本，以及支出情况的明细（详细到文件或命令），以及您的代理可以用来解释昂贵模式的提示。读取本地成绩单和任何 SSH 托管的内容",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "evanbiz08.feishu-agent-bridge": {
+      "hash": "c1e09346b82ab526",
+      "descZh": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "eveetc.flutter-dart": {
+      "hash": "ee7567e0d02c9e7e",
+      "descZh": "Orca 中的 Dart 语法、Flutter 运行配置、热重载、小部件检查器、构建、项目检查和 Android 模拟器管理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "everlightlabs.multica": {
+      "hash": "1aefd02cd6a29bb3",
+      "descZh": "浏览、过滤和更新 Multica 工作项，并直接从工单启动 Orca 工作树和代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "evgarct.doop-canvas": {
+      "hash": "8b52308710b7f71c",
+      "descZh": "适用于每个 Orca 项目（Doop 云或自托管）的 AI 原生 HTML/CSS 设计画布。以右分割方式实时打开并自动连接 Codex、Claude Code 和 Antigravity。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fabiopbarbieri.azure-boards": {
+      "hash": "7d703224752f4f84",
+      "descZh": "Orca 中的 Azure Boards 工作项（Azure DevOps 服务）：分配给您和您团队的董事会的内容。搜索、在状态和列之间移动项目，并使用编码代理开始处理项目。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "facundomalgieri.oceanic-custom": {
+      "hash": "017b722ca2057bce",
+      "descZh": "海洋风格的深色主题，带有青色色调。与 Oceanic Custom VS Code / Cursor 和 Warp 主题相同的调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.assets-library": {
+      "hash": "f46578d6c51de183",
+      "descZh": "自动发现当前 Orca 工作树及其关联聊天文件夹中代理生成的图像、视频、SVG、Markdown 和 HTML。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.graphiql": {
+      "hash": "f4dfa58b538e145b",
+      "descZh": "Orca 的 GraphiQL 集成，具有保存的会话、命名环境、模式探索和安全身份验证。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.json-visualizer": {
+      "hash": "6cb57083bb0f9e58",
+      "descZh": "探索 JSON、JSONC 和 YAML 作为 Orca 中可编辑源旁边的交互式图表。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.monospace-icons": {
+      "hash": "403eec70ffa0956b",
+      "descZh": "Orca 的等宽文件图标，涵盖编程语言、文档、图像、数据文件和配置文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.monospace-themes": {
+      "hash": "f155709b2c5a30d2",
+      "descZh": "Orca 的等宽浅色和深色主题，具有应用程序颜色、编辑器语法突出显示和匹配的终端调色板。移植自 Keksi 的 VS Code 主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.n8n": {
+      "hash": "112cbb21c0e7e9bd",
+      "descZh": "在 Orca 中打开本地或 Cloud n8n 实例。在侧边栏中浏览工作流程、只读预览、最近运行和见解。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.news-feeds": {
+      "hash": "2f66bec6f0ef3aea",
+      "descZh": "一个安静的地方，提供 RSS、黑客新闻和公共 Reddit 提要。保存吸引您眼球的内容并从上次停下的地方继续。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "faisalmuhammad.sidequest": {
+      "hash": "7fa4cabe4dace5bb",
+      "descZh": "当您的特工工作时，通过快速游戏来刷新您的思维。一个紧凑的侧边栏，可保存进度并为更多游戏提供空间。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fang2hou.gruvbox-material-mix-theme": {
+      "hash": "9fdf9451761351a1",
+      "descZh": "Gruvbox Material 深色和浅色主题，具有混合前景调色板和中等背景对比度，具有统一的面板背景以及匹配的语法和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fang2hou.gruvbox-material-theme": {
+      "hash": "5bd39f5cdebced99",
+      "descZh": "所有九种 Gruvbox 材质变体（硬质、中质和软质背景以及材质、混合和原始前景调色板）均采用深色和浅色，并具有对比度检查的 UI、语法和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "favasconcelos.pod": {
+      "hash": "02aa5f3b1e542467",
+      "descZh": "每个正在运行的代理的右侧栏仪表板：查看需要您的内容、正在运行的内容以及已完成的操作，然后一键跳转到该位置。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "feifeifeimoon.neo-brutalism": {
+      "hash": "5c58c9cade6f2fa9",
+      "descZh": "Orca 的高对比度新野蛮主义和流行艺术色彩主题：清晰的墨水边框、温暖的纸张和深色墨水画布、信号黄色框架变体以及五种充满活力的信号口音（黄色、薄荷色、天空色、珊瑚色、薰衣草色）以及匹配的语法和终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "felipemayerdev.omarchy-sync": {
+      "hash": "59a3ba7beed7193a",
+      "descZh": "在 Orca 的界面、编辑器和终端中遵循当前的 Omarchy 调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "felipemayerdev.walkthrough": {
+      "hash": "b7cf577c26c970b2",
+      "descZh": "按照有意义的顺序阅读更改：按目的分组和排序的步骤，每个步骤都在其代码旁边进行了解释，没有步骤涵盖的内容。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "felix-lj-ct.agent-inbox": {
+      "hash": "1ec9ee647d60e99d",
+      "descZh": "您的代理和脚本在一个侧边栏面板中等待您什么：他们在板上停放的工作区以及原因以及他们发送的消息。他们会在您的工作流程中需要您的时候调用一个 CLI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fernando24164.clippy-companion": {
+      "hash": "3e990f8a2214d410",
+      "descZh": "有用的回形针伴侣停靠在侧边栏的右下角，具有经典的弹跳和闪烁动画，以及源源不断的理由 Windows 和 Azure 是一切的最佳解决方案。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fernando24164.vault-secrets": {
+      "hash": "e3a0bacdbcc9f6a1",
+      "descZh": "秘密管理：加密的保险库、24 小时私人移交给代理以及选择加入环境注入代理启动。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fireworkofsummer.smart-chat-namer": {
+      "hash": "2fe70d78e05afe6d",
+      "descZh": "用于 Orca 本机聊天和终端代理的人工智能对话命名。支持 OpenAI、DeepSeek、OpenRouter、Gemini、Anthropic、Ollama 和本地代理 CLI，具有自动 Windows/macOS 代理检测和 Z​​H/EN UI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fladioarmandika.project-prs": {
+      "hash": "b15466d1fb1811dc",
+      "descZh": "Orca 项目内 GitHub 存储库的每个开放拉取请求，按存储库中的任务分组：使用差异进行审查，按顺序合并（后端优先）或在绿色时，检查每个存储库中的任务，打开并合并版本，并从状态栏跟踪所有内容。使用 gh CLI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "flpcovre.blade-syntax": {
+      "hash": "6865a268efc1a600",
+      "descZh": "Laravel Blade 高亮显示 (.blade.php)，支持 PHP、HTML、CSS、JavaScript 和 SQL。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "flpcovre.horizon-theme": {
+      "hash": "66f59c34ef49311a",
+      "descZh": "Orca 的美丽温暖双主题（黑暗和明亮），忠实地从 VS Code 的 Horizo​​n 主题移植而来。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "flux-ai-agent.fluxcut": {
+      "hash": "0b32a35aa7818a5b",
+      "descZh": "在专用 Orca 终端中设置 Fluxcut 的 MCP 服务器和 Claude Code 或 Codex 制作技能。您的代理负责推动视频步骤；您批准并发布。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "flybywind2.gencode-usage": {
+      "hash": "886c120e20db5598",
+      "descZh": "在 Orca 状态栏和侧边栏面板中本地或通过 SSH 显示 GenCode (Genspark) 令牌/成本使用情况和信用池层（绿色/黄色/红色/耗尽）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "fmcardoso.pomodoro": {
+      "hash": "f9374b759c08fbe0",
+      "descZh": "一个计算番茄时间的宠物番茄：状态栏计时器、动画面板、每次焦点后的休息以及每次焦点结束时的通知。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "francisvega.claude-cache-panel": {
+      "hash": "01be06b859e26d25",
+      "descZh": "在面板和状态栏中显示实时 Claude Code 会话以及每个会话的提示缓存剩余时间。需要来自同一存储库的克劳德代码的缓存倒计时模组。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "frankgraave.sentry": {
+      "hash": "1c642f625c833b8a",
+      "descZh": "非官方插件，不隶属于 Sentry，也不受 Sentry 认可。将 Sentry 问题引入 Orca：在面板中对它们进行分类，在工作树中修复它们，并在合并分支时解决它们。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "funnysomething.idleorca": {
+      "hash": "94eead6ccfc042ac",
+      "descZh": "潜水寻找贝壳并在逆戟鲸标签中种植潮汐池。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gabrielalmir.clickup": {
+      "hash": "67bba4be93a4f0ed",
+      "descZh": "Orca 侧栏中的 ClickUp 任务、工作树和代理会话。",
+      "srcLang": "pt",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gabrielvidal1.ask-form": {
+      "hash": "a69c90e33a727a25",
+      "descZh": "查看您的客服人员使用询问表单打开的表单：表单面板，其中包含等待您的内容、状态栏计数、每个新表单的通知、询问的客服人员以及用于在手机上回答的二维码。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gaket.quota-dashboard": {
+      "hash": "e44641498da67f50",
+      "descZh": "读取本地配额、导入快照或刷新显式配置的私有 SSH 配额源。工作线程使用您的操作系统访问权限运行。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gaoshang212.csharp": {
+      "hash": "2794735513997839",
+      "descZh": "C# 文件的语法突出显示、注释切换和括号配对。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gaspardmoindrot.worktree-load": {
+      "hash": "3d0da51b7c901734",
+      "descZh": "每个工作树对 Mac 的消耗：其代理、MCP 服务器、开发服务器和 Docker 容器的内存和 CPU，位于 Orca 的右侧边栏中，每个工作树都有一个“停止”按钮。本地，无网络。 macOS。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gdulamat.ork-db": {
+      "hash": "9dabc0a993f763b6",
+      "descZh": "从 Orca 浏览、搜索和编辑数据库：自动检测到 DDEV 和 Docker Compose 项目，任何其他本地或远程项目（SSH，只读）作为连接配置文件。 PostgreSQL、MySQL、MariaDB。表格在自己的选项卡中打开。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gek0v.signature-themes": {
+      "hash": "221dc7a8421a18d1",
+      "descZh": "精心策划的双模式主题（Material 3、Dala、Discord、Dope Security、Raycast、zkPass、Miranda）以及与 Orca 匹配的 ANSI 终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gentilfp.post-it": {
+      "hash": "3e1cabe95198d6b0",
+      "descZh": "Orca 的彩色、本地优先便签。立即捕捉。稍后委派。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gentilfp.snakai": {
+      "hash": "66504b0d86076d02",
+      "descZh": "Orca 面板的像素艺术蛇。在海洋中游泳，捕捉编码特工并躲避虫子。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "geromendez135.pr-review": {
+      "hash": "66d7f8da529203bd",
+      "descZh": "在文件树中查看分支的 PR 更改：将文件和单个更改标记为已查看、查看整个文件、使用 Cmd+F 进行搜索，并将行注释发送给您的代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ghoulghoulgo.muse-chat": {
+      "hash": "860a0aba5cf9cb71",
+      "descZh": "从 Orca 的侧边栏与您的私人代理 Muse 聊天 — 具有实时状态（已连接 + Muse 正在做什么）以及与主聊天的双向同步。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ghoulghoulgo.openclaw-chat": {
+      "hash": "2f96430897ecb6dd",
+      "descZh": "从 Orca 侧边栏与您当地的 OpenClaw 代理聊天。该面板使用自己的专用会话（可在“会话”选项卡中切换），带有实时模型/使用标头、控制 UI 风格的编辑器（附件、会话权限选择器、模型选择器、工作量滑块）、当前范围内的执行批准卡",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ghxxaqtv.agy-dart-monitor": {
+      "hash": "5b63212f482f0490",
+      "descZh": "用于反重力 agy-dart 的非官方 Orca 侧边栏和状态栏监视器（由 zou172866）：实时上下文窗口、KV 缓存、估计令牌成本、会话性能（TTFT 和 tok/s）、反重力配额、令牌节省、安全警报和 FTS5 搜索。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gino8080.git-overview": {
+      "hash": "db2534a4a142c884",
+      "descZh": "对于独立 git 存储库的文件夹，每个文件夹都有自己的 .git 并且没有共享父级。查看哪些有待处理的更改、位于遥控器后面或位于不同的分支上，然后一键获取所有更改。 Orca 的本机源代码管理涵盖附加的工作树；这涵盖了普通的子存储库。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "glaicer.sidebar-player": {
+      "hash": "7e7a6be2745d4c17",
+      "descZh": "在代理工作时观看 Orca 侧边栏中的视频：您自己文件夹中的文件，或 YouTube 视频和播放列表。当客服人员结束或需要您时，播放会暂停。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gokul-kulkarni.narada": {
+      "hash": "06fbda597e193519",
+      "descZh": "从 Orca 侧边栏发送保存的 Narada 和 Postman 收集请求：选择请求和环境，编辑其参数、标头和正文，读取响应，或从 cURL 保存新请求。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gokul-kulkarni.objectlens": {
+      "hash": "7aa6c1886cbe7aad",
+      "descZh": "在源旁边以可搜索的树或图形式探索 JSON、YAML 和 Python repr() 文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gongxliang.claude-paper": {
+      "hash": "5aceea91e08d05d7",
+      "descZh": "Orca Chat 和代理终端受 Claude 启发的浅色和深色，具有 455 个不同的文件图标、平静的蜂蜜牛皮纸文件夹和可选的 IBM Plex Mono。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gook-lab.agent-scheduler": {
+      "hash": "82e71cb3d89811b6",
+      "descZh": "在设定时间（每天、工作日、选定的日期或日期或每 N 分钟）向 Orca 中的 Claude Code、Codex 或 Gemini CLI 终端发送提示。它会等到终端空闲，可以先询问命令是否发送，填写上次运行的结果，通过Orca CLI发送，并reco",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gops132.gray": {
+      "hash": "a8cdd67d474813bf",
+      "descZh": "在当前 Orca 工作区中启动 Gray CLI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gthjnk.clickup-tasks": {
+      "hash": "82e61a59c9dfac93",
+      "descZh": "Orca 侧栏中的 ClickUp：查看分配给您的任务，浏览空间、文件夹和列表，以及编辑状态、优先级、截止日期、受让人、清单、子任务和评论，而无需离开 Orca。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "guilatrova.bot-kanban-board": {
+      "hash": "e596885dfafe7f59",
+      "descZh": "在一个板上查看每个 Orca 机器人的打开项目和拉取请求，回答您的需求，然后一键合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "guilhermehs2.bot-spend-tracker": {
+      "hash": "17d13582d4211c4e",
+      "descZh": "Orca 机器人和聊天每周或每月的成本、时间和结果：每天、每个机器人、聊天和项目的支出、钱的去向以及按任何货币排名的储蓄想法。克劳德代码的确切成本；对其他代理的基于令牌的估计。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "guraur.jira-day-report": {
+      "hash": "6b8352fefbee3da8",
+      "descZh": "跟踪您在 Orca 工作树（git 提交、重点工作区、代理活动）中处理的票证，并在已记录内容旁边的周日历中显示它们，然后将它们作为 Jira 和 Tempo 的工作日志发布。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gusainhimanshu.control-room": {
+      "hash": "5cf0cea973e7d3f9",
+      "descZh": "控制室：谁将工作交给谁，什么在等待您（确认后决策门应答），每个产品的代理，每个产品的拉取请求和 CI，您列出的站点的 ping 以及全页密钥仪表板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gyach.deepseek-balance": {
+      "hash": "e6caf6a1bdc02322",
+      "descZh": "Orca 状态栏中的 DeepSeek API 余额：充值并授予分割、低余额警告以及带有刷新按钮的面板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gzimbron.svelte-syntax": {
+      "hash": "f5af037607360630",
+      "descZh": "Svelte 组件 (.svelte) 的独立语法突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "gzimbron.vuejs-lang": {
+      "hash": "d9a4c9890b35060d",
+      "descZh": "Vue 单文件组件 (.vue) 的独立语法突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "h00ns.test-runner": {
+      "hash": "8c6e70906e0ee3e7",
+      "descZh": "从侧边栏运行工作区的测试，在代理完成后重新运行相关测试，并将失败发送回代理。 Vitest、Jest、Playwright、Cypress、Gradle、Maven 和 pytest 都可以单独找到，包括 monorepos；如果您的设置不是，自述文件会提示您的代理",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hackoak.gitscope": {
+      "hash": "42022414e06ba595",
+      "descZh": "Orca 侧边栏中的 VS Code 风格的源代码控制、GitLens 风格的历史记录和 GitHub 拉取请求：暂存单行和块、浏览提交图、管理存储和工作树，以及创建或审查拉取请求。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hadisd.markdown-colorize": {
+      "hash": "009cd11f664fd387",
+      "descZh": "Markdown 和 MDX 文件的彩色、可编辑视图：彩色标题、代码、数学、图表、图像、徽章和大纲。单击一个块即可对其进行编辑。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hadisd.quiet-pastel": {
+      "hash": "df4a390598f610ae",
+      "descZh": "两个深色、淡蓝紫色主题，带有柔和的色调和匹配的终端主题：Quiet Pastel Moonlit（较亮）和 Quiet Pastel Hush（较暗）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hajubal.json-editor": {
+      "hash": "bf0cdcb6214b994a",
+      "descZh": "查看和编辑打印精美的 .json 和 .jsonl 文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hanyscz.deepseek-credit": {
+      "hash": "72e333efda255adc",
+      "descZh": "已弃用：Orca 1.4.290+ 显示 DeepSeek 信用本身（设置 → 帐户 → DeepSeek API）。没有进一步的更新。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "harsh97.agent-awake-display-off": {
+      "hash": "ff7d6e707b741106",
+      "descZh": "保持机器唤醒，同时让显示器关闭：它包含登录的睡眠抑制器，而不是显示阻止器。仅限 Linux — 它使用 systemd-inhibit，因此 macOS 和 Windows 显示 Awake: n/a。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "harsh97.command-code-usage": {
+      "hash": "b8454a8c6f13e571",
+      "descZh": "显示 Orca 中的命令代码订阅使用情况：一个具有最严格限制的状态栏项目，以及一个并排显示 5 小时窗口、每周窗口和每月信用余额的面板。读取已存储的密钥“命令代码登录”，因此无需配置任何内容。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "harsh97.muse-usage": {
+      "hash": "fe21220a4319d19f",
+      "descZh": "在 Orca 的状态栏中显示您的 Muse 订阅使用情况（窗口和每周） — 使用百分比和重置时间。它读取必须安装并登录的本地 muse CLI，并且不发出任何网络请求。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hasanalituran.toggle-light-dark-theme": {
+      "hash": "c88585ff90d9ffcf",
+      "descZh": "从状态栏在浅色和深色主题之间切换 Orca。在主题选择器面板中为每种模式选择任何已安装的主题；状态栏按钮立即切换。未配置主题时默认为 Orca 的中性调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hds-vdomingos.github-explorer": {
+      "hash": "2803f149fe69d1b6",
+      "descZh": "运行 GitHub Actions，审查和合并拉取请求，并从 Orca 侧边栏管理您重点工作树的问题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "heartinsert.topology-dispatch": {
+      "hash": "b4014445355c422a",
+      "descZh": "从本地快照中可视化任务卡依赖性、调度队列和执行槽。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "heath0xff.stillwater": {
+      "hash": "44b15e7596bc6ed3",
+      "descZh": "Orca 界面、代码编辑器和终端的安静、深色主题。由 Nord 和 Dracula 混合而成。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "heibaige123.vscode-icons": {
+      "hash": "33784d4f9d2073d0",
+      "descZh": "Orca 文件树的 VS Code 图标：300 个扩展名、131 个特殊文件名和 55 个文件夹名称，以及扩展文件夹变体，有深色和浅色两种风格。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "henryma96.telegram-bridge": {
+      "hash": "a1902e35cbe9c1be",
+      "descZh": "双向 Telegram 机器人桥，可将消息路由到 Orca 机器人并发回回复。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hexmyn.service-pack-sky": {
+      "hash": "b8a2c01c6332b8a9",
+      "descZh": "受 Windows 2000 启发的浅色主题，带有天蓝色选项卡、暖灰色面板、经典编辑器墨水和午夜蓝色控制台。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "heycqing.agy-usage-local": {
+      "hash": "d5dfe6e0891460cf",
+      "descZh": "Orca 状态栏中的本地轻量级 Antigravity CLI (agy) 配额监视器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "heyfey.vaporview": {
+      "hash": "a19992d2d1ac65a5",
+      "descZh": "VCD、FST 和 GHW 文件的波形查看器。 VS Code 扩展vaporview 的端口。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hijiri-sec.microsandbox-workspaces": {
+      "hash": "462591005771330f",
+      "descZh": "在自己的微沙箱 microVM 中运行每个 Orca 工作区：自己的内核、自己的 Docker 引擎、默认拒绝的网络。主机上不需要 Docker。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hilbana.hilbana": {
+      "hash": "463a6ce03660fb24",
+      "descZh": "Orca 内的 Hilbana 问题：列表、过滤器、搜索、详细信息、状态更改、注释、状态栏计数器以及在代理中运行 Hilbana 命令的按钮。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hlhr202.argocd": {
+      "hash": "3345278c5a59661b",
+      "descZh": "直接从 Orca 管理 Argo CD 应用程序、资源树、日志、监视和所有 13 个官方 Argo CD 服务。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hlhr202.carbon-indigo": {
+      "hash": "b5cc7e540b5e4267",
+      "descZh": "Carbon Indigo 深色和浅色应用程序、语法和终端主题的灵感来自 OpenChamber 的 OpenCode 调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hlhr202.kubernetes": {
+      "hash": "58dfc035353e18c3",
+      "descZh": "直接从 Orca 探索 Kubernetes 集群、工作负载、清单、日志、事件、容器终端、端口转发和 Helm 存储库/版本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hmdrams-dev.alias": {
+      "hash": "c67432862eba9107",
+      "descZh": "审核您在 Claude Code、Codex 和 Gemini 中的代理技能，清理您从未使用过的代理技能，并分享您使用过的代理技能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hoon25.pixel-office": {
+      "hash": "15b97bd58092f825",
+      "descZh": "侧边栏中的像素艺术办公室：每个 Orca 机器人都有一张办公桌，您一眼就能看出谁在工作、谁已经完成以及谁需要您。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "houdunwang.droid-usage": {
+      "hash": "3749a6e2bbb369f2",
+      "descZh": "在 Orca 状态栏查看 Droid 剩余额度和重置时间。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "hseunghwan.coordinator-board": {
+      "hash": "ddda16b4984c46bd",
+      "descZh": "按项目对座席会话进行分组，并从侧边栏面板或全角仪表板选项卡中回答等待您的座席会话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hsnils.github-notifications": {
+      "hash": "beb5ca9d6c30b5bf",
+      "descZh": "在 Orca 侧边栏面板中查看请求、提及和其他未读的 GitHub 通知。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hu-qi.grape-tasks": {
+      "hash": "528a6e4dc0a97b05",
+      "descZh": "Orca 侧边栏面板中的 Grape 问题：阅读需求，然后将其作为代理提示分派到焦点工作区。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hubo1989.codegraph-init": {
+      "hash": "c3d3b2b2e069a3f9",
+      "descZh": "在新创建的工作区中运行 codegraph init --yes（仅观察挂钩，分离）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "husrevkorpe.turkce": {
+      "hash": "18a74a8140e19b9e",
+      "descZh": "Orca 界面的土耳其语翻译。短标签还在括号中显示原始英文，因此菜单很容易与英文文档匹配。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "hygorfragas.sftp-bridge": {
+      "hash": "f9f17020934b691f",
+      "descZh": "适用于 Orca SSH 主机和远程 Orca 服务器的双窗格和选项卡式 SFTP 浏览器，具有远程到远程流、暂停/恢复优先级传输队列、差异/备份冲突防护、实时日志尾部和快速编辑器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "iamfaist.source-control": {
+      "hash": "e08faa000def629a",
+      "descZh": "从一个侧边栏管理工作区中的每个 Git 存储库。暂存文件、提交、切换分支以及拉或推。在可调整大小的图表中跟踪合并，按分支或标签进行过滤，并在提交时打开任何更改的文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ianwelerson.strukt": {
+      "hash": "a8c909853092ccf7",
+      "descZh": "对代理的工作进行排队。一旦内存和工作槽空闲，每个任务就会在其自己的工作区中按顺序启动。一个任务可以等到另一个任务准备好审查、完成或合并，然后在其分支上构建。回购协议的各个阶段将其从计划变为 PR 草案，每个阶段都必须通过检查。阿尔法：",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ianwelerson.strukt-dashboards": {
+      "hash": "3510b3fcac362e0c",
+      "descZh": "Orca 选项卡中的部署、错误和事件，位于导致这些错误的代码旁边。描述一个仪表板，AI 会根据 MCP 服务器和 HTTP API 的真实数据构建它。默认情况下只读，保存在您的存储库中。 Alpha：欢迎在 github.com/ianwelerson/strukt/issues 提供反馈。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ianwelerson.strukt-editor": {
+      "hash": "3feb6e8aa5685efe",
+      "descZh": "适用于您所在工作区的完整 VS Code，只需一个快捷方式即可。 ⌘⌥E 在 Orca 主题中的代理旁边的 Orca 选项卡中打开它，并带有来自 Open VSX 的扩展。 Alpha：欢迎在 github.com/ianwelerson/strukt/issues 提供反馈。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ias0nas.seaqull": {
+      "hash": "f469944f5a311c64",
+      "descZh": "Orca 的 SQL Server 客户端：浏览数据库、在工作簿选项卡中运行查询、复制和导出结果。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ibazylchuk.openspec-board": {
+      "hash": "a818d4b3ee9a615b",
+      "descZh": "用于 OpenSpec 规范驱动开发的看板：每个阶段的更改，包括任务进度、下一步、票证和 GitHub 拉取请求。应用和完成 将 /opsx:apply、完成检查或您自己的命令发送到更改自己的工作区的 Claude Code 或 Codex 代理，或者启动该工作区。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "icaceresc.b-side": {
+      "hash": "e8eb6b1fa5b4ebd5",
+      "descZh": "当您与代理一起构建时，可以聆听并管理您自己的 Orca 音乐收藏。在您的 PC 或 OneDrive 中，具有任何代理都可以驾驶的同步歌词、三种皮肤和 DJ；仅限 Windows，它通过 AIMP（免费）播放。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "icaceresc.pixtuoid-office": {
+      "hash": "55d9d65cc6998a73",
+      "descZh": "在 Windows 上打开一个浮动的像素艺术办公室，您的 Orca 代理、其工作人员和子代理将显示为同事：官方 Pixtuoid 办公室或《地下城与特工》，单击冒险家即可在 Orca 中打开其会话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "im-adarsh.herdr-style": {
+      "hash": "f19a1aaa4224c172",
+      "descZh": "来自 herdr 内置调色板的 17 个平面、单表面应用程序和终端主题，带有强调选项卡下划线和捆绑的 JetBrains Mono。不隶属于牧民。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "im-adarsh.im-material-icons": {
+      "hash": "73ffcca39e0c657f",
+      "descZh": "具有共享资源和独特的明/暗映射的材质文件图标。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "im-adarsh.jetbrains-icons": {
+      "hash": "474bce059973281d",
+      "descZh": "固定 Apache 许可的 JetBrains 新 UI 和经典文件图标，具有浅色/深色选择和清晰标识的原始后备。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "im-adarsh.jetbrains-themes": {
+      "hash": "913ed6c9fae20899",
+      "descZh": "39 个分层的、受 IDE 启发的应用程序和终端调色板，具有清晰的选择重点和便携式设置指南。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "iml885203.orbit-status": {
+      "hash": "4137c8e744273c22",
+      "descZh": "只读 Orbit 状态：正在运行的实例、每个实例的容器和服务、SQL 项目同步以及终端选项卡中的日志。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "incompletebiped.localdock": {
+      "hash": "6a95e5aca0897fe6",
+      "descZh": "通过 SSH 从 cPanel 服务器拉取 WordPress 站点，使用 DDEV 在本地运行它们，并像源代码管理一样同步更改。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "inody.solarized-dark-theme": {
+      "hash": "f091a0f0794530bb",
+      "descZh": "一个非官方的 Solarized Dark 应用程序和编辑器主题，具有匹配的终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "insforge.instabox": {
+      "hash": "f1d8b16556d8be44",
+      "descZh": "在其自己的 Instabox 云计算机上运行每个 Orca 工作区：随工作区创建、在休眠时暂停、随工作区删除。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "io-oi-ai.inplain": {
+      "hash": "0ab45369a976a22a",
+      "descZh": "使用 Orca 中的代理创建平台、文档和仪表板，然后从 Inplain 侧边栏打开并共享它们。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "iosrxwy.chatstamp": {
+      "hash": "07099c5c36d56358",
+      "descZh": "Orca 里各个代理的会话结束时，把标题收成 MMDD｜类型｜主题。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "irozuku.backdrop": {
+      "hash": "e28f05088e98889f",
+      "descZh": "将图像设置为 Orca 终端和代理聊天后面的背景（壁纸），并进行着色以匹配浅色或深色主题。从目录安装显示内置映像；要使用您自己的，请从文件夹加载背景。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ishubhoshaha.apple-reminders": {
+      "hash": "9c1a295ebfd46616",
+      "descZh": "Orca 侧边栏中的 Apple 提醒。 Claude Code 和 Codex 命令可在开发模式下通过 Orca CLI 使用；无需单独的 MCP 服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "isquyet.quota-forecast": {
+      "hash": "c3eb09f39ea8dc4e",
+      "descZh": "Codex、Claude 和 Antigravity 配额监控、容量恢复预测以及 Orca 的直接 CPA 管理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ivanha-dev.openproject": {
+      "hash": "a66246d98464b01f",
+      "descZh": "社区构建的 Orca 侧边栏和 Rust MCP 集成，适用于 OpenProject CE，具有受保护的票证写入功能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ivanmunozruiz.claude-autoswitch": {
+      "hash": "87c11c6aab878044",
+      "descZh": "当活动帐户接近其 5 小时或每周限制时，将 Orca 切换到您在 Orca 中添加的另一个 Claude 帐户。它从不读取或存储令牌：Orca 登录并切换。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ivanscm.bmad-tickets-viewer": {
+      "hash": "22e55c3c968a9542",
+      "descZh": "工作区 _bmad 输出中 BMAD 票证（倡议、史诗、故事）的只读查看器：侧边栏树、编辑器选项卡中的看板、规划工件、实时更新、依赖项阻止和 BMAD 技能启动。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ivo922.everforest-theme": {
+      "hash": "104df911094c7926",
+      "descZh": "舒适的绿色深色和浅色应用主题，具有硬、中、软对比度，与 Everforest 终端颜色相匹配。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ivo922.liquid-syntax": {
+      "hash": "e7c51c5c0b8008a2",
+      "descZh": "Shopify Liquid 突出显示 .liquid 文件，其中包含 HTML、CSS、JavaScript 和 {% schema %} JSON。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "j7-dev.gherkin-syntax": {
+      "hash": "722521377fa20ac0",
+      "descZh": "Gherkin (.feature) 文件的语法突出显示，带有英文和中文关键字。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jajaspider.usage-statusbar": {
+      "hash": "0a4aa76ea2f81ad3",
+      "descZh": "在 Orca 的底部状态栏、卡片仪表板面板和移动 Web 视图中显示剩余的 Codex、Claude 和 Antigravity (agy) 使用限制。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jake-101.ahakey": {
+      "hash": "b7a88db3ea79e805",
+      "descZh": "仅限 macOS。需要在同一台 Mac 上单独安装并运行 ahakey-daemon。将 Orca 特工状态镜像到 AhaKey X1 灯条上：工作时呈蓝色扫描，当特工需要您时呈红色闪烁，完成时呈青色警报。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jalarrea2.agent-trace": {
+      "hash": "ed6804046d0bda1f",
+      "descZh": "代理的实时动画运行视图：每个活动工作区都是代理和子代理的树，其中包含状态、模型、令牌、估计成本和持续时间、代理之间的消息序列图、跟踪时间线和事件日志。 Orca 运行的任何代理都会显示其状态和工具调用；本地C",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jamesjfoong.github-workbench": {
+      "hash": "b6a5c51d02599406",
+      "descZh": "从 Orca 侧边栏面板浏览 GitHub 问题关系、拉取请求、操作检查和发布状态。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jameslatajan.openspec": {
+      "hash": "a729f793846f50b0",
+      "descZh": "Orca 中的 OpenSpec：查看工作区的更改和规格（本地或共享商店中），打开看板，并启动代理来探索、建议、应用、验证和存档更改。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jameslatajan.svn": {
+      "hash": "fb8f9003d5632080",
+      "descZh": "Orca 中的 Subversion：查看工作副本的更改，然后从侧边栏面板进行更新、提交、还原、添加、解析和比较。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jargez.docker-vm": {
+      "hash": "70454fb9f8135427",
+      "descZh": "隔离的开发环境：每个 Orca 工作区都在计算机上自己的 Docker 容器中运行，因此工具链、依赖项和代理的工作不会在主机上留下任何痕迹。一个存储库的细粒度 git 令牌，没有特权容器，内部有无根 Podman。注意：主机端口保持重新状态",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jason-shen2.t3-ocean-light": {
+      "hash": "487bb48a6b01ebbc",
+      "descZh": "Orca 的 T3 Code Ocean 浅色和深色应用程序主题的非官方移植。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "javierorp.nan-credits": {
+      "hash": "f0a4555638db0a2a",
+      "descZh": "在 Orca 的状态栏中显示您的 NaN Cloud 积分使用情况，并带有一个用于显示计费周期、剩余积分和套餐积分、每个型号的使用情况以及 API 密钥的面板。该项目不隶属于 NaN。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "javiervinus.vinus-arcade": {
+      "hash": "69418c8e6328e83d",
+      "descZh": "在您的办公室里，等待代理人之间的像素艺术游戏：您的项目挂在墙上，您的代理人坐在办公桌前，在需要您时给您打电话，世界排名将授予本周的最佳运行。 Blip 是第一个游戏；更多的正在路上。您的项目和代理商永远不会离开",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jdflament.coordinator-board": {
+      "hash": "6eb6d0a406d34abe",
+      "descZh": "您在 Orca 的协调代理：一键设置，然后面板会显示您需要什么、按票工作和运行工人。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jeong-jae-hun.ping-inbox": {
+      "hash": "43fa625fa5599e76",
+      "descZh": "收集各个收藏家的报告和工作建议，然后召开针对具体项目的工作会议。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jerrazuw.gallery-panel-demo": {
+      "hash": "9b839f439eb7cdc7",
+      "descZh": "Orca 的背景图像：可旋转浏览图片的侧面板。此安装显示示例图像；该面板解释了如何显示您自己的照片的文件夹，该文件夹会随着您添加更多照片而更新。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jiang-xiaoxing.quiet-usage": {
+      "hash": "83c6bc8c89e1c0ef",
+      "descZh": "极简、Orca 原生使用、分段多账户配额和参考成本侧边栏。自动检测绑定的 Orca 帐户和 Pi，具有 70 天的热图和列对齐的配额块。英语和中文。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jiangwanyutao.claude-theme": {
+      "hash": "80444e66b26c9374",
+      "descZh": "Orca 的正宗 Claude Code 美学：温暖的木炭和象牙色画布、午夜和纯白色变体、标志性赤土色装饰、完整的聊天套件、终端主题和语义文件夹图标。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jiaonang.zh-cn": {
+      "hash": "44711f4397106894",
+      "descZh": "完整的简体中文界面语言包：补全 Orca 内置中文缺失的条目，并统一 agent、tab 等术语的译法。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "jig-harness.jig": {
+      "hash": "c6334eea7880ef91",
+      "descZh": "当代理停止输入或完成使用 Jig 的存储库时，唤醒 Jig 的调度程序，并显示蜱做了什么。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jimliu.open-artifact": {
+      "hash": "fb8072fc2d317c2d",
+      "descZh": "来自 Orca 终端中的代理的实时、可编辑、可评论的工件（幻灯片、设计、白板、文档、仪表板）：页面在 Orca 浏览器中打开，评论到达制作它们的代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jkaae93.session-issue-dashboard": {
+      "hash": "4f31667703101ec5",
+      "descZh": "独立的 Orca 侧边栏仪表板跟踪工作区和多代理会话以及链接的 Jira 票证、GitHub 问题/PR、Confluence 页面和文档。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jodac.git-controls": {
+      "hash": "3ab8700ab293a7cd",
+      "descZh": "Orca 的 IDE 风格 Git 控件：分支面板和 Git 菜单，用于在重点工作区中切换、创建、合并、变基、比较和删除分支，并具有智能签出和工作树感知签出功能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jolynestarchaser.svg-annotate": {
+      "hash": "77cef9be92a65bf2",
+      "descZh": "标记从 Figma 导出的 SVG（图钉、钢笔、突出显示、矩形、椭圆、箭头、文本），写下每个标记的含义，并为您的 AI 代理复制一条提示。无需 Figma MCP。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jonah-chan.gitee": {
+      "hash": "50f6b136eed01f72",
+      "descZh": "在 Orca 侧栏浏览当前 Gitee 仓库的 Issue 和 Pull Request，支持公开与私有仓库。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "jondmarien.discord-presence": {
+      "hash": "c85beef1aaaa4383",
+      "descZh": "在您的 Discord 个人资料上显示您的 Orca 工作区、分支和代理状态。每个字段都是可选的。不隶属于 Discord。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "joneszeng.orchestra": {
+      "hash": "212ad3a3dcd2e822",
+      "descZh": "查看和引导 Orca 编排在此计算机或已保存的服务器上运行：实时任务 DAG、工作人员和决策，每次写入在发送之前都会进行预览。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jonstuebe.todos": {
+      "hash": "843abf84fcf5a0ed",
+      "descZh": "您和您的代理之间共享的 TODO.md 任务列表：代理添加和核对任务，当您核对他们要求您做的任务时，您选择的代理会收到通知。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jookebawx.agent-sounds": {
+      "hash": "2a3a7973dd175fa4",
+      "descZh": "当客服人员收到提示、需要您、完成、失败、停止或启动以及创建或删除工作区时，播放您选择的声音。仅限 Windows。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jookebawx.bastion": {
+      "hash": "d50937d2b12c0e88",
+      "descZh": "opencode-bastion 的非官方端口：您工作区的主要代理及其子代理、它们的状态、当前活动和通道时间线。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "jozoko.agy-swarm": {
+      "hash": "ef842e7253f83740",
+      "descZh": "Google Antigravity (/swarm) 实时仪表板、共享/分支 git worktree 桥、预设、Codex 审查启动器和 Orca 的 MCP 服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "juancruzc97.parquet-viewer": {
+      "hash": "fa467adfb71fb0b6",
+      "descZh": "在 Orca 的编辑器中浏览 Apache Parquet 文件：包含数百万行的虚拟化网格，其中包含文件的架构、行组和键值元数据。只读。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "juanikitro.agent-supervisor": {
+      "hash": "3665ad7f3fa5324b",
+      "descZh": "监督每个 Orca 项目中的每个编码代理：每个项目一个板（需要关注、正在工作、已完成）、一个需求队列、项目图、工作树和代理以及代理到代理消息的提要。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "juanpe.mobile-launchpad": {
+      "hash": "130401b7a34859a2",
+      "descZh": "从 Orca 的状态栏在模拟器、模拟器或手机（有线或 Wi-Fi）上构建并运行活动工作树的 iOS 或 Android 应用程序。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "juanpe.pit-wall": {
+      "hash": "79e5755af8c1f280",
+      "descZh": "只读面板：谁在等你、谁在工作、每个工作树的状态以及需要你的 PR。每个代理状态都有自己的图标，并且只有需要您移动的内容。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "juansarnaude.orcaj": {
+      "hash": "1c39524a4081350d",
+      "descZh": "Java、Vue 和 JS/TS 的代码导航、Java 语义着色和同版本 Git 提交审查，以及 One Dark 和 IDEA 调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "k22pr.arctic-night-theme": {
+      "hash": "3f7bf981c5fc9225",
+      "descZh": "Orca 的简约深色主题，具有深木炭表面和冷蓝色调。包括编辑器语法突出显示和匹配的终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kaichenqu.multica-inbox": {
+      "hash": "a53ee72989d3d82e",
+      "descZh": "您的 Multica 收件箱呈树形，加上状态选项卡、搜索、过滤器、问题详细信息、评论和批量更改。用户界面采用英语和简体中文，遵循 Orca 的语言。不隶属于 Multica。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "karazum.fizz-syntax": {
+      "hash": "c87514a87be0a5f7",
+      "descZh": "来自 Buffalo 的 pop 的 Fizz 迁移文件 (.fizz) 的语法突出显示，并在 sql(...) 调用中嵌入 SQL。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "karazum.make-syntax": {
+      "hash": "7fcb3bea1f240d5a",
+      "descZh": "GNU Makefile（Makefile、GNUmakefile、*.mk、*.make、*.mak）的语法突出显示，以及配方中的 shell 突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kawamura0807.asana-tasks": {
+      "hash": "9dfb437504881af6",
+      "descZh": "在侧边栏中排列分配给您的 Asana 任务，从任务中创建一个工作区，然后让 Claude 开始使用。",
+      "srcLang": "ja",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kdb-wind.strange-life": {
+      "hash": "9da92229dcd76acf",
+      "descZh": "Lyubishchev pure-time ledger & local Orca Bot analytics with daily/weekly Markdown reviews and one-click Bot handoff. 《奇特的一生》纯时间统计与本机 Bot 复盘。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "keltuo.touchbar-claude": {
+      "hash": "b056a83a0f67b2ae",
+      "descZh": "从 Orca 的状态栏和 MacBook Touch Bar 跟踪 Orca 运行的每个代理：跳转到需要您的代理，回答其权限提示，发送斜线命令。 Touch Bar 吉祥物是一个单独的应用程序：github.com/keltuo/touchbar-claude，分支 orca-support（请参见第一个屏幕截图）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kennedytedesco.wake": {
+      "hash": "59a04bb0ce8505bb",
+      "descZh": "与 GitHub Desktop 类似的 Git 面板：准确提交您想要的行，向您的代理发送审阅注释，像拉取请求一样读取每个提交，并在不离开 Orca 的情况下切换、拉取和推送。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kianxm.luau-syntax": {
+      "hash": "0912bb8e824cdc54",
+      "descZh": ".luau 和 .lua 文件的 Luau 突出显示：类型注释、泛型、字符串插值、属性和 Roblox 标准库。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "klausbegnis.agent-center": {
+      "hash": "8daedffdf4535aa5",
+      "descZh": "每个项目都有一个小酒馆，你的代理人是表演他们工作的角色。只需观看它们，或打开闲置的自动战斗游戏：关卡和战利品、不断发展的定居点和城市、特质、成就、每日任务、动物寓言和头目地下城。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "klcd.agent-permissions": {
+      "hash": "6d037a98a95aa146",
+      "descZh": "检查规范的 .agents/permissions/*.yml CLI 命令规则（DENY > ASK > ALLOW），针对权限组测试命令，并将它们同步到兼容 AI 编码代理（Claude Code、Codex、Antigravity 等）的本机权限格式。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kloppers-labs.azure-devops": {
+      "hash": "5bba0013226b0833",
+      "descZh": "非官方。 Orca 中的 Azure DevOps：您可以在其中工作的面板、一键式代理、工作项、拉取请求、管道和 wiki。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kolebayev.narrow-markdown": {
+      "hash": "4a2bb897ca2cf96b",
+      "descZh": "在窄列而不是整个编辑器宽度中读取 Markdown 文件。要打开它，请在 Markdown 选项卡右上角的视图切换中选择“窄”。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kvdecvlt.russian-language": {
+      "hash": "172438bad6aca6d1",
+      "descZh": "Orca 界面的完全俄语本地化。",
+      "srcLang": "ru",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ky1ezer0.git-graph": {
+      "hash": "8cc29f6fd1023231",
+      "descZh": "可搜索、自动刷新的 Git 图表，具有已确认的 Git 操作和本地 Orca 工作区的一键远程获取。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "kyino-pan.agent-activity": {
+      "hash": "c17753f28435b732",
+      "descZh": "公开观察的 Orca 代理状态和会话摘要的 7 天滚动时间表。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "l1155665.project-board": {
+      "hash": "cd8d5aba01179aa1",
+      "descZh": "Orca Bot 项目的本地板：扫描项目进度、过滤卡和读取项目活动。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lamtuanvu.cv-hub": {
+      "hash": "5446b26279794d57",
+      "descZh": "在 Orca 中浏览 CV Hub 存储库和拉取请求：读取差异、检查和审查历史记录、提交审查和搜索代码。在浏览器中使用 CV Hub 登录。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lazy9sascha.p-999k": {
+      "hash": "611945b331e1c8dc",
+      "descZh": "不是 API 密钥。本地 SQLite 邮箱插入 Dot (ChatGPT)、Muse、GrokBot、Cue、Instinct（消息）和 A2A 1.0 代理，具有原子回复和 ACK。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lazyjerry.forrrk": {
+      "hash": "a5bb801d7a010808",
+      "descZh": "在 Orca 右側邊欄檢視 workspace 所在儲存庫的唯讀 git 資訊與忽略變更設定，並一鍵用 Fork 開啟。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "lazyjerry.todo-list": {
+      "hash": "d7bb328a253765d1",
+      "descZh": "A sidebar to-do list for the small tasks of your day: timed desktop reminders, repeats and durations, with the current and next to-do in the status bar. 處理一天內小任務的側欄待辦清單：到點桌面提醒、可重複與設定持續時間，狀態列顯示進行中與下一件事。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "leeleelee3264.spyhop-orca": {
+      "hash": "ab186adb7efcaa15",
+      "descZh": "Orca 侧边栏中的一个列表中的每个 AI 会话：步骤、待办事项以及轮到谁了。需要 Spyhop 应用程序。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "leo-ni88.agent-island": {
+      "hash": "8964619f043e9e46",
+      "descZh": "macOS 上 Orca 的缺口式岛屿：一目了然地查看哪些特工需要您，已完成或失败，然后直接跳到它们。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "leo-ni88.multica": {
+      "hash": "6ad2cd74d02928ff",
+      "descZh": "浏览、过滤和分类 Orca 中的 Multica 问题：状态选项卡、多选过滤器、分组、注释和批量状态更改。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "leobessin.mongo-studio": {
+      "hash": "fe4d412e306d0602",
+      "descZh": "Orca 内的完整 MongoDB 客户端：浏览集合和编辑文档、使用查询栏或查询生成器进行查询、逐步构建聚合管道以及在 Mongo Shell 中编写脚本。不隶属于 MongoDB, Inc. 也不受其认可。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "li363920783.tapd-todo": {
+      "hash": "6acfb165dead71c0",
+      "descZh": "在 Orca 右栏查看指派给你的 TAPD 缺陷与需求，筛选、看详情，并一键派给 Orca agent。View TAPD bugs and stories assigned to you in Orca: filter, read details, and dispatch one to an agent.",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "li363920783.tok-speed": {
+      "hash": "2c651154dbb80542",
+      "descZh": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自 magpie 网关（可填多个地址，多机器汇总）：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "lielinah.pixel-office": {
+      "hash": "eff21774a4f1c2da",
+      "descZh": "像素艺术办公室，每个 Orca 特工都是一个角色，每个项目都有一个房间，配有帐户徽章和使用限制板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lifegood-acc.3d-modeler": {
+      "hash": "6f4fb2e8e6a2e47b",
+      "descZh": "从数字中构建实体零件。配方文件（.3dparam：参数和步骤为纯 JSON）成为一个封闭的 3D 模型，您可以查看、测量、检查 3D 打印并导出为副本（3MF、STL、GLB、OBJ、PLY）。改变一个数字，形状就会立即改变；代理可以编写配方文件和",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lifegood-acc.model-viewer-3d": {
+      "hash": "9772d987fbde8aba",
+      "descZh": "无需离开即可在 Orca 中查看 3D 模型：GLB、PLY（网格和点云）、OBJ、STL 和 3MF。轨道、缩放和平移、预设视图、剖面、测量、线框、纹理以及每个零件的颜色和可见性。导出为 GLB、STL、OBJ、PLY、3MF、PNG 或转盘视频，将模型压缩到",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lifegood-acc.step-viewer-3d": {
+      "hash": "bb3369c716f2d1a4",
+      "descZh": "在 Orca 中查看 STEP CAD 文件（.step、.stp）：装配体和零件作为零件树，具有文件中的颜色和可见性、表面或网格视图、网格质量、尺寸和单位。 OpenCascade 转换器在后台工作程序中运行，完全离线，没有任何权限。将副本导出为 GLB、STL、OBJ、PLY、3",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lilykos.design-canvas": {
+      "hash": "f0798925fcb87221",
+      "descZh": "人们和代理一起设计：画布上的 HTML 画板，带有代理修改的评论、编​​辑和调整。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lilykos.fishbone-api-usage": {
+      "hash": "223f0c5ce6b348a9",
+      "descZh": "OpenRouter 和 DeepSeek 在 Orca 的侧边栏中并排显示：每个帐户上还剩下什么以及它的持续时间。 OpenRouter 的花费历史记录、模型和密钥； DeepSeek 的支出是根据其余额计算出来的。只读；密钥保留在 Orca 的加密秘密存储中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lilykos.fishbone-themes": {
+      "hash": "5867df3d59e2d6ba",
+      "descZh": "最亮的黑暗，最黑暗的光明。 Orca 的六个中色调主题，具有匹配的终端颜色：Harbor Fog、Tidewater 和 Oyster 是调暗的浅色主题； Shoal、Steelhead 和 Bluefin 是提升的黑暗主题。更多：https://github.com/Lilykos/fishbone-themes",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lilykos.openrouter-usage": {
+      "hash": "76ab05a117ad0e1b",
+      "descZh": "在 Orca 侧边栏中跟踪 OpenRouter 积分和跑道：按天支出和代币、模型和代币组合、26 周活动热图、每个 API 密钥的支出和限制、按代理支出、带有可关闭警告的预算、CSV 导出以及状态栏中的今天支出。添加可选的 DeepSeek 键以查看其 b",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lilykos.the-lobby": {
+      "hash": "d18a0288a0759635",
+      "descZh": "在一个实时视图中查看每个工作树中的每个代理：每个项目的房间中的像素人员，谁需要您或似乎陷入困境，谁启动了谁的组织结构图，以及每个代理的上下文和令牌。一切都在您的机器上读取。游览和指南：https://lilykos.github.io/orca-the-lobby/",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lindoo67.drawio": {
+      "hash": "7f2aaf02395a19e0",
+      "descZh": "在 Orca 中完全离线创建和编辑 draw.io 流程图、架构图和多页图，具有无限画布、可折叠侧边栏、流行的矢量形状库、撤消和重做、自动同步以及高分辨率 PNG 和 SVG 剪贴板复制。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "linkrjr.buildkite-orca-plugin": {
+      "hash": "c8f9beec04cd855d",
+      "descZh": "Buildkite 在侧边栏面板中为活动工作区构建。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lkgilgamesh.ayu": {
+      "hash": "46e20c74e8124d28",
+      "descZh": "Ayu Dark、Mirage 和 Light 应用程序和终端主题，以及编辑器中 ayu 的语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "llima.craftar": {
+      "hash": "a532ccf1d5e823b3",
+      "descZh": "使用您安装的 craftar，查看遵循哪个 Forge 工作区、craftar 写入的表面以及文件的进出。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lnqdev.material-oceanic": {
+      "hash": "d8b6790535524db1",
+      "descZh": "Orca 的 Material Oceanic：JetBrains Material Theme UI 调色板（蓝灰色 #2E393F 上的青色 #009688），具有匹配的编辑器和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "loqiu.wechat-binding": {
+      "hash": "1abd331a0b6e70fa",
+      "descZh": "将本人微信的一对一对话连接到所选 Orca Bot。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "luckjokerwang.nightwave-theme": {
+      "hash": "0aaf4e02acb12a55",
+      "descZh": "赛博朋克主题套件：V3 黑曜石紫霓虹玻璃、Atmos 极光赛博都市、Aurora 纯净极光流、Matrix 代码雨、Daylight 浅色、V1/V2 全面升级版、Cyber 图标包与状态栏一键切主题。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "lukechu88.weixin-clawbot": {
+      "hash": "d92d96f4ba6f7af7",
+      "descZh": "将微信 ClawBot（腾讯官方 iLink 协议）直接连接到本地 Orca 机器人 — 二维码登录、多机器人路由以及零云中继的媒体传输。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "lukkaz.autopilot": {
+      "hash": "28e5a55b502139d6",
+      "descZh": "跟踪代理进度、协调 GitHub 工作并自动清理符合条件的合并分支。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "luxiangze.plasmid-viewer": {
+      "hash": "b65e313466da93da",
+      "descZh": "查看和编辑 GenBank (.gb、.gbk) 和 SnapGene (.dna) 质粒图谱和 DNA 序列，包括同步序列和圆形/线性视图、内联序列和特征编辑、撤消/重做、限定符检查器、独特限制位点和实时 GC%/Tm 指标。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "manasbhati24.before-after": {
+      "hash": "7ce9643b1fc8e238",
+      "descZh": "保存您的代理更改的 Figma 屏幕，并让您在之前和之后的版本之间切换。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mancunianez.ukrainian": {
+      "hash": "1e3f93e769c630da",
+      "descZh": "将 Orca 界面翻译成乌克兰语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "manomilano.mascots": {
+      "hash": "c26359bec72bfed5",
+      "descZh": "Orca 机器人的二十个光滑的海洋吉祥物。选择一个，选择背景和形状，然后将其保存为机器人图片。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "marcelofrau.confluence": {
+      "hash": "9b0cf3e1f25a933d",
+      "descZh": "从 Orca 的侧边栏搜索 Confluence，以只读 Markdown 选项卡打开页面，然后复制 [确切标题](url) 链接。数据中心、服务器和云。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "marcelofrau.markdown-themes": {
+      "hash": "cfbd83e605bb0093",
+      "descZh": "42 个页面主题的只读 Markdown 预览（Tinta 的十多个经典，如 GitHub、Solarized、Nord、Catppuccin）、260 个代码块主题和美人鱼图在自己的主题中，可缩放和可扩展。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "marciusmcflay.antigravity-usage": {
+      "hash": "ffb55ba53e6e896a",
+      "descZh": "在页脚和侧面板中显示反重力使用配额，并包含模型组和重置时间。",
+      "srcLang": "pt",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "marco-calderon.nord-midnight-theme": {
+      "hash": "03a7c48a256f509f",
+      "descZh": "Nord 采用更深、更均匀的#1C1E21 背景，更利于眼睛的观看，再加上匹配的浅色主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "marcoronline.ballast": {
+      "hash": "d81766f155188484",
+      "descZh": "显示文件夹中编码代理上下文的权重（插件、技能、MCP 服务器、claude.ai 连接器、内存），并仅针对该文件夹打开或关闭每个项目。支持克劳德代码和 Codex。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mars-crater.jsonnet-syntax": {
+      "hash": "f24d6c40114b463e",
+      "descZh": "Jsonnet 和 Libsonnet 文件的语法突出显示、注释切换和括号匹配。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mathiassol.notes": {
+      "hash": "41de72e80eb47c64",
+      "descZh": "Orca 侧边栏中的一款快速、简约的笔记应用程序，其风格仿照 iPhone Notes。带有黑曜石风格实时编辑器的纯 Markdown 文件：清单、#tags、[[links]]、突出显示和文件夹。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mathiassol.prisjakt-tracker": {
+      "hash": "2a05bd807c93e5dc",
+      "descZh": "从 Orca 侧边栏跟踪 Prisjakt 和 PriceSpy 产品：搜索或粘贴链接，一目了然地查看每个商品的价格历史记录，设置目标价格并在价格下跌时收到通知。不隶属于 Prisjakt。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "matteoeusebi.italiano": {
+      "hash": "db8c84921282b83a",
+      "descZh": "Orca 意大利语界面：完整翻译、独特的术语表和自动检查。与 Orca 1.4.291 保持一致。社区包，非官方。",
+      "srcLang": "it",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "matteoeusebi.pulse": {
+      "hash": "e41e6da86fce106b",
+      "descZh": "您正在查看的项目中正在发生什么：编排进度、代理聊天、预定的自动化和可选的书面计划。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mattguetta.superset-dark-theme": {
+      "hash": "d62e4261f3ce084c",
+      "descZh": "从 Warp 导入的暖暗主题（应用程序 + 终端）：背景 #151110，橙色口音 #e07850。",
+      "srcLang": "fr",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "maxfedorov.youtrack-for-orca": {
+      "hash": "79c952d0f2a4cc3b",
+      "descZh": "在右侧边栏中浏览 YouTrack 问题并在其上启动编码代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "maximeberetvas.dbt-syntax": {
+      "hash": "c3cdf8437cc1aaea",
+      "descZh": "dbt SQL 模型的语法突出显示（Analytics SQL + Jinja2）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "maximechbt.beads-orca-ui": {
+      "hash": "21f1744405afc95f",
+      "descZh": "您的珠子任务在您的特工旁边，并在逆戟鲸中间全屏显示：查看什么移动，更改任何任务，然后按一下将一个任务交给特工。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mberetvas.dbt-syntax": {
+      "hash": "c3cdf8437cc1aaea",
+      "descZh": "dbt SQL 模型的语法突出显示（Analytics SQL + Jinja2）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mcxinyu.adb-helper": {
+      "hash": "cbf12d56a7144ddd",
+      "descZh": "Orca 内的 Android ADB 设备管理和实时 logcat。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mcxinyu.jb-git-panel": {
+      "hash": "c6185a2397d0f332",
+      "descZh": "IntelliJ IDEA 风格的 Git：提交、日志图、差异和责备。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mel0day.account-failover": {
+      "hash": "2159ab4991d2e3e1",
+      "descZh": "Antigravity、Claude、Codex、OpenCode 和 Devin 的 5 小时和每周配额限制自动零轮询订阅帐户故障转移。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mel0day.agent-auto-recover": {
+      "hash": "045a1eacccffc642",
+      "descZh": "针对停滞的 AI 编码会话进行零轮询自动恢复：检测 Gemini、Kimi、Claude、GLM、DeepSeek 和 Codex 中的 API 断开连接和误报安全过滤器块，通过不断升级的中性提示重试，使用新的上下文重新启动一次，然后放弃您的后备模型",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "meteorpark.looknmedam": {
+      "hash": "6db14ae833dffbc7",
+      "descZh": "查看所有 Orca 工作区中的哪些代理会话需要您的批准或刚刚完成，如侧边栏中的字符芯片和状态栏摘要。单击或按快捷方式跳转到该终端。英语、韩语、中文和日语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "michelvelzr.ork-dbclient": {
+      "hash": "00520c314972bfb8",
+      "descZh": "从 Orca 侧边栏面板探索和查询 PostgreSQL、MySQL、MariaDB、Percona、Microsoft SQL Server、SQLite 和 Redis。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miinwan.vietnamese": {
+      "hash": "3509dfe466b7c817",
+      "descZh": "Orca 的越南语界面包。",
+      "srcLang": "vi",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mike623.kanagawa-theme": {
+      "hash": "8ea8e084134d2fa2",
+      "descZh": "神奈川波、龙和莲花应用程序、编辑器和终端主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mike666wq.alma-console": {
+      "hash": "354796614ff01001",
+      "descZh": "浏览Alma项目，阅读并继续聊天，选择模型并在Orca侧边栏或编辑器选项卡中跟踪运行。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mingi6292.emulator-panel": {
+      "hash": "b017450d58868a82",
+      "descZh": "用于在侧边栏中打开和关闭 Android 模拟器的面板（仅限 Windows）。需要 Android SDK 和 AVD。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "minyun-code.wei-orca-title": {
+      "hash": "711479b91c421a73",
+      "descZh": "每轮对话后自动用最轻额度 CLI 维护 Orca 会话标题，支持自定义模型、手工锁定保护与用量统计。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "miragon.bpmn-modeler": {
+      "hash": "599f9ef8800d4914",
+      "descZh": "实验性的。以图表形式打开 .bpmn 和 .dmn 文件：查看、模拟和轻松建模 BPMN 流程和 DMN 决策，并查看代理对文件发生的更改。还没有部署、代码链接或表单编辑器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.business-model-canvas-modeler": {
+      "hash": "7efde4eddaf91980",
+      "descZh": "将 .bmc 文件作为业务模型画布打开：填充九个块，根据对您的团队重要的内容为便签涂上颜色，写下有关测试内容的注释，并将代理对文件的更改与您的合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.context-maps-modeler": {
+      "hash": "fccbecc68ecb7709",
+      "descZh": "打开 .cm 和 .cm.json 文件作为上下文映射：对有界上下文及其关系进行建模，并将代理对文件的更改与您的更改合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.event-storming-modeler": {
+      "hash": "812ce8d463b8df80",
+      "descZh": "打开 .storm 文件作为事件风暴板：使用便签、注释和箭头进行建模，并将代理对文件的更改与您的文件合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.team-topologies-modeler": {
+      "hash": "c422efea1c453ac5",
+      "descZh": "打开 .tt 和 .ttm.json 文件作为团队拓扑图：模型团队、他们的交互和变更流程，并将代理对文件的更改与您的文件合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.value-chain-modeler": {
+      "hash": "9e0660ab0f41d5ba",
+      "descZh": "打开 .vc 和 .vc.json 文件作为价值链图：建模流程步骤、组织单位及其连接，并将代理对文件的更改与您的文件合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "miragon.wardley-maps-modeler": {
+      "hash": "3f1094cff10c473e",
+      "descZh": "打开 .wmap 和 .owm 文件作为 Wardley 地图：将组件放置在演化轴上，绘制它们的依赖关系，并将代理对文件的更改与您的文件合并。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mivimcrs.magic-raw-picture": {
+      "hash": "a76e4cd13a3c8a38",
+      "descZh": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "moilolon.notes": {
+      "hash": "38dc0fa54fcadecc",
+      "descZh": "在 Orca 侧边栏中阅读黑曜石保险库的注释：文件夹树、搜索、标注和 [[链接]]，打开的注释填充面板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "moilolon.sfcc-tools": {
+      "hash": "1954ccbe352d38a2",
+      "descZh": "Salesforce Commerce Cloud 在 Orca 中工作：通过官方 b2c CLI 上传盒式磁带、沙箱状态、每个日志的新错误和调试器。 ISML 和脚本的编辑器，可在您键入时完成并进行解释，以及失败的列表：缺少属性、模板和键，以及拒绝 r",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "molanojf.json-canvas": {
+      "hash": "92cfe72ce121a2db",
+      "descZh": "在 Orca 中查看和编辑与 Obsidian 兼容的 .canvas 板：卡片、注释、图像、组和连接，具有相同的外观、导航和文件格式。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "momokun7.3d-viewer": {
+      "hash": "7048227ea991289d",
+      "descZh": "在 Orca 编辑器中预览 3D 模型：GLB 和 glTF、STL、PLY、OBJ、FBX 和 USD。轨道、缩放和平移、播放动画，并在地板网格上检查模型的真实尺寸。只读。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "monarchmaisuriya.zinc": {
+      "hash": "93b10a87c3e5da7a",
+      "descZh": "Paseo 的中性锌深色调色板适用于 Orca，具有匹配的编辑器和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "moseoh.git-history": {
+      "hash": "bd8e233115aff777",
+      "descZh": "编辑器选项卡中的 Git 历史记录：提交、更改的文件以及工作区或一个文件的并排差异。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mqnoy.antigravity-flow": {
+      "hash": "7c8cb057be167d67",
+      "descZh": "敏捷工作流程、多代理管道、独立帐户切换、可自定义角色、功能使用监控以及反重力 (agy) 的 Orca 工作区板集成。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mrakofff.palenight-theme": {
+      "hash": "a9b69507e403e7e5",
+      "descZh": "Material Palenight：一个深色应用程序主题，具有匹配的编辑器代码颜色和终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mrksoftware.pod": {
+      "hash": "3998a21f795aad52",
+      "descZh": "代理队列：口述或输入任务，Pod 将其交给代理（新工作树、文件夹或机器人），并一目了然地显示正在排队、正在运行、正在等待您或已完成的任务，并在代理需要您时在 Telegram 上告诉您，以便您可以通过手机接听。英语、意大利语、西班牙语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mswdev.fleet-monitor": {
+      "hash": "c208e3a558e10ab1",
+      "descZh": "Orca 的系统监视器：该计算机和所有配对远程服务器的实时 CPU 使用情况、每核负载和内存使用情况（RAM、交换、内存压力）。就像所有机器的活动监视器或任务管理器一样：一个侧边栏面板中的性能监视、统计数据和系统资源。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mustafakylmz.git-workbench": {
+      "hash": "261436bc945acd3a",
+      "descZh": "您工作区的 Git 位于一个面板中，布局类似于 Orca 的源代码控制：存储库和分支选择器并排位于每个选项卡、项目的每个工作树的顶部、带有文件图标和行数的实时更改（其差异在 Orca 的编辑器中打开）、提交（AI 消息、修改、提交和推送）和取消",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mz-jy.dbt": {
+      "hash": "bbeb2117702e750a",
+      "descZh": "工作区中 dbt 项目的数据目录：按文件夹、标签、模式或所有者探索模型，阅读其文档、列和测试，使用 dbt 选择器进行选择，查看可视化沿袭，运行测试并跟踪数据质量（在每个节点上标记失败的测试以及它们找到的行），检查拉取请求",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "mz-jy.sql-workbench": {
+      "hash": "1cad29cd1c70398a",
+      "descZh": "从 Orca 查询 Snowflake、ClickHouse、Postgres、DuckDB 和 SQLite：在 dbt 配置文件中找到的连接、一键添加的 Snowflake 配置和工作区文件、包含每个数据库、模式、表和列的模式浏览器、使用 Cmd+Enter 运行的已保存工作表以及可以排序、过滤的结果",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "naitsric.claude-procesos": {
+      "hash": "c023f3a6c17cdc91",
+      "descZh": "监视 Claude Code 会话、它们启动的进程和孤立的进程，以及保持打开状态的 Git 工作树，并决定关闭哪些进程。英语和西班牙语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "namnameeroo.claude-pinboard": {
+      "hash": "c24d46ef945c5ac9",
+      "descZh": "Orca 的 Claude 插板窗格：重点工作区的最新 Claude 会话作为卡片（分支、后台任务、意图树、PR 和链接、文档、提示历史记录）以及每个工作区的备忘录。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nanangprasetya.ascii-themes": {
+      "hash": "333c636a14e8110c",
+      "descZh": "将任何图片或视频转换为 Orca 的 ASCII 艺术壁纸，并具有匹配的深色和浅色主题、终端颜色和侧边栏。十五个字符集、四种外观、颜色分级和循环动作，在 Orca 浏览器中打开的实时预览编辑器中进行调整。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "narimanisakhanov-creator.xlsx-editor": {
+      "hash": "08269da9df981fba",
+      "descZh": "在 Orca 中打开和编辑 Excel 工作簿及其格式：填充、字体、边框、数字格式、合并单元格、冻结窗格和每张工作表。插入或删除带有安全更新的公式和引用的行和列、搜索整个工作簿并进行格式化复制。就地保存，无需 t",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "net-runners-com.everything-viewer": {
+      "hash": "354fe439774d88d8",
+      "descZh": "打开 Orca 中没有显示的文件：旧版 Office、OpenDocument、Pages/Numbers 和 PowerPoint 作为页面 (LibreOffice)、3D 中的 Blender 场景、JPEG 2000、旧版视频/音频 (ffmpeg) 以及作为树的 JSON/YAML/TOML/XML。扩展在formats.json中配置。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "net-runners-com.tube": {
+      "hash": "137b9b859a793bfd",
+      "descZh": "Orca 侧边栏中的 YouTube：浏览、搜索和观看视频、Shorts 和直播，以及 Lofi 音乐播放器模式、字幕、播放列表和您的帐户。需要 yt-dlp。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ngoclinh93qt.bot-metrics": {
+      "hash": "3f2be81596457ca4",
+      "descZh": "查看代理的令牌去向：启动上下文、工具输出、重新读取和运行（发现没有工作）、每个机器人、站点、PR 和运行，以及每个模型调用的重播、里程碑板以及机器人所做的所有内容的一个位置。在这台机器上阅读克劳德代码和法典抄本；不发送任何内容",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ngxuancam.backlog-tasks": {
+      "hash": "e22bab07675b32e6",
+      "descZh": "Orca 中的 Nulab Backlog：您的问题、过滤器、链接问题的详细信息和拉取请求、附件，以及一键移交给具有技能的代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nhangen.git-issues": {
+      "hash": "92ff413f77b29d47",
+      "descZh": "在 Orca 侧边栏中显示当前加载的存储库的 GitHub 问题、拉取请求和 git 分支。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nik45114.gmail-desk": {
+      "hash": "d743504bcc5d8523",
+      "descZh": "适用于 Gmail、Outlook 和 IMAP/SMTP 的多帐户邮件面板，以及配套的 MCP 服务器。预览：Google 测试访问或您自己的 OAuth 客户端； Outlook 需要您的 Microsoft 应用程序注册。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ninjars.pr-radar": {
+      "hash": "14882846102a06fa",
+      "descZh": "您在每个存储库中打开的拉取请求和要求您进行的评论，在每个存储库的一个部分中。标记需要您的内容：未通过的检查、冲突、等待您回复的评论、重新请求评论以及对您的评论的回复。通过 gh 命令读取 GitHub。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "niraj-khatiwada.github-issues": {
+      "hash": "893039057239d3c3",
+      "descZh": "使用 GitHub CLI 登录，在 Orca 的右侧边栏中查看当前工作区的 GitHub 问题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nithinpaul1360.claude-subagent-viewer": {
+      "hash": "14b21976bbd1e90b",
+      "descZh": "从 Orca 的侧边栏查看、发送消息并驱动您的 Claude Code 子代理。 macOS 和 Linux；需要tmux和Claude Code的tmux队友模式。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nknwns.wakatime": {
+      "hash": "0371335e3f152b6b",
+      "descZh": "非官方 WakaTime 集成：在 Orca 处于焦点状态时跟踪焦点文件、保存、终端、内置浏览器和 AI 代理的时间。数据仅发送至您自己的 WakaTime 帐户。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nodesource.nodesource-theme": {
+      "hash": "8d2f094d74ead4ae",
+      "descZh": "Orca 的 NodeSource 品牌主题：带有匹配终端调色板的深色和浅色应用程序主题，以及 Source Sans 3 和 SauceCodePro Nerd Font Mono。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nomadiction8991.automation-terminal-cleanup": {
+      "hash": "acebf5d109012ac7",
+      "descZh": "自动关闭与已完成的本地自动化运行相关的终端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "noppu-labs.phpantom": {
+      "hash": "3297326cbc7267d3",
+      "descZh": "语法突出显示、上下文以及悬停时的快速修复、键入时的完成和错误，以及转到 PHP 和 Blade 的定义。了解 Laravel、Symfony、WordPress、Drupal、Yii 3、Tempest、PHPUnit 和 Pest，无需开启任何内容。由 PHPantom 提供支持。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "noripi10.expo-themes": {
+      "hash": "881bcc6ce704f2c0",
+      "descZh": "受世博会启发的浅色和深色应用程序主题，从 expo/vscode-expo-theme 移植。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "nurollinsiii.dorca": {
+      "hash": "567b4d0e4e904d86",
+      "descZh": "使用单独的编码代理来计划、实施和审查变更。使用 .relay.md 合约来批准计划、验证更改并将审核结果发送回计划。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "oddieradhie.jenkins": {
+      "hash": "711a3177e9a01541",
+      "descZh": "Jenkins CI/CD 监控侧边栏面板、状态栏计数器、构建队列、控制台日志查看器以及 Orca 的构建触发器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "oddieradhie.kerjan": {
+      "hash": "09ee87b6d745276a",
+      "descZh": "Kerjan 问题跟踪器侧边栏面板、状态栏计数器、票证更新以及 Orca 的工作树创建。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "omar227.peonping": {
+      "hash": "51fa00d572753626",
+      "descZh": "当您的特工完成、失败或需要您时，角色语音台词。来自 OpenPeon 注册表的 380 多个声音包。仅适用于 macOS 此版本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "omerfarukgzr.git-panel": {
+      "hash": "c6185a2397d0f332",
+      "descZh": "IntelliJ IDEA 风格的 Git：提交、日志图、差异和责备。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "orvillelim.code-explainer": {
+      "hash": "fcdccbb07ab50869",
+      "descZh": "突出显示代码，Claude Code 或 Codex 对其进行解释：快速概述、逐项细分、调用层次结构或逐步执行的交互式流程图。以只读方式读取您的项目。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "oscarbotteri.db-studio": {
+      "hash": "18edf307c7523a77",
+      "descZh": "从 Orca 浏览和查询 PostgreSQL、MySQL/MariaDB 和 SQLite。读取每个工作树的 .env 以提供其数据库。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ossianravn.cache-expiry": {
+      "hash": "1cf5dfca876f4f0b",
+      "descZh": "每个 Claude Code 会话的提示缓存在状态栏和侧边栏面板中剩余的时间。需要缓存过期切换克劳德代码模组。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ostkost.avari-glow-theme": {
+      "hash": "309ce5ce905e4481",
+      "descZh": "Avari Glow 深色主题灵感来自@SIREN.UIX",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ostkost.avari-glow-tweaks": {
+      "hash": "24cfd3f74a3db9ed",
+      "descZh": "针对 Avari Glow 的可选 macOS 界面调整。使用 Go 构建本地工具并在显式操作后修改 Orca.app。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ozzy-e.agent-headquarters": {
+      "hash": "dd388d53092b17d4",
+      "descZh": "您的 Orca 代理在 3D 办公室工作。每个工作空间都变成了美国十二个科技中心之一（纽约、湾区、西雅图、奥斯汀等）办公桌前的一个人，过着自己的状态：工作人员打字，受阻的人坐着等待，完成的人在沙发上休息。您桌面上的代理",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "palulabs.office-tycoon": {
+      "hash": "687cea03e0e86430",
+      "descZh": "Orca 上的每个特工都充当大亨风格办公室中的小像素工人。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "patrickschababerle.workflow-progress": {
+      "hash": "c5be4a669e6a24a0",
+      "descZh": "通过任务而不是代理调用运行 Claude 代码工作流程的进度：阶段、运行时间、剩余时间、模型、令牌、读取各个代理并跳转到会话。",
+      "srcLang": "de",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pawelkiszczak.harness-switchboard": {
+      "hash": "38dce70727430463",
+      "descZh": "将本地推理引擎（oMLX、Ollama、LM Studio、llama.cpp、vLLM、MLX）从 Orca 右侧边栏路由到任何编码代理工具中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pblobp.os-vitals": {
+      "hash": "34f00364ca1a7d86",
+      "descZh": "右侧边栏和状态栏中的系统监视器：实时 CPU、内存、网络、磁盘、GPU、电池和进程。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "penguinwokrs.items-board": {
+      "hash": "d89fcf1b670d72b1",
+      "descZh": "按状态列出每个 Orca 机器人项目的宽板，按请求（聊天）缩小范围，其中包含您提出的每个需求、其历史记录和机器人建议的回复，只需单击一下即可。英语和日语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pepodev.openrouter-key-usage": {
+      "hash": "a400a27b2708088b",
+      "descZh": "使用标准 OpenRouter 密钥查看支出、预算限制、本地历史记录和个人请求成本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pereiraemerson-afk.aws-explorer": {
+      "hash": "350d0d5155243c71",
+      "descZh": "使用本地经过身份验证的 AWS CLI（插件中不存储任何凭证）浏览并运行 AWS S3、EMR 和 SQS 上的操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pereiraemerson-afk.sql-syntax": {
+      "hash": "47a4a793999e0202",
+      "descZh": "SQL（ANSI、PostgreSQL、T-SQL、PL/SQL、MySQL、BigQuery）和 Dataform .sqlx 文件的语法突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "petercr.entire": {
+      "hash": "4f7f8ef1586f1fb1",
+      "descZh": "Orca 工作区的完整轨迹、发现结果和检查点。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "peterhiroshi-hub.cyber-hq-radar": {
+      "hash": "45fd022d6f287346",
+      "descZh": "Orca 的一体化赛博朋克舰队指挥仪表板：实时机器人、多主机工作人员、实时 CPU/RAM/磁盘/GPU 仪表、引擎组合图标、全屏墙板和 1080p 视频导出。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "peterurban.graphite": {
+      "hash": "1ea1d6fa6f7c65c7",
+      "descZh": "Graphite：适用于 Orca 应用程序和终端的柔和、低眩光深色主题，以及较暗的变体。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "phs0901.diff-viewer": {
+      "hash": "43209ee8398e472f",
+      "descZh": "Orca 选项卡中 Git 分支的 GitHub 风格“文件更改”审查：文件树、统一或并排差异、提交列表、查看的复选框以及与我们的、他们的和结果的合并冲突视图。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pidack.trace-viewer": {
+      "hash": "dc2fdfda04629ec7",
+      "descZh": "将 PyTorch 和 Kineto Chrome 跟踪作为离线 CPU/GPU 时间线查看。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pierreb40.claude-memory": {
+      "hash": "fd0540082494e260",
+      "descZh": "Claude Code 对您面前的项目记住了什么，以及不再保留的内容：引用已删除代码的记忆、断开的链接、Claude 看不到的条目。读取任何到位的内存；将修复工作交给新的克劳德。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pinion05.server-stats": {
+      "hash": "98083c029d2bc42b",
+      "descZh": "状态栏中的 CPU、RAM、温度和 GPU 使用情况：此计算机的 CPU、RAM、温度和 GPU 使用情况，或在配对 Orca 服务器上托管工作区的计算机的 CPU、RAM、温度和 GPU 使用情况。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pinion05.todoist-viewer": {
+      "hash": "9b9529bf170edc3c",
+      "descZh": "Orca 侧边栏中的 Todoist：在列表、日历和看板视图中添加、编辑、完成和过滤任务。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pinion05.zai-usage": {
+      "hash": "6cf7d447d995f00f",
+      "descZh": "GLM 编码计划使用情况以及每个限制重置之前的时间（在侧边栏和状态栏中）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "piter75.gruvbox-material-theme": {
+      "hash": "6d84edc5f15d379d",
+      "descZh": "温暖的 Gruvbox Material 深色和浅色主题，中等对比度，具有统一的面板背景、微妙的分隔符以及匹配的语法和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "plozmun.redmine-tasks": {
+      "hash": "f0083c5bec9bb4df",
+      "descZh": "Orca 侧栏中的 Redmine 任务链接到工作区和代理。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "pr1p.mermaid-editor": {
+      "hash": "abdea746a30800de",
+      "descZh": "可编辑的美人鱼图，具有实时渲染功能：图表、拆分和源视图。适用于 .mmd 文件上的美人鱼视图切换。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "prabowosd.grok-themes": {
+      "hash": "cce340ef9ad0f13a",
+      "descZh": "Grok Night 和 Grok Day 应用程序和终端主题，使用 xai-org/grok-build 中的 GrokNight 调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "prized-dev.prized-sandbox": {
+      "hash": "ee602674a42ad686",
+      "descZh": "在其自己的 Priest 沙箱中运行每个 Orca 工作区，通过 SSH 访问。休眠工作区会暂停沙箱及其内存和文件，因此当您唤醒它时，其中的 tmux 会话会继续进行。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "psaren.magpie-monitor": {
+      "hash": "4b52eb710669738e",
+      "descZh": "在 Orca 底部状态栏与侧边栏同时展示 Magpie 的订阅配额（5h/7d 窗口）与 API 余额（DeepSeek、Kimi、OpenAI 等）。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "qobyn.s-git": {
+      "hash": "35ad21174720bc66",
+      "descZh": "Git 客户端面板：多分支提交图、块分段、并排差异、合并/变基和文件日志。遵循重点工作区。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "quanghau123.openvpn-auto": {
+      "hash": "9178202f3070bcfc",
+      "descZh": "轻量级 OpenVPN 连接，具有自动 QR 和 TOTP 阅读器（通行证 + OTP），并在过期时自动重新登录。",
+      "srcLang": "vi",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "quanghau123.vps-manager": {
+      "hash": "e3cb36571a1ce01f",
+      "descZh": "管理 VPS 列表、安全地保存凭据、Orca 终端中的一键式 SSH 连接、片段以及干净的配置导出/导入。",
+      "srcLang": "vi",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "quddlr9015.ai-token-ranking": {
+      "hash": "a9ae4d7d015533a8",
+      "descZh": "您使用的每个人工智能（Claude、GPT、Gemini、Grok、DeepSeek、Qwen 等）的代币使用情况、成本和排行榜，按人和世界地图上的国家/地区列出。读取 Claude Code、Codex、OpenCode、Gemini CLI 和 Qwen Code 日志。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "quocnt85.workspace-radar": {
+      "hash": "3546d6409e24089d",
+      "descZh": "跨机器 Orca 指挥中心（Mac 和 PC）一键滚动：按计划自动切换工作/个人存储库、快速捕获等待/询问代理、跟踪新鲜度（从新鲜到腐烂）、一键跳转到远程工作树（0 AI 代币）、重命名任务以及切换 EN/VI。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "realcat1st.rojo-studio": {
+      "hash": "c89fc950927527b3",
+      "descZh": "Orca 中的 Roblox 的 Rojo：安装 Rojo、使用实时日志和连接的 Studio 指示器启动和停止 rojo 服务、构建 .rbxl/.rbxm 文件、为 luau-lsp 生成源映射、创建项目并查看项目文件映射的实例树。非官方;不隶属于 Rojo 或 Roblox。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "reisen7.opencode-tps": {
+      "hash": "ce47d3daa8ea29d5",
+      "descZh": "在 Orca 的状态栏中显示代理生成的速度：刚刚完成的回合每秒的令牌数，或 OpenCode 写入时的实时估计。遵循 OpenCode 和 pi 最后激活的那个。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rekanara.fvm-manager": {
+      "hash": "bc712cbbc4901e3f",
+      "descZh": "从 Orca 侧边栏控制 FVM（Flutter 版本管理器）：查看焦点工作区固定的 Flutter SDK，使用 fvm 使用进行切换，安装、删除和设置全局 SDK。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rekanara.git-source-control": {
+      "hash": "30b9d1b3a5218dec",
+      "descZh": "VS Code 风格的源代码控制，适用于具有许多 Git 存储库的文件夹：每个存储库的分支、Orca 侧边栏中的更​​改和差异、提交、逐级、同步、分支、存储、标签、历史记录、责任和冲突解决。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rekanara.nvm-manager": {
+      "hash": "d62e6879d070307e",
+      "descZh": "从 Orca 的侧边栏控制 macOS、Linux 和 Windows (nvm-windows) 上的 nvm（节点版本管理器）：查看由焦点工作区的 .nvmrc 固定的 Node.js 版本，固定另一个版本，安装、卸载并设置默认版本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rekanara.waqt": {
+      "hash": "107bee0055a00568",
+      "descZh": "Orca 状态栏中的伊斯兰祈祷时间：下一次祈祷、倒计时和桌面提醒。离线计算（Kemenag、JAKIM、MUIS、MWL、ISNA、Umm al-Qura 等），无需互联网。印度尼西亚语和英语。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rekanara.worklog": {
+      "hash": "f388b9006d76227a",
+      "descZh": "由编码代理编写的时间表和工作日志：每个项目和区域每天完成的工作，从代理笔记和 Git 提交中自动收集。每月报告导出为 Markdown 或 CSV 格式，供客户或您的经理使用。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rem021.workspace-naming-guard": {
+      "hash": "fb1acf691f9db49c",
+      "descZh": "将工作区名称保持在整洁的“项目|主题”形式中：将项目前缀添加到标题中 Orca 提供新工作区、修复通用前缀并为旧工作区建议名称。一旦命名了工作区，您自己的重命名就是最终的。仅使用 Orca 的插件 API。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "renanleonel.vesper-theme": {
+      "hash": "50b21d1aa68ca2ab",
+      "descZh": "Rauno Freiberg 的 Vesper 的非官方移植：带有薄荷和橙色口音的黑色主题，具有匹配的代码和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "renanluiz.limits-tracker": {
+      "hash": "27265ab6a4309cae",
+      "descZh": "您的 Claude 5 小时和每周限制、您一周的配速、技能使用和每日代币。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "renhaha6.magpie-quotas": {
+      "hash": "a0ec09a06f70be0f",
+      "descZh": "在 Orca 底部状态栏与侧边栏中实时显示 Magpie 配置的 AI 订阅配额与重置时间（支持本机与 Tailscale/局域网远程访问）。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "rgarciade.containers": {
+      "hash": "a8a0452a2fa42d5c",
+      "descZh": "从 Orca 的右侧边栏管理您的 Docker 引擎（Colima、Docker Desktop、OrbStack、Podman、Rancher Desktop 或任何 Docker 上下文）以及活动工作树的 Compose 堆栈、容器、端口和日志。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ricardo-benicio.docker-containers": {
+      "hash": "e8ab9d4fa40088f5",
+      "descZh": "Orca 侧栏中的 Docker 容器按 Compose 项目分组：实时状态、日志、shell、启动/停止/重新启动、状态栏计数器和崩溃通知。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ricardogranar.touch-bar": {
+      "hash": "be2c20c7fbf62623",
+      "descZh": "MacBook Pro 触摸栏上的 Orca：只需轻按一下即可打开新的工作树、代理或终端、搜索和听写，屏幕上的选项卡后面会出现一个栏，告诉您哪些代理需要您。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rickyking.agent-tasks": {
+      "hash": "8949481f3e74b7ae",
+      "descZh": "为您和您的 AI 代理提供的任务板、待办事项列表和看板：预定的 Orca 机器人将聊天、电子邮件和跟踪器中的任务收集到一个板中。将任何任务交给机器人或工作树中的 Claude Code 或 Codex，然后让 Triage 与 AI 合并重复项并计划日期。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rickyoliva.keep-awake": {
+      "hash": "96c0cf8460b88a89",
+      "descZh": "显示 macOS 系统睡眠是否已禁用，并从侧边栏或状态栏进行切换。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rizanw.steno": {
+      "hash": "79688292b0d8429f",
+      "descZh": "代理面板中的速记规范：规范驱动的开发，与代理无关且令牌高效。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rmrfmybrain.session-tree": {
+      "hash": "09f73502bc3303b8",
+      "descZh": "使用或不使用工作树进行聊天，以及按项目在一棵树中打开的每个代理会话，本机聊天包括：什么正在工作，什么在等待您，什么已完成未读。没有工作树模式会阻止每个项目或仅选定的项目中的新工作树。右键单击可标记已读、关闭或删除。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "robmarcopolo.moonlight-theme": {
+      "hash": "3934a0433377cc2d",
+      "descZh": "atomiks 的 Moonlight II 的非官方移植版本：带有匹配代码和终端颜色的月光海军深色主题（加上斜体变体）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "robshox.skill-tracker": {
+      "hash": "2c58701b08352bad",
+      "descZh": "显示客服人员在每个会话中加载哪些技能、加载时间和频率。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rodrigorodrigo.agent-config-sync": {
+      "hash": "eb2fbd4e083878d8",
+      "descZh": "Alpha：通过 git 存储库备份和恢复 AI-agent 配置。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "roflochinsky.beads": {
+      "hash": "4083ac55bdfeb3dc",
+      "descZh": "本地和明确映射的 SSH 工作区的珠子板、切换预览、文档和个人历史记录。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rolottr.auto-collapse": {
+      "hash": "1b933a589b54103d",
+      "descZh": "折叠您已经检查过的侧边栏项目：没有未读的内容，没有工作人员在工作或等待，也没有您所在的工作区。当有事情需要您时，项目会再次打开。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rolottr.no-worktrees": {
+      "hash": "f5ee9a5150ecb8dc",
+      "descZh": "阻止 Orca 创建 Git 工作树，以便您在每个项目的主结账中工作。文件夹工作区不受影响。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ronancodes.reminders": {
+      "hash": "e077880585dbcbc7",
+      "descZh": "稍后提醒我有关此工作区或选项卡的信息：到期时的桌面通知、状态栏中的计数以及从侧边栏面板或调色板中暂停、移动、打开或勾选。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "royklo.rego-syntax": {
+      "hash": "267c4299472a62ad",
+      "descZh": "Open Policy Agent Rego (.rego) 文件的语法突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rr235.power-sessions": {
+      "hash": "1bc004003793224d",
+      "descZh": "打开 Claude 和 Codex 会话以及快速操作的最小视图。收藏会话以跟踪其令牌和上下文，并一键运行多个命令。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rr235.task-launcher": {
+      "hash": "df200beb11d7302d",
+      "descZh": "使用自定义提示从您的项目运行 GitHub 问题。使用默认代理在其自己的分支和工作树中启动任何未解决的问题，直接从显示板字段、过滤器和正在运行的代理的侧面板开始。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rsedano.spotify-cd": {
+      "hash": "50bbd7bfb7daaec5",
+      "descZh": "您的 Spotify 音乐作为 Orca 侧边栏转盘上的黑胶唱片，带有在封面颜色中移动到低音和鼓的波形、卡拉 OK 歌词、您最近的艺术家作为唱片、播放和音量控制以及用于 Spotify Connect、蓝牙和 AirPlay 的设备菜单。要求任何代理玩",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ruchkung.textile": {
+      "hash": "4490fa6e906c685b",
+      "descZh": "Textile 文件的语法突出显示和格式化预览。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "runzivo.runzivo-sandboxes": {
+      "hash": "d4ad3342889ae7d8",
+      "descZh": "在其自己的 Runzivo Firecracker microVM 中运行每个 Orca 工作区，通过 SSH 使用短期证书进行访问。根据您的 Runzivo 工作区积分按同等分钟数计费。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rusharlabs.party-wave": {
+      "hash": "42a1712511403531",
+      "descZh": "显示重点工作区的 House Party Protocol 通道板：其通道及其心跳和每个项目的最新状态。只读。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "ryusenkei-inc.hostslot": {
+      "hash": "37ac1742b39a4395",
+      "descZh": "安排并行代理在一台机器上共享的内容：繁重的命令等待空闲内存和 CPU，每个工作树的开发服务器都有自己的端口，您可以看到运行的内容、等待的内容以及原因。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "rzkmak.neuralwatt-usage": {
+      "hash": "3758899587168263",
+      "descZh": "Orca 状态栏中的 NeuralWatt 配额、支出和信用余额。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sachabigou.synthwave-2077": {
+      "hash": "ed3fb4645d622a89",
+      "descZh": "Orca 界面、编辑器和终端的霓虹灯深色主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "said-zenhr.material-ocean-theme": {
+      "hash": "9620527344951854",
+      "descZh": "Orca 应用程序、代码编辑器和终端的材质主题海洋。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "saltshakerlabs.go-syntax": {
+      "hash": "b69a11ae9a9beeef",
+      "descZh": "丰富的 Go 突出显示：类型、函数、参数、字段和常量都有自己的颜色。还重点介绍了 go.mod 和 go.work。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "saltshakerlabs.one-dark-vivid-theme": {
+      "hash": "a31311a9283642b2",
+      "descZh": "One Dark 具有 JetBrains One Dark Vivid 的饱和调色板（纯色和斜体变体）以及匹配的终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "samfaina.kickoff": {
+      "hash": "837aae8df69101c4",
+      "descZh": "停止将票据粘贴给您的代理。选择一个 GitHub、Jira 或 Linear 任务，Kickoff 将在新的工作树中启动它，并根据模板填充提示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sanchman21.brain-rot-premium": {
+      "hash": "aad2c7a761fecb4e",
+      "descZh": "在侧面板中阅读子堆栈：干净的阅读器中的免费帖子、为您提供的提要、按类别探索、您关注的时事通讯以及已保存的列表。可选登录在 Orca 浏览器选项卡中打开 Substack，通过 orca CLI 仅读取 substack.com 的会话 cookie，并将该 cookie 保留在",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "santiagocaprile.chat-board": {
+      "hash": "1e1962d1d26274ee",
+      "descZh": "您的座席聊天看板（Claude、光标、Codex 选项卡）跨每个工作区，包含您自己的栏和实时座席状态。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "santigamo.purser": {
+      "hash": "47c4e601731a2e3b",
+      "descZh": "将 API 密钥粘贴到屏蔽字段而不是聊天中。 Claude Code、Codex 和其他代理按每个项目的名称使用它们，但从不看到这些值。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "santii90.artifact-viewer": {
+      "hash": "971c2127e4b50f9a",
+      "descZh": "在右侧边栏中列出了 Claude 在此存储库的工作树中制作的 claude.ai 工件和 Orca 聊天视觉效果，并一键在 Orca 浏览器中打开它们。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sasagar.ktrz-monokai": {
+      "hash": "beb3d0de5cbb833b",
+      "descZh": "KTRZ Monokai 配色方案到 Orca 的端口：扁平 Monokai 主题（深色和浅色）以及匹配的终端主题和语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "satangbudsai.git-control": {
+      "hash": "4a357ebb8718fe40",
+      "descZh": "Orca 内部的 Git 客户端，具有 AI：提交图、提交、与并行冲突解决程序合并、交互式变基、存储和工作树； GitHub、GitLab 和 Bitbucket Cloud 合并请求（批准、在后台合并、在打开请求之前进行 AI 审核）以及每个分支的管道 (GitHub",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "savenkosy.buttons": {
+      "hash": "a14777d586356c77",
+      "descZh": "状态栏中您自己的按钮。每个按钮都可以在代理终端中键入按键或运行 shell 命令。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "schowave.asciidoc-diagrams": {
+      "hash": "ed6280caf5ba07c2",
+      "descZh": "实时预览 AsciiDoc 文件，包括内联 PlantUML、Mermaid 和 Graphviz 图、突出显示的代码和数学。完全离线渲染：没有服务器，没有 Java。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "seanrobertwright.orchon": {
+      "hash": "ff49b9559e7e4624",
+      "descZh": "Archon 在 Orca 内的运行、工作流程和聊天。非官方;并非由 Archon 或 Orca 项目制作或认可。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "seigann.magpie-usage": {
+      "hash": "87bf1d77ec6f118e",
+      "descZh": "在 Orca 状态栏查看最近一次请求的模型、输出速度、首字耗时和总耗时。点击状态栏打开侧栏，切换主机即可查看模型用量、缓存命中率、剩余额度与进行中的请求。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "senadaruc.grazr": {
+      "hash": "08128bd82d180831",
+      "descZh": "当使用窗口即将耗尽时（grazr 引擎），通过操作系统 toasts，自动在主机之间轮换系统默认 Claude Code 帐户。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.api-spec-viewer": {
+      "hash": "107c69006b320f7e",
+      "descZh": "在 Orca 的选项卡中浏览 OpenAPI 3.x、Swagger 2.0、AsyncAPI 2/3、Arazzo 和 Overlay 文件：操作、模式、代码示例、搜索和问题。自行打开 openapi.yaml 和 *.openapi.json。独立的;不隶属于 OpenAPI Initiative、SmartBear 或 AsyncAPI Initiative。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.archive-viewer": {
+      "hash": "3f37fcb896f15949",
+      "descZh": "在 Orca 的编辑器选项卡中浏览存档：.zip、.jar、.apk、.whl、.epub 和其他 ZIP 文件、.tar、.gz、.bz2、.xz 和 .zst、.tar.gz。包含大小和日期的文件树、过滤器、文本预览、图像和十六进制、存档内的存档、旧代码页名称并保存一个文件。只读，离线。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.class-viewer": {
+      "hash": "f8f8dcf3523436c9",
+      "descZh": "在 Orca 的编辑器选项卡中读取已编译的 .class 文件：Java 语法中的声明、像 javap 一样列出的字节码、文件的结构和链接的常量池。 Jars、wars、ears、aars 和 jmods 作为包和类的树打开。离线，无需 JDK。独立的;不隶属于甲骨文。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.font-viewer": {
+      "hash": "8472e30f30627a10",
+      "descZh": "Orca 编辑器选项卡中的字体：.ttf、.otf、.woff、.woff2、.ttc 和 .otc。以任意大小键入您自己的样本、移动变量轴、切换 OpenType 功能、按 Unicode 块浏览每个字符以及要复制的代码点，以及读取名称、指标、许可证和表格。离线工作；从不编辑该文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.har-viewer": {
+      "hash": "ccec216861d28659",
+      "descZh": "将 .har 和 Playwright .har.zip 文件显示为网络日志：请求列表、瀑布、过滤器以及每个请求的标头、有效负载、响应、cookie、计时和 WebSocket 帧。复制为 cURL，导出代理摘要，保存屏蔽副本。独立的;不隶属于 Playwright 或任何浏览器制造商。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.image-viewer": {
+      "hash": "8e4e6c093155c95c",
+      "descZh": "Orca 无法在其编辑器选项卡中显示的图像格式：TIFF、HEIC 和 HEIF、PSD 和 PSB、EXR、HDR、TGA、DDS、QOI、ICNS 以及相机 RAW 文件的嵌入式预览。缩放像素、页面、图层和 mip 级别、HDR 曝光、通道、EXIF、XMP 和 GPS 详细信息，另存为 PNG。只读，离线。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sergei-popov.media-viewer": {
+      "hash": "47800bd0e411b4f2",
+      "descZh": "Orca 编辑器选项卡中的媒体播放器：播放 Orca 无法显示的 .mkv、.avi、.mka 和 .weba（AVI 在选项卡中离线转换），以及 .mp4、.mov、.webm、.mp3、.flac 等的完整播放器视图。速度、帧步进、重复、帧快照、文件信息、快捷方式、媒体文件图标。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "serhii-f8.docker": {
+      "hash": "0cbe71e6dfbf1a89",
+      "descZh": "从 Orca 的侧边栏管理 Docker Compose 项目和容器：颜色编码状态、启动/停止/重新启动/关闭、实时日志和一键式 shell。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "serhii-f8.git-toolbox": {
+      "hash": "3476b2aa59c29c7b",
+      "descZh": "Orca 的完整 Git 面板：带有分支标签的提交图、带有传入和传出计数的分支树、提交详细信息和差异、暂存和提交、并排合并冲突解决方案、项目和工作树切换器、状态栏分支指示器和后台获取。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "serjd1t.reverse-ssh": {
+      "hash": "ba10ab4651d8e135",
+      "descZh": "管理从 Windows 上的 Orca 到您自己的 SSH 服务器的反向 SSH 隧道。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shakechi.prs": {
+      "hash": "5887a97a2ceb4c3f",
+      "descZh": "显示您的拉取请求和您请求的评论，并按下一步做什么分组。通过 gh 命令读取 GitHub。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shakedm100.latex-preview": {
+      "hash": "2ada123481432543",
+      "descZh": "添加 PDF 和编辑器 | PDF 视图到 .tex 文件：已编译的文档，或并排的源文件和 PDF，在您键入时重建，具有源文件和 PDF 跳转、自动完成和大纲。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shakedm100.parquet-viewer": {
+      "hash": "81225d66ffba7e2c",
+      "descZh": "在编辑器中打开 Apache Parquet 文件：具有排序、过滤和导出功能的快速数据网格、架构以及带有每列统计信息的文件详细信息。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shaurgon.conport-orca": {
+      "hash": "92bebf7e1997dc08",
+      "descZh": "按 SDD 阶段控制 Orca 的 ConPort 项目：与其规范和计划一起工作的史诗、等待计划、想法和团队提案的规范以及 SDD 之外的史诗。集思广益，计划并构建规范，并在 Claude Code、Codex 或 Cursor 中开始史诗般的主要会议。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sheaguev.cursor-dark-theme": {
+      "hash": "38bafd229f2d8904",
+      "descZh": "一个非官方的深色主题，仿照 Cursor 的默认编辑器颜色：青色关键字、橙色类型、#181818 编辑器上的粉红色字符串。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sheaguev.review-desk": {
+      "hash": "d11d910553b7fb3a",
+      "descZh": "Orca 内的 PR 评论：一个 AI 演练，按想法对 PR 进行分组、编辑器颜色的实际差异、内联评论、GitHub 查看同步以及 PR 分支上的工作树。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shelmecha.doki-terminal-dark-1": {
+      "hash": "f1a56f318326d727",
+      "descZh": "终端颜色主题的灵感来自 Doki Theme、termcn 和其他调色板项目。自述文件中的完整学分。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shelmecha.doki-terminal-dark-2": {
+      "hash": "f1a56f318326d727",
+      "descZh": "终端颜色主题的灵感来自 Doki Theme、termcn 和其他调色板项目。自述文件中的完整学分。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shelmecha.doki-terminal-light": {
+      "hash": "f1a56f318326d727",
+      "descZh": "终端颜色主题的灵感来自 Doki Theme、termcn 和其他调色板项目。自述文件中的完整学分。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shenkegs.agent-token-monitor": {
+      "hash": "df355bdf553e04a8",
+      "descZh": "当前 Orca 代理会话的实时令牌/秒 - opencode、pi、omp 或任何代理 Orca 跟踪 - 以及您可以配置的每步费率、令牌细分和标价成本计算。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shu-vro.read-aloud": {
+      "hash": "d0b28a9283d00833",
+      "descZh": "使用 Microsoft Edge 神经语音大声朗读聊天回复和任何其他文本，并在说出的每个单词时突出显示。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shumkov.cliproxy-usage": {
+      "hash": "87c6396cb8345b9d",
+      "descZh": "Codex 和 Claude 帐户在本地和 SSH 连接的 CLIProxy 主机上的使用情况。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "shun-shobon.cloudflare-access": {
+      "hash": "8f559176102c662a",
+      "descZh": "通过 Cloudflare Access 中继 Orca 远程服务器连接，使用托管 OAuth 登录。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sim0nj.gemini-quota": {
+      "hash": "9050b0fce5a99453",
+      "descZh": "Orca 状态栏中的实时反重力双子座 5 小时和每周配额，由 agy 使用提供支持。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "simplycreatecode.companion-chat": {
+      "hash": "1af07bb60ba43731",
+      "descZh": "Orca 的聊天伴侣。与您选择的编码 CLI（Claude Code、OpenCode、Kimi Code、Codex、Gemini CLI、Copilot CLI 或您自己的）交谈，并让它启动代理、创建工作区、打开终端和创建文件，每次更改仅在您允许后进行。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "simplycreatecode.copilot-chat-agent": {
+      "hash": "e58824d483704099",
+      "descZh": "官方 GitHub Copilot CLI 的聊天面板，您可以单独安装并登录（需要 Copilot 订阅）。独立项目，不隶属于 GitHub 或 Microsoft，也不受 GitHub 或 Microsoft 认可； GitHub 和 Copilot 是 GitHub, Inc. 的商标，命名仅是为了表明兼容性。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "simplycreatecode.projects-sessions-sidebar": {
+      "hash": "5f58e8ee86a45737",
+      "descZh": "您的项目及其下的每个代理会话（无论是当前还是过去）：状态、头衔和年龄，最新的在前。单击可跳转至实时会话或恢复已关闭的会话； + 在项目中开始一个新项目。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "singray.doubleshift": {
+      "hash": "0b9946a65457df7c",
+      "descZh": "双击 Shift，搜文件、查内容、即刻预览。Windows Electron 悬浮窗，支持文件名与正文混合搜索、源码高亮和图片预览。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "sjlee42.seasons": {
+      "hash": "15de36d03504b796",
+      "descZh": "四个灯光主题，每个季节一个，并配有匹配的终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sks-other.dsh-web": {
+      "hash": "aa8a56a6006c9a4f",
+      "descZh": "在 tmux 中运行 DeepSeek Harness Web 并遵循 $DSH_HOME/profiles 中的配置文件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sks-other.endpoint-editor": {
+      "hash": "ca88d24400234006",
+      "descZh": "从侧边栏面板编辑已保存 Orca 远程环境的主机和端口，并进行预设和可达性检查。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sleet1k.quota-panel": {
+      "hash": "0062b7cffacf9dbf",
+      "descZh": "在 Orca 的侧边栏和状态栏中跟踪 OpenRouter 免费套餐 RPD 和实时 RPM 速度以及付费美元余额、跑道和 30m–30d 模型分析。独立工作（英语/俄语/中文）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "slg1119.rabbitmq-visualizer": {
+      "hash": "71edf35b06a602d8",
+      "descZh": "Orca 中的 RabbitMQ：实时状态栏、管理控制台面板（队列、交换、连接、拓扑、管理、实时流）、发布、DLQ 重新驱动、监视列表、警报、代理配置文件和代理的 MCP 服务器。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sloweyyy.codex-import-cleanup": {
+      "hash": "5822f60ed6dce1a1",
+      "descZh": "当 Orca 删除工作树时，存档 Codex 桌面从其中导入的 Codex 聊天并删除其 Codex 项目条目。删除后运行并且不会阻塞它。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sofiacnm.inside-the-black-box": {
+      "hash": "20e8f79f27faf094",
+      "descZh": "通过日常片段学习 AI 语言：连胜​​、抽认卡、测验和设计师词典。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sonthh.pitwall": {
+      "hash": "d325b5a584bc9f8d",
+      "descZh": "Orca 右侧边栏中为您的编码代理提供实时坑墙：上下文、成本、子代理和每个工具调用。只读、本地、无网络。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sooster910.xcode-theme": {
+      "hash": "b24a4781e99cf2bb",
+      "descZh": "Orca 的 Xcode Dark 应用程序、编辑器和终端主题",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sotoru.designmd": {
+      "hash": "51d10c718852bdbb",
+      "descZh": "使用 Google 的 design.md linter 检查工作区的 DESIGN.md，预览其颜色、类型、间距和组件，查看自上次提交以来发生的更改，并将令牌导出到 Tailwind 或 DTCG。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sotoru.fallow": {
+      "hash": "05c200f352b3f60a",
+      "descZh": "来自 Fallow 的 JavaScript 和 TypeScript 的未使用文件、导出和依赖项、重复、循环导入和复杂性热点。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sotoru.versionlens": {
+      "hash": "720b5224d2c80e48",
+      "descZh": "查看每个 package.json 依赖项的较新 npm 版本，就地更新它们，读取更改日志，并捕获对等冲突和已知漏洞。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "spgsroot.omp-usage": {
+      "hash": "aff0f655d6bbd74f",
+      "descZh": "本地 omp 语料库的代币使用仪表板：带有系列切换的堆叠每日图表、每个模型表、语料库总计以及包含今天支出的状态栏项目。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "spscream.fairway": {
+      "hash": "3b736b3c712ed4ea",
+      "descZh": "使用 JEV 选择列入白名单的 Codex、Cursor、OpenCode Go 或 Pi 配置文件，然后通过 Orca 显式启动它。默认为阴影模式。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "steinlabz.octopus": {
+      "hash": "1c5e83e047bc8a0b",
+      "descZh": "用于基于回合的多代理运行的侧边栏仪表板：成员、实时数据流图、任务板、计划批准、团队板和文件索赔。附带演示运行和记录的数据合同，以便您可以插入自己的团队运行时。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "structworks.richdown": {
+      "hash": "40ea20d210a548ff",
+      "descZh": "使用丰富的内联预览、可编辑表格、彩色美人鱼图、小黄瓜板以及 Markdown lint 和格式来编辑 Markdown。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sumonta056.better-markdown-preview": {
+      "hash": "e368f005fb8cabd2",
+      "descZh": "在一次实时预览中阅读和编辑 Markdown：彩色标题、组织列表、干净的表格、突出显示的代码、标注、前言和美人鱼图。要打开它，请打开一个 .md 文件，然后单击编辑器视图切换中的第一个图标（笔尖）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sumonta056.monokai-midnight": {
+      "hash": "423aa9907ec1b4fd",
+      "descZh": "Monokai 风格的深色主题，具有更深的背景、匹配的终端以及丰富的 Java、Vue、Go、Python、C 和 C++ 语法。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "sunm233.antigravity-usage-win": {
+      "hash": "e4f84d9cb9bfe694",
+      "descZh": "Windows Orca 状态栏中的反重力 CLI 配额。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "superfly.sprites": {
+      "hash": "5843bae80e418f2b",
+      "descZh": "每个 Orca 工作区都在其自己的 Sprite 中运行，Sprite 是来自 Fly.io 的持久 Linux 虚拟机。在“运行于”>“每个工作空间环境”下添加精灵。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "surferhalo.opencode-theme": {
+      "hash": "f3ca103202d0511e",
+      "descZh": "OpenCode TUI 针对 Orca 的全新和经典深色调色板，针对本机代理聊天进行了调整：琥珀色粗体、绿色内联代码、青色链接和 OpenCode 差异颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "suside.spacemacs-orca-theme": {
+      "hash": "a3f315359683012a",
+      "descZh": "Orca 的经典 Spacemacs 深色和浅色主题，涵盖应用程序 UI、语法突出显示和集成终端。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "syharipf.antigravity-rotator": {
+      "hash": "adae2b2bd3fcd03d",
+      "descZh": "Orca ADE 上反重力的帐户轮换和自动恢复。根据速率限制 (429 / RESOURCE_EXHAUSTED) 切换到最低使用率帐户。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tagliatti.openapi-preview": {
+      "hash": "81a466c2b305e1a6",
+      "descZh": "YAML 旁边的 OpenAPI/Swagger 预览：按标签、颜色编码方法和架构划分的端点。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "taplioofficial.taplio-for-linkedin": {
+      "hash": "8b3832579f065d3b",
+      "descZh": "为代理商提供 Orca 启动 Taplio MCP 服务器：起草、安排和发布 LinkedIn 帖子，查找帖子创意和线索、评论和点赞，以及阅读您的 LinkedIn 分析。使用您的 Taplio 帐户登录；在您确认之前不会发布任何内容。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tauri-epo.pstack-orca": {
+      "hash": "a21720e73555eb94",
+      "descZh": "pstack 的社区端口，Lauren Tan 用于严格代理工作的技能包，其中包含 Matt Pocock 的五项技能。安装 Claude Code、Codex、Antigravity、Cursor 和 Grok 的技能，并将委派工作分配给 Orca 工作人员。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tazaq.jb-containers": {
+      "hash": "dea557effc5042f6",
+      "descZh": "在受 JetBrains 启发的侧边栏中管理 Docker 容器、编写项目、图像、网络和卷，并提供实时日志和崩溃通知。独立插件；不隶属于 JetBrains 或 Docker，也不受其认可。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tesser-sh.tesser": {
+      "hash": "a9653538c83a9eab",
+      "descZh": "每个工作区后面的 tesser 框：是否处于唤醒状态，以及与其开发服务器的本地主机链接。您的代码保留在工作区中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thailoc-dev.dev-toolbox": {
+      "hash": "c61e090350869e3b",
+      "descZh": "Orca 侧边栏中有 49 个离线开发人员工具：JWT、证书、Docker run to Compose、JSON diff、TOML、秘密编辑、LLM 令牌计数器、ANSI 日志清理器、cron、正则表达式等。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thailoc-dev.dracula-night": {
+      "hash": "dbe50ae3b73ac933",
+      "descZh": "德古拉 (Dracula) 在 Orca 的深靛蓝色夜晚：应用程序、代码编辑器和终端颜色采用德古拉 (Dracula) 的粉色、紫色、青色和绿色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thailoc-dev.pptx-viewer": {
+      "hash": "cbef9ed9edfcac61",
+      "descZh": "在 Orca 中预览 PowerPoint 演示文稿（.pptx、.ppsx、.potx 和启用宏的表单），包括幻灯片缩略图、查找、演讲者备注、缩放和幻灯片导航。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thailoc-dev.rose-pine": {
+      "hash": "b24e71287182c78d",
+      "descZh": "全天然松木、人造毛皮和一点 soho 氛围：Rosé Pine、Moon 和 Dawn 作为应用程序和终端主题，并具有匹配的语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thanhh2615.datanoa": {
+      "hash": "2ee23fbc843bed30",
+      "descZh": "Orca 的多引擎数据库客户端和 SQL Studio：12 个内置引擎（PostgreSQL、MySQL、MariaDB、SQLite、CockroachDB、ClickHouse、MSSQL、Oracle、MongoDB、Redis、LibSQL/Turso、D1）+ 7 个 BYOD 驱动程序。交互式 ER 图、视觉解释树、Vim/自定义键盘映射、虚拟网格和表格设计器、S",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thanhtrung5763.git-graph": {
+      "hash": "0f810cc885a0187f",
+      "descZh": "查看 Git 历史记录图表并从中运行常见的 Git 操作。基于 neo-git-graph。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thanut-suw-work.dnb-drop-and-boom": {
+      "hash": "ce4eda471d40f022",
+      "descZh": "DnB!：下降和繁荣！落块益智游戏，可在 Orca 的侧边栏离线玩。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thinkjson.worktree-dashboard": {
+      "hash": "cdcec46449e6fde8",
+      "descZh": "工作树及其代理聊天的仪表板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thirstydevil.rhai-syntax": {
+      "hash": "a25342dde5a80781",
+      "descZh": "Rhai 语法高亮显示，改编自 Orca 的 rhaiscript/sublime-rhai。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thisisryanswift.scratchpad": {
+      "hash": "70769f46e09c367c",
+      "descZh": "每个工作区的小型待办事项列表位于右侧边栏中。它位于同步文件夹中的纯 Markdown 文件中，因此您的代理也可以读取和编辑它。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "thriftykapila.git-insights": {
+      "hash": "be4936e94ac27d0b",
+      "descZh": "查看谁编写了文件的每一行（git Blame），以及悬停详细信息和每次提交信息。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tiagodanin.solarized-plus": {
+      "hash": "b2d4ae7e63713552",
+      "descZh": "在应用程序、编辑器和终端中，Orca 的 Solarized Light 具有更柔和的边框和更高对比度的文本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tienne.git-logs": {
+      "hash": "1be0fd4d3a960b9d",
+      "descZh": "在可视化 Git 树和提交图中探索 Git 日志。比较只读并排差异中的更改并在 Orca 中运行已确认的 Git 操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tienne.jira-tasks": {
+      "hash": "bdc4e4c77bbed5d8",
+      "descZh": "将 Jira 放在 Orca 侧边栏中触手可及的地方。浏览问题、关注父项和子项票证，并使用现有的 Jira 连接按状态或受让人查询子项。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tienne.landmark-island": {
+      "hash": "8b6dc7c691fa78c9",
+      "descZh": "任务之间轻松的建岛游戏。从新的工作树中赚取门票，收集世界地标，并装饰土地、河流和海洋。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tksuns12.account-token-tracker": {
+      "hash": "33a2b5bdbb4965ac",
+      "descZh": "跟踪每个帐户配额百分比与实际 API 美元价值（美元/月）的比较，可视化模型成本组合，并检测每周的静默配额削弱。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "toniim.quick-notes": {
+      "hash": "2516925fbcac4105",
+      "descZh": "Orca 右侧边栏中的 Markdown 草稿本，每个终端选项卡一个注释加上一个工作区注释，用于查看代理打印的计划。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tonykey.dashboard-os": {
+      "hash": "dcc50c6dcbc5d13d",
+      "descZh": "Orca 中的个人指挥中心：您最近所做的工作、每个项目的进展情况、突出的内容以及想法收件箱。分为日常工作和家庭/业余项目，并且可由您的机器人和代理写入。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "toriskr.toris-neon": {
+      "hash": "43b48161e42dba44",
+      "descZh": "应用程序创建图、多代理修改循环、Play 商店维护并今天继续。",
+      "srcLang": "ko",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tornadodai.bot-office": {
+      "hash": "bdf558377accc8a9",
+      "descZh": "2.5D 插图办公楼 + 内置 Bot 人才市场（24 个官方模板、一键清理捆绑共享、点赞和本地招聘）、交互式决策回复和 SVG 团队分析仪表板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tourbut.claude-pin": {
+      "hash": "6aad34cf5ceda1df",
+      "descZh": "将 Claude Code 帐户固定到每个项目。 Orca 特工在固定项目中启动并从该帐户开始。非官方;不隶属于 Anthropic，也不受 Anthropic 认可。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tourbut.grokbot-notify": {
+      "hash": "a759a907bcac61e0",
+      "descZh": "将 Orca 的代理警报（完成、等待、阻止）从 Orca 的 agent.status.changed 挂钩移交给 Grok Bot。逆戟鲸头盔警戒的一半。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "truongthanhquan.cloudflare-relay": {
+      "hash": "f5347c6ba7d996e5",
+      "descZh": "通过您的免费 Cloudflare 帐户从任何地方将 Orca Mobile 连接到此桌面。安装后，单击状态栏中的“设置继电器”（云图标）（或运行“设置/打开面板”）并执行 3 个步骤。手机与普通二维码配对；无需更改应用程序。不隶属于 Cloudflare。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tsdsj.decision-gate": {
+      "hash": "92884c79c3e20b20",
+      "descZh": "通过内置 MCP 服务器为 Orca 编码代理提供结构化人机交互决策卡：审查选项、检查链接文档、使用键盘快捷键批准以及存档决策。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tterumiimurett.audio-preview": {
+      "hash": "363a58a736f8306c",
+      "descZh": "在 Orca 中播放 WAV、MP3 和 FLAC 文件并检查它们的波形和频谱图。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "tuna-etech.git-graph": {
+      "hash": "3d24beb12dc0cb85",
+      "descZh": "重点工作区的 Git 存储库的提交图：历史记录、差异、比较和日常 Git 操作。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "turingfx.omp-usage": {
+      "hash": "215de91b8edb65b3",
+      "descZh": "omp 官方遥测仪表板的原生 Orca 侧边栏嵌入 (http://127.0.0.1:59127)。通过嵌入式 Node SQLite Worker（约 9 毫秒）以只读模式直接查询 ~/.omp/stats.db，以显示实时 KPI 迷你图、延迟、吞吐量、令牌组合和每个模型的性能表。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "unisol1020.sleeping-worktrees": {
+      "hash": "996d5bb7ee125f0b",
+      "descZh": "侧边栏选项卡仅列出休眠工作树；单击其中之一将其唤醒。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "unisol1020.t3code-theme": {
+      "hash": "2b98ca4975b17057",
+      "descZh": "T3 Code 的 Orca 的库存外观：纯黑深色和锌光应用程序主题、Pierre 代码颜色和匹配的终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "unitea1992.gate-inbox": {
+      "hash": "bd4a9d9d7560d760",
+      "descZh": "将 Orca 的决策门（等待确认）堆叠在右侧栏上，以便您可以一次性复制数字 + 单字答案行。",
+      "srcLang": "ja",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "unz47.neon-glass": {
+      "hash": "885d8a5152f11406",
+      "descZh": "Orca 的磨砂玻璃主题，深色和浅色，由霓虹粉色点缀。具有匹配的端子颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "upstash.upstash-box": {
+      "hash": "4735eebd2f8e9f7f",
+      "descZh": "实验性的。在其自己的 Upstash Box 中运行每个 Orca 工作区，通过 SSH 访问。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "uttam-gelot.todos": {
+      "hash": "c32a352b0e871fd3",
+      "descZh": "具有自定义状态、标签、优先级、提醒截止日期、项目、Markdown 注释、列表和看板视图以及从待办事项开始的编码代理的个人待办事项。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "valaciel.doc-stats": {
+      "hash": "2285dea4e83f560a",
+      "descZh": "通过结构化文档和代码统计面板在右下角状态栏中显示散文字数和代码行数。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.arc-blueberry": {
+      "hash": "26c57953d35fd44c",
+      "descZh": "来自 Bearded Theme 的 Arc Blueberry 的深蓝色深色应用程序和终端主题，具有匹配的语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.aura": {
+      "hash": "18517f0c00c6c6f4",
+      "descZh": "Aura Dark 作为 Orca 的应用程序、语法和终端主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.catppuccin": {
+      "hash": "83df7cd23f5d25dd",
+      "descZh": "所有四种 Catppuccin 风格的舒缓柔和的应用程序和终端主题，以及匹配的语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.cyberpunk": {
+      "hash": "fca2075e3f72c606",
+      "descZh": "Orca 的 Neon Cyber​​punk 应用程序、代码和终端颜色，具有三种风格：Cyber​​punk、Umbra 和 Scarlet。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.shades-of-purple": {
+      "hash": "a03625ca5f170c48",
+      "descZh": "Shades of Purple 及其 Super Dark 风格作为 Orca 的应用程序、语法和终端主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.theme-studio": {
+      "hash": "c818004ec0649e18",
+      "descZh": "在 Orca 中制作 Orca 主题：选择几种颜色，实时预览它们，修复对比度问题并导出准备发布的主题插件。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vale-c.tokyonight": {
+      "hash": "07e06f6502377a60",
+      "descZh": "应用程序和终端主题采用所有四种东京之夜风格（夜晚、风暴、月亮和白天），并具有匹配的语法颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vann-dev.indonesian": {
+      "hash": "8cc5e14c1b489767",
+      "descZh": "Orca 印度尼西亚语界面。",
+      "srcLang": "id",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vann-dev.palenight-theme": {
+      "hash": "55b15e33163665d2",
+      "descZh": "Orca 的材质 Palenight：Palenight、Palenight Italic、Palenight Operator 和 Palenight（温和对比度）以及匹配的代码和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vdhoangson.agent-world": {
+      "hash": "c24b774d5cc7bbb7",
+      "descZh": "Orca 上的每个特工都以一个小像素生物为宿主：水族馆里的鱼、田野里的农民或空间站上的宇航员。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vectorflight.symbols-icons": {
+      "hash": "02505a33d9d3587b",
+      "descZh": "由 Miguel Solorio 设计的 Symbols 文件图标主题，从 VS Code 移植到 Orca。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vibers-ai.dark-purple": {
+      "hash": "e44970e8020e9faf",
+      "descZh": "适用于 JetBrains IDE 的深紫色主题的非官方 Orca 端口：紫灰色面板、深色编辑器背景以及原始代码和控制台颜色，以及浅色伴侣。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "victorhmh18713.git-graph-diff": {
+      "hash": "f391ee9a132ead49",
+      "descZh": "Orca 的多存储库 Git 图表和差异查看器（本地和 SSH）：可视化分支提交图表、自动跟踪活动工作区、检查工作树差异以及比较提交或分支。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "victorstochero.agent-pool": {
+      "hash": "24be0e1acba0be6a",
+      "descZh": "根据每个帐户剩余的配额，将代理工作分散到您的 Claude、Codex 和其他帐户上，并通过一个计算机范围的队列运行每个测试，这样并行工作树就不会超载计算机或共享测试数据库。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vidosen.unity-tools": {
+      "hash": "fa3aeb23ec81cd72",
+      "descZh": "Orca 的 Unity 集成：与主要结帐共享库的工作树设置挂钩，以及 Windows 的开发驱动器指南。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vincentferniot.catppuccin-icons": {
+      "hash": "149a7fe13662688a",
+      "descZh": "舒缓柔和的文件和文件夹图标，采用 Catppuccin Latte（浅色）和 Mocha（深色）。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vladislav009.sentry-issues": {
+      "hash": "123a72dc3ef1e7de",
+      "descZh": "查看 Sentry 问题：Orca 侧栏中的搜索、过滤器和详细信息。",
+      "srcLang": "ru",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vribeirocmp.session-radar": {
+      "hash": "0cad7393a263b84e",
+      "descZh": "每个最近的工作树都在一个列表中：什么需要您，什么正在运行，每个工作树停止在哪里。搜索每个会话、分叉一个会话或将其附加到您所在的会话中。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vrwolf1004.obsidian-for-orca": {
+      "hash": "161fb44ed9cd36f0",
+      "descZh": "从 Orca 侧边栏浏览并阅读您的黑曜石金库。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vrwolf1004.radio-for-orca": {
+      "hash": "82df45f8abdb1f67",
+      "descZh": "从 Orca 侧边栏播放网络广播。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vrwolf1004.tetris-for-orca": {
+      "hash": "4ebcaaba5dc99ed3",
+      "descZh": "按F1，新世界打开。 Orca 侧边栏中的复古俄罗斯方块、天梯、贪吃蛇和扫雷游戏。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vukancekic.council": {
+      "hash": "3984e7c123c2a923",
+      "descZh": "在理事会小组中提出问题：Claude、GPT (Codex) 和 Gemini (agy) 盲人回答，盲人 Claude 主席担任评委，然后您可以在 Orca 选项卡中观看直播。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "vzxxbacq.colab": {
+      "hash": "90b0faa5e8b73bed",
+      "descZh": "为 Claude Code、Codex 和其他 Orca 代理提供 Google Colab GPU：启动 T4、L4 或 A100 运行时、同步代码、运行训练作业并提取结果。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wahaha1024.inkstone-theme": {
+      "hash": "af829d1bca067da2",
+      "descZh": "墨观 Inkstone — Orca 界面的六个中国色彩主题（三个浅色，三个深色），每个主题都有一个匹配的终端调色板。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "web-tree.runspore": {
+      "hash": "8794cb61c9065034",
+      "descZh": "查看您的 Runspore 工作流程运行情况，在需要您或失败时得到通知，并在不离开 Orca 的情况下回答、重试或取消它。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "websolutionfalcon.ai-factory": {
+      "hash": "029ff03be922afd3",
+      "descZh": "Orca 中的 AI Factory 工作流程：用于工作区代理的快速 /aif 命令以及状态栏和右侧边栏中的实时计划、路线图和设置状态。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "weixijia.remote-activity-monitor": {
+      "hash": "0112c411d9d54251",
+      "descZh": "Orca 侧边栏中通过 SSH 提供远程 Linux 机器的实时 CPU 核心、内存、网络、磁盘、每卡 GPU 和进程。用于配对服务器和 SSH 盒的活动监视器的分支。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wilkywayre.orcarchy": {
+      "hash": "704fe354e6aee557",
+      "descZh": "Orca 的实时 Omarchy 颜色同步。需要 Orca 1.4.251+。需要 Python 3.11+。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wilsonliu123.token-pulse": {
+      "hash": "03d4ec3f089079c7",
+      "descZh": "Claude Code、Codex、Gemini 和 Antigravity 的实时代币使用情况、生成 TPS、实时模型成本以及每周 5 小时的配额指标。读取本地代理记录和 Orca 元数据；仅发送公开定价请求。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wizhelp.proxmox-visualizer": {
+      "hash": "52124afd9eebaacd",
+      "descZh": "Orca 中的 Proxmox 资产，通过 Proxmox 数据中心管理器或直接通过 PVE 和 PBS（可选地通过 SSH）：具有实时图表和磁盘使用情况、任务、备份以及 Orca 运行位置的主机和来宾；警报和状态栏摘要；只读。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "woodfishhhh.better-project-tree": {
+      "hash": "a3be35c217a8d8d0",
+      "descZh": "您的 Orca 项目和工作区是 VS Code 风格的树，并带有缩进指南，使每个级别都易于遵循。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wooseungw.rich-tex-editor": {
+      "hash": "1c082d2535554402",
+      "descZh": "用于 .tex 文件的丰富 LaTeX 编辑器：在您键入时呈现数学、标题、表格、图像和 TikZ 图片（由您自己的 TeX 绘制）的可视模式、具有实时预览的分割模式以及拖放图像。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wqliang.wecom-bridge": {
+      "hash": "d023ec20c2d1587e",
+      "descZh": "企业微信智能机器人（API 长连接）× Orca worktree 双向桥：运行结果推送到企微，企微消息注入 agent 终端",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "wst-ki.server-status": {
+      "hash": "a5e4f5406e1f79fb",
+      "descZh": "Orca 的多机监控：实时 CPU、RAM、多 GPU、连接延迟、固定/重新排序概述卡、活动会话状态栏跟随、双语 UI 以及由您或您的代理编写的热重载自定义 shell 小部件卡。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wujiahu.antigravity-swarm-hive": {
+      "hash": "f1cd3e2a752c5237",
+      "descZh": "用于 Google Antigravity Swarms 和子代理的只读像素艺术蜂窝可视化工具在 Orca 中运行：动画 Hive 阶段、线程概述、留言板、带时间旅行回放的 SVG 图形、GIF 导出和实时成员成绩单抽屉。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wurenrumian.canvas-view": {
+      "hash": "b183f342fc726e98",
+      "descZh": "在画布上查看图像和 SVG：拖动进行平移，滚轮进行缩放。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "wurenrumian.night-owl-custom": {
+      "hash": "92ac119b0ac82c8b",
+      "descZh": "Orca 的清晰、高对比度 Light Owl 主题，基于 Sarah Drasner 的 Night Owl Light。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "x-taqu.japanese": {
+      "hash": "6ebcaaa4ea59f454",
+      "descZh": "以日语显示 Orca 屏幕。这是一个非官方的社区翻译，使用 DeepL 机器翻译来补充内置日语翻译中找不到的单词。",
+      "srcLang": "ja",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "xclas721.xclas721-theme": {
+      "hash": "d40ce855229d1842",
+      "descZh": "深青色应用程序主题，具有匹配的代码和终端颜色。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "xiaoclovemoney.idea-new-ui-themes": {
+      "hash": "947fbc4312463687",
+      "descZh": "IntelliJ IDEA Orca 的新 UI 和 Island 颜色：应用程序主题、代码突出显示、终端调色板、新 UI 和符号文件图标以及 JetBrains Mono。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "xuan666-lab.artifact-workbench": {
+      "hash": "67d31d316ffd0dca",
+      "descZh": "当前代理会话中的最新文件。本地 macOS 预览版。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yeleup.agent-queue-kit-probe": {
+      "hash": "043f867c05d57d60",
+      "descZh": "临时探测：检查目录安装并自动更新未来的插件。它仅在状态栏中显示其版本。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yeonjin1357.line-blame": {
+      "hash": "6cb5781e95cea158",
+      "descZh": "每行的 Git 责任，GitLens 风格：单击一行查看谁更改了它、何时以及为何更改，然后退回到之前更改它的提交。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yohaneowo.pstack-orca-sync": {
+      "hash": "500408690aa9f90e",
+      "descZh": "由 Lauren Tan 独立维护的 pstack 社区构建，以及经过验证的上游更新。安装 Claude Code、Codex、Antigravity、Cursor 和 Grok 的技能。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yoshhiide.codex-session-inspector": {
+      "hash": "055db431550957fb",
+      "descZh": "检查 Orca 侧栏中的 Codex 会话、命令失败和关联的运行时日志。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yoshhiide.session-board": {
+      "hash": "f30d324030f1e785",
+      "descZh": "在侧边栏中一起跟踪 Bot 工作和常规 Orca 会话。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yubinfengjjd.roundtable": {
+      "hash": "f5a53aa1d7eac756",
+      "descZh": "本机聊天圆桌会议：在 Orca 聊天中调用 $roundtable。 Host Agent通过原生调度编排独立提案、交叉检验和显式版本共识；这个受信任的工人只注册技能并进行自我检查。无面板用户界面。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yuribodo.neon-horizon": {
+      "hash": "b6429eb8f1a88274",
+      "descZh": "应用程序和终端的复古 80 年代霓虹灯黑暗主题。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "yyxxd.onyx": {
+      "hash": "e87a9bf434138d5b",
+      "descZh": "Orca 的深色和浅色主题套件：黑曜石和灰烬用于深色老虎机，水晶和雪花石膏用于浅色老虎机，每种都配有匹配的终端调色板。颜色是 Obsidian Prism 调色板值的非官方移植。仅数据 - 无代码，因此加载无需批准。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "zb4608656.session-organizer": {
+      "hash": "f0687d4b652e5aa7",
+      "descZh": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "zeiion.pigeon": {
+      "hash": "70c0c0749a7b7379",
+      "descZh": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Connect an A2A client to send tasks to Orca and read replies. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "zhanxiaogao.ai-usage": {
+      "hash": "237f9d0d9287e19e",
+      "descZh": "统计本机 Claude Code、Codex、Antigravity 与 Gemini CLI 的 Token 用量、估算费用与生成速度。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "zhucl1006.needs-you-inbox": {
+      "hash": "9986b301a56e3cf6",
+      "descZh": "统一聚合所有 Orca Bot 待你审批/决策事项，支持底部状态栏计数、桌面通知与侧边栏一键批复。",
+      "srcLang": "zh",
+      "nativeZh": true
+    },
+    "zifengjiang.workspace-namer": {
+      "hash": "1ec85428895cc87a",
+      "descZh": "一旦对话选项卡的代理停止，就会使用对话要求执行的操作来重命名对话选项卡。工作空间保留他们的名字。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "zl-liu713.terminal-session-title": {
+      "hash": "7cf696632c1b2e0e",
+      "descZh": "自动保持 Orca 终端选项卡和窗格标题与 Antigravity、Codex、Claude Code、Trae 和所有其他 Orca 支持的代理中的活动 AI 代理会话名称同步 - 包括实时 /resume 和 /rename 更新。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    },
+    "zwbx.nextcode": {
+      "hash": "d917d6a0315efc5d",
+      "descZh": "使用您的私有实例配置读取 NextCode 项目并将它们与 Orca 工作区关联。",
+      "srcLang": "en",
+      "provider": "google-clients5",
+      "nativeZh": false
+    }
+  }
+}
