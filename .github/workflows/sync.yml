@@ -1,0 +1,115 @@
+name: Sync Orca Community Plugins (Lite) & Deploy Pages
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force re-download and re-transcode all images"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-lite-mirror-pages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout lite mirror (shallow)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: python3 -m pip install --no-cache-dir Pillow
+
+      - name: Sync upstream catalog and transcode images
+        env:
+          FORCE_SYNC: ${{ inputs.force }}
+        run: |
+          ARGS="--verify"
+          if [ "$FORCE_SYNC" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          python3 scripts/sync.py $ARGS
+
+      - name: Update incremental Chinese translations
+        run: python3 scripts/translate_catalog.py
+
+      - name: Verify Orca Catalog v2 compliance
+        run: python3 scripts/verify.py
+
+      - name: Publish single-commit snapshot to main
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes detected; skipping push."
+            exit 0
+          fi
+
+          UPSTREAM_SHA=$(python3 -c 'import json; print(json.load(open(".sync-cache/image-map.json"))["upstreamCommit"][:12])')
+          IMG_COUNT=$(python3 -c 'import json; print(len(json.load(open(".sync-cache/image-map.json"))["images"]))')
+
+          git config user.name "aOrz"
+          git config user.email "aOrz@users.noreply.github.com"
+
+          git checkout --orphan temp-sync
+          git add -A
+          git commit -m "sync: upstream ${UPSTREAM_SHA} (${IMG_COUNT} compressed assets)"
+          git push --force origin temp-sync:main
+
+  deploy-pages:
+    needs: sync
+    if: ${{ always() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main (shallow)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build static showcase site
+        run: python3 scripts/build_site.py
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
