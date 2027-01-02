@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.sync-cache/*.tmp
+_site/
+.DS_Store
